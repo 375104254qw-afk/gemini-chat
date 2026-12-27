@@ -1,4 +1,6 @@
 .blender_bridge_state.json
+.comfyui_bridge_state.json
+.tmp_comfyui_script.py
 node_modules/
 .env
 *.log
