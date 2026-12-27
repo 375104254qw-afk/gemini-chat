@@ -12,9 +12,10 @@
    #04 含 0.5s 死机定格，#12 含 2.5s 快速推镜 + 1.5s 黑白定格）。
 4. 自动探测本地素材包目录（audio_wav/ 与 keyframes/），在 VSE 自动铺入 11 条干声配音、
    中文字幕条与花字（#04 CPU烧干了 / #12 黑白定格），以及可选隐藏参考首帧轨。
+5. 支持通过 blender_bridge.mjs 自动进行构图坐标体检并渲染 4 镜预览图回传至 GitHub。
 
 使用说明：
-- 直接在 Blender 5.3.1 脚本编辑器运行即可生成完整 3D 工程。
+- 直接在 Blender 5.3.1 脚本编辑器或通过 blender_bridge.mjs 运行即可生成完整 3D 工程。
 - 如需自动挂载音频与首帧参考，请将下方 PACK_DIR 指向你解压后的素材包目录（包含 audio_wav/）。
 """
 
@@ -23,6 +24,7 @@ import os
 import bpy
 import bmesh
 from mathutils import Vector, Euler
+from bpy_extras.object_utils import world_to_camera_view
 
 # ==============================================================================
 # 0. 用户可配置路径（指向解压后的 he_nvpengyou_liao_ai_blender_pack 目录）
@@ -185,10 +187,8 @@ def clear_current_scene():
     """清理当前场景中的旧对象、集合、标记与 VSE 轨道（不恢复出厂设置）。"""
     scene = bpy.context.scene
 
-    # 移除时间轴标记
     scene.timeline_markers.clear()
 
-    # 清理 VSE
     if scene.sequence_editor is not None:
         strips = getattr(scene.sequence_editor, "strips", None)
         if strips is None:
@@ -199,15 +199,12 @@ def clear_current_scene():
             except Exception:
                 pass
 
-    # 移除所有对象
     for obj in list(bpy.data.objects):
         bpy.data.objects.remove(obj, do_unlink=True)
 
-    # 移除自定义集合
     for col in list(bpy.data.collections):
         bpy.data.collections.remove(col)
 
-    # 清理孤立数据块
     for block_coll in (
         bpy.data.meshes,
         bpy.data.materials,
@@ -478,7 +475,6 @@ def configure_scene():
     scene.render.resolution_y = RES_Y
     scene.render.resolution_percentage = 100
 
-    # 自动适配 Blender 5.3.1 可用引擎
     engine_prop = scene.render.bl_rna.properties["engine"]
     valid_engines = {item.identifier for item in engine_prop.enum_items}
     for cand in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE", "CYCLES"):
@@ -486,7 +482,6 @@ def configure_scene():
             scene.render.engine = cand
             break
 
-    # 色彩管理（优先 AgX）
     try:
         scene.view_settings.view_transform = "AgX"
         scene.view_settings.look = "AgX - Medium High Contrast"
@@ -497,7 +492,6 @@ def configure_scene():
             pass
     scene.view_settings.exposure = 0.15
 
-    # 世界暖调室内环境光
     if scene.world is None:
         scene.world = bpy.data.worlds.new("WarmLivingRoomWorld")
     scene.world.use_nodes = True
@@ -594,17 +588,14 @@ def build_living_room(col):
         "win_frame": make_material("Mat_WindowFrame", (0.88, 0.87, 0.85, 1.0), roughness=0.35),
     }
 
-    # 地面 & 地毯
     make_box("Room_Floor", (6.2, 5.2, 0.08), (0.0, 0.8, -0.04), col, mats["floor"])
     make_box("Room_Rug", (3.2, 2.3, 0.016), (0.0, 0.95, 0.008), col, mats["rug"], bevel=0.006, segments=2)
 
-    # 后墙（Y = -0.65）、左窗墙（X = -2.45）、右墙（X = 2.65）、天花板
     make_box("Room_Wall_Back", (6.2, 0.16, 3.0), (0.0, -0.73, 1.5), col, mats["wall"])
     make_box("Room_Baseboard_Back", (6.0, 0.025, 0.10), (0.0, -0.64, 0.05), col, mats["baseboard"])
     make_box("Room_Wall_Right", (0.16, 5.2, 3.0), (2.65, 0.8, 1.5), col, mats["wall"])
     make_box("Room_Ceiling", (6.2, 5.2, 0.12), (0.0, 0.8, 3.06), col, mats["wall"])
 
-    # 左侧落地窗结构（窗洞留空让自然光透入）
     make_box("Room_Wall_LeftBack", (0.16, 0.85, 3.0), (-2.45, -0.30, 1.5), col, mats["wall"])
     make_box("Room_Wall_LeftFront", (0.16, 1.25, 3.0), (-2.45, 2.85, 1.5), col, mats["wall"])
     make_box("Room_Window_TopHeader", (0.18, 2.2, 0.45), (-2.45, 1.15, 2.78), col, mats["wall"])
@@ -612,7 +603,6 @@ def build_living_room(col):
     make_box("Room_Window_FrameR", (0.08, 0.06, 2.55), (-2.42, 2.18, 1.28), col, mats["win_frame"])
     make_box("Room_Window_Mullion", (0.06, 0.05, 2.55), (-2.42, 1.16, 1.28), col, mats["win_frame"])
 
-    # 左侧窗帘（褶皱柱体阵列，呼应镜头左侧的暖调垂感窗帘）
     for i in range(6):
         y_pos = -0.52 + i * 0.14
         make_cylinder(
@@ -636,13 +626,10 @@ def build_living_room(col):
             vertices=14,
         )
 
-    # 浅灰色三人布艺沙发（居中，坐面中心在 Y=0.05, Z=0.42）
     sofa_root = make_empty("Sofa_Root", (0.0, 0.0, 0.0), col)
-    # 沙发底座 & 四角矮木脚
     make_box("Sofa_Base", (2.28, 0.90, 0.20), (0.0, 0.02, 0.20), col, mats["sofa"], bevel=0.03, parent=sofa_root)
     for idx, (lx, ly) in enumerate([(-1.02, -0.34), (1.02, -0.34), (-1.02, 0.38), (1.02, 0.38)], 1):
         make_cylinder(f"Sofa_Leg_{idx}", 0.028, 0.11, (lx, ly, 0.055), col, mats["oak"], vertices=12, parent=sofa_root)
-    # 三个独立坐垫（软包大倒角）
     for idx, cx in enumerate([-0.68, 0.0, 0.68], 1):
         make_box(
             f"Sofa_SeatCushion_{idx}",
@@ -654,7 +641,6 @@ def build_living_room(col):
             segments=3,
             parent=sofa_root,
         )
-    # 沙发后背框架 & 三个厚靠背垫
     make_box("Sofa_BackFrame", (2.28, 0.18, 0.72), (0.0, -0.36, 0.56), col, mats["sofa"], bevel=0.04, parent=sofa_root)
     for idx, cx in enumerate([-0.68, 0.0, 0.68], 1):
         make_box(
@@ -668,10 +654,8 @@ def build_living_room(col):
             rotation=(math.radians(-10), 0, 0),
             parent=sofa_root,
         )
-    # 左右扶手
     make_box("Sofa_Arm_Left", (0.18, 0.88, 0.52), (-1.12, 0.02, 0.46), col, mats["sofa"], bevel=0.05, segments=3, parent=sofa_root)
     make_box("Sofa_Arm_Right", (0.18, 0.88, 0.52), (1.12, 0.02, 0.46), col, mats["sofa"], bevel=0.05, segments=3, parent=sofa_root)
-    # 装饰抱枕（左米色、右暖驼色）
     make_box(
         "Sofa_Pillow_Left",
         (0.38, 0.15, 0.38),
@@ -695,16 +679,13 @@ def build_living_room(col):
         parent=sofa_root,
     )
 
-    # 原木茶几（橡木，无玻璃反光）
     table_root = make_empty("CoffeeTable_Root", (0.0, 1.12, 0.0), col)
     make_box("CoffeeTable_Top", (1.26, 0.62, 0.042), (0.0, 0.0, 0.42), col, mats["oak"], bevel=0.01, parent=table_root)
     for idx, (tx, ty) in enumerate([(-0.54, -0.24), (0.54, -0.24), (-0.54, 0.24), (0.54, 0.24)], 1):
         make_cylinder(f"CoffeeTable_Leg_{idx}", 0.024, 0.40, (tx, ty, 0.20), col, mats["oak"], vertices=14, parent=table_root)
-    # 茶几小道具：纸巾盒 + 陶瓷马克杯
     make_box("Table_TissueBox", (0.20, 0.11, 0.085), (0.05, 0.04, 0.483), col, mats["pillow_cream"], bevel=0.01, parent=table_root)
     make_cylinder("Table_Mug", 0.04, 0.09, (-0.34, -0.08, 0.486), col, mats["ceramic"], vertices=20, parent=table_root)
 
-    # 左侧角落亚麻落地灯
     lamp_root = make_empty("FloorLamp_Root", (-1.52, -0.32, 0.0), col)
     make_cylinder("FloorLamp_Base", 0.16, 0.025, (0.0, 0.0, 0.0125), col, mats["oak"], vertices=24, parent=lamp_root)
     make_cylinder("FloorLamp_Pole", 0.015, 1.48, (0.0, 0.0, 0.74), col, mats["oak"], vertices=16, parent=lamp_root)
@@ -720,18 +701,15 @@ def build_living_room(col):
         parent=lamp_root,
     )
 
-    # 后墙白色壁挂式空调（呼应台词“长颈鹿馆给装空调不？”）
     ac_root = make_empty("Wall_AC_Root", (-0.82, -0.54, 2.22), col)
     make_box("Wall_AC_Body", (0.94, 0.21, 0.29), (0.0, 0.0, 0.0), col, mats["ac_white"], bevel=0.035, segments=3, parent=ac_root)
     make_box("Wall_AC_Vent", (0.80, 0.03, 0.045), (0.0, 0.10, -0.095), col, mats["ac_vent"], bevel=0.006, parent=ac_root)
 
-    # 后墙右侧极简木框装饰画
     art_root = make_empty("Wall_Art_Root", (0.95, -0.62, 1.72), col)
     make_box("Wall_Art_Frame", (0.76, 0.035, 0.58), (0.0, 0.0, 0.0), col, mats["frame_wood"], bevel=0.005, parent=art_root)
     make_box("Wall_Art_Canvas", (0.68, 0.02, 0.50), (0.0, 0.012, 0.0), col, mats["art_canvas"], parent=art_root)
     make_box("Wall_Art_Horizon", (0.56, 0.008, 0.14), (0.0, 0.023, -0.05), col, mats["art_ink"], parent=art_root)
 
-    # 窗边绿植盆栽
     plant_root = make_empty("Corner_Plant_Root", (-1.92, 0.45, 0.0), col)
     make_cylinder("Plant_Pot", 0.14, 0.28, (0.0, 0.0, 0.14), col, mats["pot"], radius2=0.17, vertices=20, parent=plant_root)
     for i in range(7):
@@ -754,7 +732,6 @@ def build_living_room(col):
 # 4. 灯光布置：午后暖阳光 + 室内柔和补光 + 落地灯暖光
 # ==============================================================================
 def build_lighting(col):
-    # 主光：左侧窗户午后暖阳（Area Light）
     win_data = bpy.data.lights.new("Light_Window_Key", type="AREA")
     win_data.energy = 260.0
     win_data.color = (1.0, 0.90, 0.76)
@@ -766,7 +743,6 @@ def build_lighting(col):
     win_obj.rotation_euler = Euler((math.radians(72), math.radians(10), math.radians(-62)), "XYZ")
     link_obj(win_obj, col)
 
-    # 辅光：斜射太阳光束
     sun_data = bpy.data.lights.new("Light_Afternoon_Sun", type="SUN")
     sun_data.energy = 1.6
     sun_data.color = (1.0, 0.88, 0.72)
@@ -776,7 +752,6 @@ def build_lighting(col):
     sun_obj.rotation_euler = Euler((math.radians(52), math.radians(18), math.radians(-58)), "XYZ")
     link_obj(sun_obj, col)
 
-    # 室内右侧柔光补光（防止面部阴影过死）
     fill_data = bpy.data.lights.new("Light_Room_Fill", type="AREA")
     fill_data.energy = 75.0
     fill_data.color = (0.96, 0.94, 0.92)
@@ -786,7 +761,6 @@ def build_lighting(col):
     fill_obj.rotation_euler = Euler((math.radians(65), 0.0, math.radians(38)), "XYZ")
     link_obj(fill_obj, col)
 
-    # 落地灯暖黄点光
     lamp_data = bpy.data.lights.new("Light_FloorLamp_Warm", type="POINT")
     lamp_data.energy = 42.0
     lamp_data.color = (1.0, 0.78, 0.48)
@@ -800,10 +774,6 @@ def build_lighting(col):
 # 5. 风格化 3D 角色搭建（带可动头部、躯干、手臂、表情五官）
 # ==============================================================================
 def build_character(name_prefix, seat_x, is_girl, col):
-    """
-    创建坐在沙发上的风格化角色控制器层级：
-    Root -> Pelvis/Legs (坐姿) + Torso -> Head (五官/头发/眼镜) + ArmL/ArmR
-    """
     skin = make_material(
         f"Mat_{name_prefix}_Skin",
         (0.88, 0.69, 0.56, 1.0) if not is_girl else (0.92, 0.74, 0.63, 1.0),
@@ -819,26 +789,21 @@ def build_character(name_prefix, seat_x, is_girl, col):
     )
 
     if is_girl:
-        # 女主 B 造型：米白色针织长袖 + 米白长裤 + 细金圆框眼镜 + 高丸子头
         top_mat = make_material("Mat_Girl_KnitTop", (0.91, 0.87, 0.77, 1.0), roughness=0.88, noise_scale=85.0, bump_strength=0.10)
         pants_mat = make_material("Mat_Girl_Pants", (0.87, 0.83, 0.73, 1.0), roughness=0.85)
         gold_mat = make_material("Mat_Girl_GoldGlasses", (0.88, 0.72, 0.32, 1.0), roughness=0.18, metallic=0.95)
         torso_w, torso_h, head_r = 0.28, 0.40, 0.115
     else:
-        # 男主 B 造型：深灰色纯棉圆领短袖 T 恤 + 深灰长裤 + 无眼镜 + 蓬松黑短发
         top_mat = make_material("Mat_Boy_TShirt", (0.16, 0.17, 0.18, 1.0), roughness=0.82, noise_scale=70.0, bump_strength=0.05)
         pants_mat = make_material("Mat_Boy_Pants", (0.12, 0.13, 0.14, 1.0), roughness=0.85)
         gold_mat = None
         torso_w, torso_h, head_r = 0.35, 0.44, 0.122
 
-    # 根控制器（坐骨位于沙发坐垫中心上方）
     root = make_empty(f"{name_prefix}_Root", (seat_x, 0.04, 0.47), col, display_size=0.22)
 
-    # 臀部与坐姿双腿（固定在沙发上，大腿向前伸、小腿自然垂落）
     make_box(f"{name_prefix}_Pelvis", (torso_w * 0.96, 0.24, 0.14), (0.0, 0.0, 0.05), col, pants_mat, bevel=0.045, parent=root)
     leg_offset = 0.088 if not is_girl else 0.072
     for side, sx in [("L", -leg_offset), ("R", leg_offset)]:
-        # 大腿
         make_cylinder(
             f"{name_prefix}_Thigh_{side}",
             0.068 if not is_girl else 0.058,
@@ -849,7 +814,6 @@ def build_character(name_prefix, seat_x, is_girl, col):
             rotation=(math.radians(90), 0, math.radians(-4 if side == "L" else 4)),
             parent=root,
         )
-        # 小腿
         make_cylinder(
             f"{name_prefix}_Shin_{side}",
             0.052 if not is_girl else 0.044,
@@ -860,7 +824,6 @@ def build_character(name_prefix, seat_x, is_girl, col):
             rotation=(math.radians(6), 0, 0),
             parent=root,
         )
-        # 居家袜/脚
         make_sphere(
             f"{name_prefix}_Foot_{side}",
             0.055,
@@ -871,7 +834,6 @@ def build_character(name_prefix, seat_x, is_girl, col):
             parent=root,
         )
 
-    # 躯干控制器（支持前倾、后仰、瘫软、弹坐起）
     torso = make_empty(f"{name_prefix}_Torso_Ctrl", (0.0, 0.0, 0.11), col, parent=root, display_size=0.18)
     make_box(
         f"{name_prefix}_Torso_Mesh",
@@ -883,7 +845,6 @@ def build_character(name_prefix, seat_x, is_girl, col):
         segments=3,
         parent=torso,
     )
-    # 领口圆领装饰环
     make_torus(
         f"{name_prefix}_Collar",
         0.072 if not is_girl else 0.064,
@@ -893,18 +854,14 @@ def build_character(name_prefix, seat_x, is_girl, col):
         top_mat,
         parent=torso,
     )
-    # 脖子
     make_cylinder(f"{name_prefix}_Neck", 0.044 if not is_girl else 0.036, 0.09, (0.0, 0.0, torso_h + 0.045), col, skin, parent=torso)
 
-    # 头部控制器（支持转头看对方、点头、摇头、仰头翻白眼）
     head = make_empty(f"{name_prefix}_Head_Ctrl", (0.0, 0.01, torso_h + 0.115), col, parent=torso, display_size=0.14)
     make_sphere(f"{name_prefix}_Head_Mesh", head_r, (0.0, 0.0, 0.06), col, skin, scale=(0.92, 0.96, 1.08), parent=head)
 
-    # 耳朵
     for side, ex in [("L", -head_r * 0.90), ("R", head_r * 0.90)]:
         make_sphere(f"{name_prefix}_Ear_{side}", 0.022, (ex, 0.0, 0.055), col, skin, scale=(0.45, 0.85, 1.1), parent=head)
 
-    # 眼睛、眉毛、鼻子、可动嘴部
     eye_x = 0.040 if not is_girl else 0.038
     eye_y = head_r * 0.88
     eye_z = 0.072
@@ -934,9 +891,7 @@ def build_character(name_prefix, seat_x, is_girl, col):
         parent=head,
     )
 
-    # 发型与眼镜
     if is_girl:
-        # 女主后脑发量 + 顶置高丸子头 + 空气刘海
         make_sphere("Girl_Hair_Cap", head_r * 1.04, (0.0, -0.014, 0.072), col, hair, scale=(0.96, 1.0, 1.04), parent=head)
         make_sphere("Girl_Hair_HighBun", 0.062, (0.0, -0.028, 0.215), col, hair, scale=(1.02, 1.02, 0.88), parent=head)
         for i, bx in enumerate([-0.045, -0.018, 0.012, 0.042], 1):
@@ -950,7 +905,6 @@ def build_character(name_prefix, seat_x, is_girl, col):
                 rotation=(math.radians(18), 0, math.radians(-bx * 180)),
                 parent=head,
             )
-        # 细金丝圆框眼镜
         for side, gx in [("L", -eye_x), ("R", eye_x)]:
             make_torus(
                 f"Girl_Glasses_Rim_{side}",
@@ -964,7 +918,6 @@ def build_character(name_prefix, seat_x, is_girl, col):
             )
         make_box("Girl_Glasses_Bridge", (0.022, 0.003, 0.003), (0.0, eye_y + 0.020, eye_z + 0.005), col, gold_mat, parent=head)
     else:
-        # 男主微乱蓬松黑短发
         make_sphere("Boy_Hair_Cap", head_r * 1.05, (0.0, -0.014, 0.078), col, hair, scale=(0.98, 1.02, 1.02), parent=head)
         tufts = [
             (-0.055, 0.065, 0.145, (1.1, 0.8, 0.7)),
@@ -976,18 +929,15 @@ def build_character(name_prefix, seat_x, is_girl, col):
         for idx, (tx, ty, tz, sc) in enumerate(tufts, 1):
             make_sphere(f"Boy_Hair_Tuft_{idx}", 0.036, (tx, ty, tz), col, hair, scale=sc, parent=head)
 
-    # 左右手臂控制器（肩关节在躯干两侧顶部）
     arm_ctrls = {}
     shoulder_x = torso_w * 0.56
     shoulder_z = torso_h - 0.05
     for side, sx in [("L", -shoulder_x), ("R", shoulder_x)]:
         arm_ctrl = make_empty(f"{name_prefix}_Arm_{side}_Ctrl", (sx, 0.0, shoulder_z), col, parent=torso, display_size=0.10)
         if is_girl:
-            # 长袖米白针织袖
             make_cylinder(f"{name_prefix}_UpperArm_{side}", 0.042, 0.24, (0.0, 0.05, -0.10), col, top_mat, rotation=(math.radians(24), 0, 0), parent=arm_ctrl)
             make_cylinder(f"{name_prefix}_ForeArm_{side}", 0.036, 0.22, (0.0, 0.18, -0.18), col, top_mat, rotation=(math.radians(78), 0, 0), parent=arm_ctrl)
         else:
-            # 短袖 T 恤 + 露小臂
             make_cylinder(f"{name_prefix}_Sleeve_{side}", 0.054, 0.17, (0.0, 0.03, -0.07), col, top_mat, rotation=(math.radians(22), 0, 0), parent=arm_ctrl)
             make_cylinder(f"{name_prefix}_ForeArm_{side}", 0.038, 0.24, (0.0, 0.16, -0.17), col, skin, rotation=(math.radians(74), 0, 0), parent=arm_ctrl)
 
@@ -1022,17 +972,13 @@ def build_props(col):
     chips_gold_mat = make_material("Mat_Chips_Golden", (0.92, 0.68, 0.16, 1.0), roughness=0.65)
     tomato_mat = make_material("Mat_Chips_TomatoIcon", (0.95, 0.16, 0.08, 1.0), roughness=0.3)
 
-    # 智能手机
     phone = make_empty("Prop_Phone_Ctrl", (-0.38, 0.36, 0.72), col, display_size=0.10)
     make_box("Prop_Phone_Body", (0.075, 0.009, 0.155), (0.0, 0.0, 0.0), col, phone_body_mat, bevel=0.004, parent=phone)
     make_box("Prop_Phone_Screen", (0.068, 0.002, 0.142), (0.0, -0.005, 0.0), col, phone_screen_mat, parent=phone)
 
-    # 鲜红色撕口番茄味薯片袋
     chips = make_empty("Prop_ChipsBag_Ctrl", (0.36, 0.30, 0.62), col, display_size=0.12)
     make_box("Prop_Chips_Pouch", (0.18, 0.085, 0.24), (0.0, 0.0, 0.0), col, chips_bag_mat, bevel=0.028, segments=3, parent=chips)
-    # 袋身小番茄装饰标
     make_sphere("Prop_Chips_TomatoMark", 0.032, (0.0, 0.044, -0.02), col, tomato_mat, scale=(1.1, 0.25, 0.95), parent=chips)
-    # 开口处露出的金黄薯片
     for i, (cx, cy, cz, rz) in enumerate([
         (-0.04, 0.00, 0.125, 18),
         (0.00, 0.01, 0.132, -12),
@@ -1073,7 +1019,6 @@ def make_camera(name, location, target, lens, col):
 
 
 def build_cameras(col):
-    # 竖屏 9:16 构图：A 机位双人中景，B 女主三四分特写，C 男主三四分特写
     cam_a = make_camera("Cam_A_TwoShot", (0.12, 2.55, 1.08), (-0.02, 0.02, 0.94), lens=44.0, col=col)
     cam_b = make_camera("Cam_B_GirlCU", (-0.18, 1.48, 1.12), (0.36, 0.04, 1.06), lens=68.0, col=col)
     cam_c = make_camera("Cam_C_BoyCU", (0.20, 1.50, 1.15), (-0.38, 0.04, 1.09), lens=68.0, col=col)
@@ -1085,7 +1030,6 @@ def build_cameras(col):
 # 8. 12 镜表演动画、相机切镜 Marker 与推镜 K 帧
 # ==============================================================================
 def add_talk_mouth_keys(mouth_obj, f_start, f_end):
-    """在台词区间给嘴部控制器加周期性张合动画，让角色说话更有生气。"""
     f = f_start
     toggle = True
     while f < f_end - 2:
@@ -1100,7 +1044,6 @@ def animate_12_shots(boy, girl, props, cams):
     shot_ranges = []
     cur_f = 1
 
-    # 初始常态姿势（Frame 1）
     kf_rot(boy["torso"], 1, (0, 0, 0))
     kf_rot(boy["head"], 1, (10, 0, -10))
     kf_rot(boy["arm_L"], 1, (10, 0, 14))
@@ -1127,11 +1070,9 @@ def animate_12_shots(boy, girl, props, cams):
         sid = shot["id"]
         shot_ranges.append((shot, f0, f1))
 
-        # 绑定时间轴切镜 Marker
         marker = scene.timeline_markers.new(f"Shot_{sid}_{shot['cam']}", frame=f0)
         marker.camera = cams[shot["cam"]]
 
-        # 按台词说话人驱动嘴部微动
         for st, ed, spk, _ in shot["subtitles"]:
             sf0 = f0 + int(round(st * n_frames))
             sf1 = f0 + int(round(ed * n_frames))
@@ -1140,16 +1081,13 @@ def animate_12_shots(boy, girl, props, cams):
             elif spk == "girl":
                 add_talk_mouth_keys(girl["mouth"], sf0, sf1)
 
-        # 每镜核心表演与镜头调度
         if sid == "01":
-            # 男主低头看手机后转头严肃看女主，女主淡定抱薯片
             kf_rot(boy["head"], f0, (16, 0, 0))
             kf_rot(boy["head"], f0 + 30, (2, 0, -28))
             kf_rot(girl["head"], f0, (8, 0, 8))
             kf_rot(girl["head"], f0 + int(n_frames * 0.76), (0, 0, 26))
 
         elif sid == "02":
-            # 男主指手机屏激动解说，女主皱眉摇头“不要做黑猩猩”
             kf_rot(boy["torso"], f0, (6, 0, -8))
             kf_rot(boy["arm_R"], f0 + 10, (32, 0, -22))
             kf_rot(boy["arm_R"], f0 + 70, (14, 0, -14))
@@ -1159,13 +1097,11 @@ def animate_12_shots(boy, girl, props, cams):
             kf_rot(girl["head"], g_mid + 20, (0, 0, 36))
 
         elif sid == "03":
-            # 女主特写：微微昂起下巴，眼神坚定“我要做长颈鹿。”
             kf_rot(girl["torso"], f0, (0, 0, 4))
             kf_rot(girl["head"], f0, (-6, 0, 22))
             kf_rot(girl["head"], f1, (-8, 0, 22))
 
         elif sid == "04":
-            # 男主特写：震惊瞳孔地震张大嘴 + 手机滑落沙发 + 0.5s 死机定格
             kf_rot(boy["torso"], f0, (-6, 0, -4))
             kf_rot(boy["head"], f0, (-4, 0, -20))
             kf_scale(boy["mouth"], f0 + 4, (1.15, 0.5, 1.65))
@@ -1173,13 +1109,11 @@ def animate_12_shots(boy, girl, props, cams):
             for b in boy["brows"]:
                 kf_loc(b, f0, (b.location.x, b.location.y, 0.100))
                 kf_loc(b, f0 + 5, (b.location.x, b.location.y, 0.114))
-            # 手机滑落沙发
             kf_loc(props["phone"], f0 + 6, (-0.38, 0.36, 0.72))
             kf_loc(props["phone"], f0 + 16, (-0.52, 0.14, 0.475))
             kf_rot(props["phone"], f0 + 16, (90, 0, 28))
 
         elif sid == "05":
-            # 男主仰头翻白眼、双手摊开吐槽；薯片袋已放到茶几上
             for b in boy["brows"]:
                 kf_loc(b, f0, (b.location.x, b.location.y, 0.100))
             kf_rot(boy["torso"], f0, (-14, 0, -6))
@@ -1188,12 +1122,10 @@ def animate_12_shots(boy, girl, props, cams):
             kf_rot(boy["arm_R"], f0 + 12, (38, 0, -32))
             kf_rot(boy["torso"], f1 - 15, (6, 0, -10))
             kf_rot(boy["head"], f1 - 15, (0, 0, -28))
-            # 薯片袋放在茶几
             kf_loc(props["chips"], f0, (0.28, 1.05, 0.56))
             kf_rot(props["chips"], f0, (0, 0, 15))
 
         elif sid == "06":
-            # 女主怀抱薯片转头星星眼发问，男主一愣耸肩
             kf_loc(props["chips"], f0, (0.36, 0.30, 0.62))
             kf_rot(props["chips"], f0, (-12, 0, -8))
             kf_rot(girl["torso"], f0, (6, 0, 12))
@@ -1204,13 +1136,11 @@ def animate_12_shots(boy, girl, props, cams):
             kf_rot(boy["arm_R"], b_mid + 6, (18, 0, -22))
 
         elif sid == "07":
-            # 双人中全景（A 机位稍微拉远）：女主坐着拍手晃肩庆祝，薯片放茶几
             kf_loc(cams["Cam_A_TwoShot"], f0 - 1, (0.12, 2.55, 1.08))
             kf_loc(cams["Cam_A_TwoShot"], f0, (0.12, 2.85, 1.12))
             kf_loc(props["chips"], f0, (0.28, 1.05, 0.56))
             kf_rot(boy["torso"], f0, (-8, 0, -4))
             kf_rot(boy["head"], f0, (0, 0, -26))
-            # 女主开心拍手晃肩循环
             for k in range(0, n_frames, 14):
                 kf = f0 + k
                 sway = 8 if (k // 14) % 2 == 0 else -8
@@ -1219,7 +1149,6 @@ def animate_12_shots(boy, girl, props, cams):
                 kf_rot(girl["arm_R"], kf, (42, 0, 24 if sway > 0 else 12))
 
         elif sid == "08":
-            # 双人近景（A 机位推近）：男主彻底瘫软失神，女主凑近追问装空调
             kf_loc(cams["Cam_A_TwoShot"], f0, (0.04, 2.08, 1.06))
             kf_rot(boy["torso"], f0, (-22, 0, 0))
             kf_rot(boy["head"], f0, (-10, 0, -8))
@@ -1231,7 +1160,6 @@ def animate_12_shots(boy, girl, props, cams):
             kf_rot(girl["arm_R"], f0, (12, 0, -8))
 
         elif sid == "09":
-            # A 机位恢复中景：男主摆烂挥手，女主抱胸冷幽默“黑猩猩啊”
             kf_loc(cams["Cam_A_TwoShot"], f0, (0.12, 2.55, 1.08))
             kf_rot(boy["torso"], f0, (-18, 0, -4))
             kf_rot(boy["arm_R"], f0 + 15, (28, 0, -20))
@@ -1242,7 +1170,6 @@ def animate_12_shots(boy, girl, props, cams):
             kf_rot(girl["head"], f0 + int(n_frames * 0.56), (2, 0, 30))
 
         elif sid == "10":
-            # 男主瞬间弹坐起来破防抗议；2.45s 切换点后女主淡定拿薯片指他补刀
             kf_loc(props["chips"], f0, (0.36, 0.30, 0.62))
             kf_rot(boy["torso"], f0, (14, 0, -14))
             kf_rot(boy["head"], f0, (0, 0, -32))
@@ -1256,14 +1183,12 @@ def animate_12_shots(boy, girl, props, cams):
             kf_rot(boy["torso"], sw + 24, (-4, 0, -10))
 
         elif sid == "11":
-            # 女主特写：温柔大度微笑“顺便给你丢根香蕉”
             kf_rot(girl["torso"], f0, (4, 0, 10))
             kf_rot(girl["head"], f0, (4, 4, 24))
             kf_rot(girl["arm_L"], f0, (10, 0, 8))
             kf_rot(girl["arm_R"], f0, (10, 0, -8))
 
         elif sid == "12":
-            # 男主特写：2.5s 快速推镜 + 1.5s 黑白定格石化
             bw_freeze_frame = f0 + int(round(2.50 * FPS))
             kf_rot(boy["torso"], f0, (-12, 0, -4))
             kf_rot(boy["head"], f0, (-4, 0, -18))
@@ -1287,6 +1212,10 @@ def detect_pack_dir():
     candidates = []
     if PACK_DIR:
         candidates.append(PACK_DIR)
+    repo_dir = globals().get("BLENDER_REPO_DIR") or ""
+    if repo_dir:
+        candidates.append(repo_dir)
+        candidates.append(os.path.join(repo_dir, "he_nvpengyou_liao_ai_blender_pack"))
     try:
         blend_dir = bpy.path.abspath("//")
         if blend_dir:
@@ -1339,7 +1268,6 @@ def setup_vse(shot_ranges):
         sid = shot["id"]
         n_frames = f1 - f0 + 1
 
-        # Channel 2：导入干声配音 WAV
         if pack_dir and shot["wav"]:
             wav_path = os.path.join(pack_dir, "audio_wav", shot["wav"])
             if os.path.isfile(wav_path):
@@ -1351,7 +1279,6 @@ def setup_vse(shot_ranges):
                 except Exception as exc:
                     print(f"[VSE] 音频加载失败 {wav_path}: {exc}")
 
-        # Channel 3：可选导入首帧参考图（默认静音隐藏，方便随时核对构图）
         if pack_dir and shot["kf"]:
             kf_path = os.path.join(pack_dir, "keyframes", shot["kf"])
             if os.path.isfile(kf_path):
@@ -1363,7 +1290,6 @@ def setup_vse(shot_ranges):
                 except Exception:
                     pass
 
-        # Channel 4：中文字幕条与花字
         for idx, (st, ed, spk, text) in enumerate(shot["subtitles"], 1):
             if not text:
                 continue
@@ -1402,6 +1328,84 @@ def setup_vse(shot_ranges):
 
 
 # ==============================================================================
+# 9.5 自动构图体检与关键帧预览图渲染（供 blender_bridge.mjs 自动回传检查）
+# ==============================================================================
+def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, cams):
+    scene = bpy.context.scene
+    depsgraph = bpy.context.evaluated_depsgraph_get()
+
+    shot_map = {s["id"]: (s, f0, f1) for s, f0, f1 in shot_ranges}
+    checks = [
+        ("01_shot01_camA", "01", shot_map["01"][1], "Cam_A_TwoShot"),
+        ("02_shot03_camB", "03", (shot_map["03"][1] + shot_map["03"][2]) // 2, "Cam_B_GirlCU"),
+        ("03_shot04_camC", "04", shot_map["04"][2] - 2, "Cam_C_BoyCU"),
+        ("04_shot12_bw",   "12", shot_map["12"][2], "Cam_C_BoyCU"),
+    ]
+
+    feedback_dir = globals().get("BLENDER_FEEDBACK_DIR") or os.environ.get("BLENDER_FEEDBACK_DIR") or ""
+    previews_dir = os.path.join(feedback_dir, "previews") if feedback_dir else ""
+    if previews_dir:
+        os.makedirs(previews_dir, exist_ok=True)
+
+    orig_rx, orig_ry = scene.render.resolution_x, scene.render.resolution_y
+    orig_pct = scene.render.resolution_percentage
+    orig_fp = scene.render.filepath
+    orig_cam = scene.camera
+    orig_frame = scene.frame_current
+    orig_samples = getattr(scene.eevee, "taa_render_samples", None) if hasattr(scene, "eevee") else None
+
+    print("--- 构图坐标自检 (u, v ∈ [0, 1] 表示在画面内) ---")
+    rendered_files = []
+
+    for label, sid, frame_num, cam_name in checks:
+        cam_obj = cams[cam_name]
+        scene.camera = cam_obj
+        scene.frame_set(frame_num)
+        depsgraph.update()
+
+        points = {
+            "BoyHead": boy["head"].matrix_world.translation + Vector((0, 0, 0.06)),
+            "GirlHead": girl["head"].matrix_world.translation + Vector((0, 0, 0.06)),
+            "Phone": props["phone"].matrix_world.translation,
+            "Chips": props["chips"].matrix_world.translation,
+        }
+        parts = []
+        for pname, pt in points.items():
+            co = world_to_camera_view(scene, cam_obj, pt)
+            in_view = (0.0 <= co.x <= 1.0) and (0.0 <= co.y <= 1.0) and (co.z > 0.0)
+            mark = "IN" if in_view else "OUT"
+            parts.append(f"{pname}=({co.x:.2f},{co.y:.2f},{mark})")
+        print(f"  [{label} @ F{frame_num} | {cam_name}] " + " | ".join(parts))
+
+        if previews_dir:
+            try:
+                scene.render.resolution_x = 360
+                scene.render.resolution_y = 640
+                scene.render.resolution_percentage = 100
+                scene.render.image_settings.file_format = "PNG"
+                if orig_samples is not None:
+                    scene.eevee.taa_render_samples = 16
+                out_path = os.path.join(previews_dir, f"{label}.png")
+                scene.render.filepath = out_path
+                bpy.ops.render.render(write_still=True)
+                if os.path.isfile(out_path):
+                    rendered_files.append(os.path.basename(out_path))
+            except Exception as exc:
+                print(f"  [Preview] 渲染 {label} 失败：{exc}")
+
+    scene.render.resolution_x = orig_rx
+    scene.render.resolution_y = orig_ry
+    scene.render.resolution_percentage = orig_pct
+    scene.render.filepath = orig_fp
+    scene.camera = orig_cam
+    scene.frame_set(orig_frame)
+    if orig_samples is not None:
+        scene.eevee.taa_render_samples = orig_samples
+
+    return rendered_files
+
+
+# ==============================================================================
 # 10. 主入口
 # ==============================================================================
 def main():
@@ -1425,8 +1429,8 @@ def main():
     shot_ranges, bw_freeze_frame = animate_12_shots(boy, girl, props, cams)
     setup_bw_freeze_compositor(bw_freeze_frame)
     pack_dir, loaded_audio, loaded_kfs, created_subs = setup_vse(shot_ranges)
+    rendered_previews = audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, cams)
 
-    # 输出创建的对象摘要
     by_type = {}
     for obj in CREATED_OBJECTS:
         by_type[obj.type] = by_type.get(obj.type, 0) + 1
@@ -1440,6 +1444,7 @@ def main():
     print(f"集合结构：{[c.name for c in bpy.data.collections]}")
     print(f"三机位镜头：{list(cams.keys())}")
     print(f"VSE 状态：字幕条 {created_subs} 条 | 配音 {loaded_audio}/11 条 | 首帧参考 {loaded_kfs}/12 张")
+    print(f"预览图回传：{rendered_previews if rendered_previews else '未触发（通过 blender_bridge.mjs 运行时自动生成）'}")
     if not pack_dir:
         print("提示：未自动探测到 audio_wav/ 目录。如需自动导入配音与首帧参考，请将脚本顶部 PACK_DIR 设为素材包解压路径后重新运行。")
     else:

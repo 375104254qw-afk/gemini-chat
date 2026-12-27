@@ -9,6 +9,9 @@ const HOST = process.env.BLENDER_MCP_HOST || '127.0.0.1';
 const PORT = Number(process.env.BLENDER_MCP_PORT || 9876);
 const BRANCH = process.env.GITHUB_BRANCH || 'main';
 const SCRIPTS_DIR = 'blender_scripts';
+const FEEDBACK_DIR_REL = 'blender_feedback';
+const FEEDBACK_DIR = path.join(__dirname, FEEDBACK_DIR_REL);
+const PREVIEWS_DIR = path.join(FEEDBACK_DIR, 'previews');
 const STATE_FILE = path.join(__dirname, '.blender_bridge_state.json');
 
 function getSystemProxy() {
@@ -46,7 +49,7 @@ function runGit(args, { allowProxy = false } = {}) {
   return execFileSync('git', fullArgs, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 }
 
-function sendBlenderCommand(payload, timeoutMs = 60000) {
+function sendBlenderCommand(payload, timeoutMs = 120000) {
   return new Promise((resolve, reject) => {
     const socket = new net.Socket();
     let buffer = '';
@@ -94,21 +97,123 @@ async function pingBlender() {
   return false;
 }
 
+function prepareFeedbackDirs() {
+  fs.mkdirSync(PREVIEWS_DIR, { recursive: true });
+  for (const name of fs.readdirSync(PREVIEWS_DIR)) {
+    if (name.toLowerCase().endsWith('.png') || name.toLowerCase().endsWith('.jpg')) {
+      try {
+        fs.unlinkSync(path.join(PREVIEWS_DIR, name));
+      } catch {
+        // ignore
+      }
+    }
+  }
+}
+
+function injectFeedbackEnv(code) {
+  const escapedFeedback = FEEDBACK_DIR.replace(/\\/g, '\\\\');
+  const escapedRepo = __dirname.replace(/\\/g, '\\\\');
+  const header =
+    `# [blender_bridge injected]\n` +
+    `BLENDER_FEEDBACK_DIR = r"${escapedFeedback}"\n` +
+    `BLENDER_REPO_DIR = r"${escapedRepo}"\n`;
+  return header + code;
+}
+
+function listPreviewFiles() {
+  if (!fs.existsSync(PREVIEWS_DIR)) return [];
+  return fs
+    .readdirSync(PREVIEWS_DIR)
+    .filter((f) => /\.(png|jpe?g)$/i.test(f))
+    .sort()
+    .map((f) => `${FEEDBACK_DIR_REL}/previews/${f}`);
+}
+
+function writeAndPushFeedback({ scriptPath, commitSha, ok, stdout, errorMsg, enablePush }) {
+  fs.mkdirSync(FEEDBACK_DIR, { recursive: true });
+  const nowIso = new Date().toISOString();
+  const previews = listPreviewFiles();
+  const shortSha = (commitSha || 'local').slice(0, 7);
+
+  const reportObj = {
+    timestamp: nowIso,
+    script: scriptPath,
+    source_commit: commitSha || 'local',
+    status: ok ? 'success' : 'error',
+    stdout: (stdout || '').trim(),
+    error: errorMsg || '',
+    previews,
+  };
+
+  fs.writeFileSync(
+    path.join(FEEDBACK_DIR, 'last_run.json'),
+    JSON.stringify(reportObj, null, 2),
+    'utf8'
+  );
+
+  const mdLines = [
+    `# Blender Bridge Execution Feedback`,
+    ``,
+    `- **Time**: ${nowIso}`,
+    `- **Script**: \`${scriptPath}\``,
+    `- **Source Commit**: \`${commitSha || 'local'}\``,
+    `- **Status**: ${ok ? 'SUCCESS' : 'ERROR'}`,
+    `- **Previews**: ${previews.length > 0 ? previews.map((p) => `\`${p}\``).join(', ') : '(none)'}`,
+    ``,
+    `## Blender Output`,
+    '```text',
+    (stdout || '(empty)').trim(),
+    '```',
+  ];
+  if (errorMsg) {
+    mdLines.push('', '## Error', '```text', String(errorMsg).trim(), '```');
+  }
+  fs.writeFileSync(path.join(FEEDBACK_DIR, 'last_run.md'), mdLines.join('\n') + '\n', 'utf8');
+
+  if (!enablePush) return null;
+
+  try {
+    runGit(['add', FEEDBACK_DIR_REL]);
+    const status = runGit(['status', '--porcelain', '--', FEEDBACK_DIR_REL]);
+    if (!status) {
+      console.log('[FEEDBACK] No changes in blender_feedback/ to push.');
+      return null;
+    }
+    const msg = `chore(feedback): ${ok ? 'ok' : 'err'} ${scriptPath} @ ${shortSha}`;
+    runGit(['commit', '-m', msg, '--', FEEDBACK_DIR_REL]);
+    runGit(['push', 'origin', BRANCH], { allowProxy: true });
+    const newHead = runGit(['rev-parse', 'HEAD']);
+    console.log(`[FEEDBACK] Pushed report & ${previews.length} preview(s) to origin/${BRANCH} (${newHead.slice(0, 7)}).`);
+    return newHead;
+  } catch (err) {
+    console.warn('[FEEDBACK] Could not push feedback to GitHub:', err.message);
+    return null;
+  }
+}
+
 async function executeCodeInBlender(code, label = 'script') {
   console.log(`[RUN] Executing ${label} in Blender (${code.length} chars)...`);
-  const res = await sendBlenderCommand({ type: 'execute_code', params: { code } }, 120000);
-  if (res?.status === 'success') {
-    const out = res?.result?.result || '';
-    console.log(`[OK] ${label} finished.`);
-    if (out.trim()) {
-      console.log('--- Blender stdout ---');
-      console.log(out.trim());
-      console.log('----------------------');
+  prepareFeedbackDirs();
+  const wrapped = injectFeedbackEnv(code);
+  try {
+    const res = await sendBlenderCommand({ type: 'execute_code', params: { code: wrapped } }, 180000);
+    if (res?.status === 'success') {
+      const out = res?.result?.result || '';
+      console.log(`[OK] ${label} finished.`);
+      if (out.trim()) {
+        console.log('--- Blender stdout ---');
+        console.log(out.trim());
+        console.log('----------------------');
+      }
+      return { ok: true, stdout: out, errorMsg: '' };
     }
-    return true;
+    const errText = res?.message || JSON.stringify(res);
+    console.error(`[ERR] ${label} failed:`, errText);
+    return { ok: false, stdout: '', errorMsg: errText };
+  } catch (err) {
+    console.error(`[ERR] ${label} failed:`, err.message);
+    return { ok: false, stdout: '', errorMsg: err.message };
   }
-  console.error(`[ERR] ${label} failed:`, res?.message || res);
-  return false;
 }
 
 function isSafeScriptPath(relPath) {
@@ -168,12 +273,13 @@ function syncLocalFastForward() {
 }
 
 function parseArgs(argv) {
-  const opts = { cmd: 'run', file: null, autoRun: false, noPull: false, interval: 5 };
+  const opts = { cmd: 'run', file: null, autoRun: false, noPull: false, pushFeedback: true, interval: 5 };
   const positional = [];
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--auto-run') opts.autoRun = true;
     else if (a === '--no-pull') opts.noPull = true;
+    else if (a === '--no-feedback') opts.pushFeedback = false;
     else if (a === '--interval') {
       const n = Number(argv[++i]);
       if (Number.isFinite(n) && n >= 2) opts.interval = n;
@@ -192,7 +298,15 @@ async function cmdRun(opts) {
   if (opts.noPull || (opts.file && fs.existsSync(path.resolve(__dirname, targetRel)))) {
     const absPath = path.resolve(__dirname, targetRel);
     const code = fs.readFileSync(absPath, 'utf8');
-    await executeCodeInBlender(code, targetRel);
+    const res = await executeCodeInBlender(code, targetRel);
+    writeAndPushFeedback({
+      scriptPath: targetRel,
+      commitSha: 'local',
+      ok: res.ok,
+      stdout: res.stdout,
+      errorMsg: res.errorMsg,
+      enablePush: opts.pushFeedback,
+    });
     return;
   }
 
@@ -202,17 +316,24 @@ async function cmdRun(opts) {
     throw new Error(`Refusing path outside ${SCRIPTS_DIR}/*.py: ${targetRel}`);
   }
   const code = readScriptFromRemoteCommit(remoteCommit, targetRel);
-  const ok = await executeCodeInBlender(code, `${targetRel} @ ${remoteCommit.slice(0, 7)}`);
-  if (ok) {
-    saveState({ lastCommit: remoteCommit });
-  }
+  const res = await executeCodeInBlender(code, `${targetRel} @ ${remoteCommit.slice(0, 7)}`);
+  const pushedHead = writeAndPushFeedback({
+    scriptPath: targetRel,
+    commitSha: remoteCommit,
+    ok: res.ok,
+    stdout: res.stdout,
+    errorMsg: res.errorMsg,
+    enablePush: opts.pushFeedback,
+  });
+  saveState({ lastCommit: pushedHead || remoteCommit });
 }
 
 async function cmdWatch(opts) {
   console.log(`========================================================`);
-  console.log(` Gemini <-> GitHub <-> Blender Bridge`);
+  console.log(` Gemini <-> GitHub <-> Blender Bridge (2-Way Feedback)`);
   console.log(` Repo branch : origin/${BRANCH}`);
   console.log(` Watch dir   : ${SCRIPTS_DIR}/*.py`);
+  console.log(` Feedback    : ${opts.pushFeedback ? `${FEEDBACK_DIR_REL}/ -> push origin/${BRANCH}` : 'OFF'}`);
   console.log(` Blender MCP : ${HOST}:${PORT}`);
   console.log(` Interval    : ${opts.interval}s`);
   console.log(` Auto-run    : ${opts.autoRun ? 'ON (executes new commits pushed to main)' : 'OFF (notify only; pass --auto-run to auto-execute)'}`);
@@ -257,7 +378,19 @@ async function cmdWatch(opts) {
         for (const relPath of changed) {
           try {
             const code = readScriptFromRemoteCommit(remoteCommit, relPath);
-            await executeCodeInBlender(code, `${relPath} @ ${remoteCommit.slice(0, 7)}`);
+            const res = await executeCodeInBlender(code, `${relPath} @ ${remoteCommit.slice(0, 7)}`);
+            const pushedHead = writeAndPushFeedback({
+              scriptPath: relPath,
+              commitSha: remoteCommit,
+              ok: res.ok,
+              stdout: res.stdout,
+              errorMsg: res.errorMsg,
+              enablePush: opts.pushFeedback,
+            });
+            if (pushedHead) {
+              state.lastCommit = pushedHead;
+              saveState(state);
+            }
           } catch (err) {
             console.error(`[ERR] Failed to execute ${relPath}:`, err.message);
           }
@@ -285,8 +418,8 @@ async function main() {
   } else {
     console.log(`Usage:
   node blender_bridge.mjs ping
-  node blender_bridge.mjs run [blender_scripts/latest.py] [--no-pull]
-  node blender_bridge.mjs watch [--auto-run] [--interval 5]`);
+  node blender_bridge.mjs run [blender_scripts/latest.py] [--no-pull] [--no-feedback]
+  node blender_bridge.mjs watch [--auto-run] [--no-feedback] [--interval 5]`);
     process.exit(1);
   }
 }
