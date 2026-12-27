@@ -13,14 +13,11 @@
 4. 自动探测本地素材包目录（audio_wav/ 与 keyframes/），在 VSE 自动铺入 11 条干声配音、
    中文字幕条与花字（#04 CPU烧干了 / #12 黑白定格），以及可选隐藏参考首帧轨。
 5. 支持通过 blender_bridge.mjs 自动进行构图坐标体检并渲染 4 镜预览图回传至 GitHub。
-
-使用说明：
-- 直接在 Blender 5.3.1 脚本编辑器或通过 blender_bridge.mjs 运行即可生成完整 3D 工程。
-- 如需自动挂载音频与首帧参考，请将下方 PACK_DIR 指向你解压后的素材包目录（包含 audio_wav/）。
 """
 
 import math
 import os
+import traceback as _tb
 import bpy
 import bmesh
 from mathutils import Vector, Euler
@@ -178,6 +175,25 @@ SHOTS = [
 ]
 
 CREATED_OBJECTS = []
+LOG_LINES = []
+
+
+def log(msg):
+    text = str(msg)
+    LOG_LINES.append(text)
+    print(text)
+
+
+def flush_script_log():
+    feedback_dir = globals().get("BLENDER_FEEDBACK_DIR") or os.environ.get("BLENDER_FEEDBACK_DIR") or ""
+    if not feedback_dir:
+        return
+    try:
+        os.makedirs(feedback_dir, exist_ok=True)
+        with open(os.path.join(feedback_dir, "script_log.txt"), "w", encoding="utf-8") as fp:
+            fp.write("\n".join(LOG_LINES) + "\n")
+    except Exception:
+        pass
 
 
 # ==============================================================================
@@ -186,7 +202,6 @@ CREATED_OBJECTS = []
 def clear_current_scene():
     """清理当前场景中的旧对象、集合、标记与 VSE 轨道（不恢复出厂设置）。"""
     scene = bpy.context.scene
-
     scene.timeline_markers.clear()
 
     if scene.sequence_editor is not None:
@@ -552,7 +567,7 @@ def setup_bw_freeze_compositor(bw_start_frame):
         sat_input.default_value = 0.0
         sat_input.keyframe_insert("default_value", frame=bw_start_frame)
     except Exception as exc:
-        print(f"[Compositor] 跳过黑白节点自动配置（可手动在合成器添加 Hue/Saturation）：{exc}")
+        log(f"[Compositor] 跳过黑白节点自动配置：{exc}")
 
 
 # ==============================================================================
@@ -1277,7 +1292,7 @@ def setup_vse(shot_ranges):
                         snd.frame_final_duration = int(round(shot["trim_s"] * FPS))
                     loaded_audio += 1
                 except Exception as exc:
-                    print(f"[VSE] 音频加载失败 {wav_path}: {exc}")
+                    log(f"[VSE] 音频加载失败 {wav_path}: {exc}")
 
         if pack_dir and shot["kf"]:
             kf_path = os.path.join(pack_dir, "keyframes", shot["kf"])
@@ -1322,7 +1337,7 @@ def setup_vse(shot_ranges):
                     t.font = cjk_font
                 created_subs += 1
             except Exception as exc:
-                print(f"[VSE] 字幕创建失败 Sub_{sid}_{idx}: {exc}")
+                log(f"[VSE] 字幕创建失败 Sub_{sid}_{idx}: {exc}")
 
     return pack_dir, loaded_audio, loaded_kfs, created_subs
 
@@ -1354,7 +1369,7 @@ def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, ca
     orig_frame = scene.frame_current
     orig_samples = getattr(scene.eevee, "taa_render_samples", None) if hasattr(scene, "eevee") else None
 
-    print("--- 构图坐标自检 (u, v ∈ [0, 1] 表示在画面内) ---")
+    log("--- 构图坐标自检 (u, v ∈ [0, 1] 表示在画面内) ---")
     rendered_files = []
 
     for label, sid, frame_num, cam_name in checks:
@@ -1375,7 +1390,7 @@ def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, ca
             in_view = (0.0 <= co.x <= 1.0) and (0.0 <= co.y <= 1.0) and (co.z > 0.0)
             mark = "IN" if in_view else "OUT"
             parts.append(f"{pname}=({co.x:.2f},{co.y:.2f},{mark})")
-        print(f"  [{label} @ F{frame_num} | {cam_name}] " + " | ".join(parts))
+        log(f"  [{label} @ F{frame_num} | {cam_name}] " + " | ".join(parts))
 
         if previews_dir:
             try:
@@ -1391,7 +1406,7 @@ def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, ca
                 if os.path.isfile(out_path):
                     rendered_files.append(os.path.basename(out_path))
             except Exception as exc:
-                print(f"  [Preview] 渲染 {label} 失败：{exc}")
+                log(f"  [Preview] 渲染 {label} 失败：{exc}")
 
     scene.render.resolution_x = orig_rx
     scene.render.resolution_y = orig_ry
@@ -1435,22 +1450,28 @@ def main():
     for obj in CREATED_OBJECTS:
         by_type[obj.type] = by_type.get(obj.type, 0) + 1
 
-    print("=" * 68)
-    print("《和女朋友聊AI》Blender 5.3.1 情景短剧工程构建完成！")
-    print(f"画幅与帧率：{RES_X}x{RES_Y} (9:16 竖屏) @ {FPS}fps")
-    print(f"时间轴总长：Frame 1 ~ {bpy.context.scene.frame_end} ({bpy.context.scene.frame_end / FPS:.2f}s，共 {len(SHOTS)} 镜)")
-    print(f"#12 黑白定格起始帧：Frame {bw_freeze_frame}")
-    print(f"创建对象总计：{len(CREATED_OBJECTS)} 个 | 分类统计：{by_type}")
-    print(f"集合结构：{[c.name for c in bpy.data.collections]}")
-    print(f"三机位镜头：{list(cams.keys())}")
-    print(f"VSE 状态：字幕条 {created_subs} 条 | 配音 {loaded_audio}/11 条 | 首帧参考 {loaded_kfs}/12 张")
-    print(f"预览图回传：{rendered_previews if rendered_previews else '未触发（通过 blender_bridge.mjs 运行时自动生成）'}")
+    log("=" * 68)
+    log("《和女朋友聊AI》Blender 5.3.1 情景短剧工程构建完成！")
+    log(f"画幅与帧率：{RES_X}x{RES_Y} (9:16 竖屏) @ {FPS}fps")
+    log(f"时间轴总长：Frame 1 ~ {bpy.context.scene.frame_end} ({bpy.context.scene.frame_end / FPS:.2f}s，共 {len(SHOTS)} 镜)")
+    log(f"#12 黑白定格起始帧：Frame {bw_freeze_frame}")
+    log(f"创建对象总计：{len(CREATED_OBJECTS)} 个 | 分类统计：{by_type}")
+    log(f"集合结构：{[c.name for c in bpy.data.collections]}")
+    log(f"三机位镜头：{list(cams.keys())}")
+    log(f"VSE 状态：字幕条 {created_subs} 条 | 配音 {loaded_audio}/11 条 | 首帧参考 {loaded_kfs}/12 张")
+    log(f"预览图回传：{rendered_previews if rendered_previews else '未触发（通过 blender_bridge.mjs 运行时自动生成）'}")
     if not pack_dir:
-        print("提示：未自动探测到 audio_wav/ 目录。如需自动导入配音与首帧参考，请将脚本顶部 PACK_DIR 设为素材包解压路径后重新运行。")
+        log("提示：未自动探测到 audio_wav/ 目录。如需自动导入配音与首帧参考，请将脚本顶部 PACK_DIR 设为素材包解压路径后重新运行。")
     else:
-        print(f"已挂载本地素材包目录：{pack_dir}")
-    print("=" * 68)
+        log(f"已挂载本地素材包目录：{pack_dir}")
+    log("=" * 68)
 
 
-if __name__ == "__main__":
+try:
     main()
+except Exception as _exc:
+    log("[FATAL ERROR] " + repr(_exc))
+    log(_tb.format_exc())
+    raise
+finally:
+    flush_script_log()
