@@ -1,18 +1,14 @@
 """
-《和女朋友聊AI》12镜情景短剧 —— Blender 5.3.1 一体化场景、角色、三机位切镜与 VSE 音字工程脚本
+《和女朋友聊AI》12镜情景短剧 —— Blender 5.3.1 一体化场景、角色、三机位切镜与 VSE 成片工程脚本
 
-功能亮点：
-1. 高还原现代温馨客厅 3D 实景棚（浅米色墙面、橡木地板与地毯、左侧落地窗与双层窗帘、
-   浅灰三人布艺沙发与抱枕、原木茶几与茶具、亚麻落地灯、极简挂画、壁挂空调、窗边绿植）。
-2. 风格化 3D 双角色（男主深灰短袖无眼镜 + 女主米白针织高丸子头细金圆框眼镜），
-   带层级控制器与完整 12 镜表演动画（头部转向、说话口型、举手机、吃薯片、震惊张嘴、
-   拍手庆祝、抱胸补刀、瘫软石化等）+ 核心道具（发光手机、红袋番茄味薯片）。
-3. 竖屏 9:16 (1080x1920, 24fps) 三机位摄制组（A 双人中景/全景、B 女主特写、C 男主特写），
-   通过时间轴 Marker 自动切镜，完整覆盖 12 镜约 64.1 秒节奏（#02 依约定裁至 6.35s，
-   #04 含 0.5s 死机定格，#12 含 2.5s 快速推镜 + 1.5s 黑白定格）。
-4. 自动探测本地素材包目录（audio_wav/ 与 keyframes/），在 VSE 自动铺入 11 条干声配音、
-   中文字幕条与花字（#04 CPU烧干了 / #12 黑白定格），以及可选隐藏参考首帧轨。
-5. 支持通过 blender_bridge.mjs 自动进行构图坐标体检并渲染 4 镜预览图回传至 GitHub。
+v2 迭代优化：
+- 修正 3D 相机朝 -Y 视角的左右坐标映射：画面左侧为 +X（男主、落地窗、窗帘、落地灯、壁挂空调），
+  画面右侧为 -X（女主、红袋薯片、极简挂画），100% 还原分镜参考构图。
+- 优化三机位焦段与中心构图（A 机位双人留白舒适，B/C 单人特写居中）。
+- 修复 Blender 5.3.1 VSE `new_effect(..., length=...)` 参数变更，18 条中文字幕与花字全部正常创建。
+- 创建独立合成成片场景 `VSE_Master_Edit`（Channel 1 主 3D 场景 + Channel 2 配音 + Channel 4 字幕），
+  预配 1080x1920 24fps H.264 MP4 输出参数；同时保持主场景 `Scene` 独立，避免预览黑屏。
+- 增强本机音频自动探测（含桌面、下载、仓库目录及 D:\\ComfyUI\\assets\\tts_hybrid 等）。
 """
 
 import math
@@ -24,15 +20,14 @@ from mathutils import Vector, Euler
 from bpy_extras.object_utils import world_to_camera_view
 
 # ==============================================================================
-# 0. 用户可配置路径（指向解压后的 he_nvpengyou_liao_ai_blender_pack 目录）
+# 0. 用户可配置路径（留空则自动探测本机常见目录）
 # ==============================================================================
-PACK_DIR = ""  # 留空则自动尝试在脚本同级目录或常见路径查找
+PACK_DIR = ""
 
 FPS = 24
 RES_X = 1080
 RES_Y = 1920
 
-# 12 镜精确时间表（基于 audio_wav 实测时长，shot_02 按 README 裁至 6.35s）
 SHOTS = [
     {
         "id": "01",
@@ -72,7 +67,7 @@ SHOTS = [
     {
         "id": "04",
         "cam": "Cam_C_BoyCU",
-        "dur_s": 1.990,  # 1.490s 音频 + 0.50s 死机定格
+        "dur_s": 1.990,
         "wav": "shot_04.wav",
         "trim_s": None,
         "kf": "kf_04.png",
@@ -164,7 +159,7 @@ SHOTS = [
     {
         "id": "12",
         "cam": "Cam_C_BoyCU",
-        "dur_s": 4.000,  # 2.50s 推镜 + 1.50s 黑白定格
+        "dur_s": 4.000,
         "wav": None,
         "trim_s": None,
         "kf": "kf_12.png",
@@ -197,10 +192,21 @@ def flush_script_log():
 
 
 # ==============================================================================
-# 1. 基础工具函数（Blender 5.3.1 安全兼容）
+# 1. 基础工具函数
 # ==============================================================================
 def clear_current_scene():
-    """清理当前场景中的旧对象、集合、标记与 VSE 轨道（不恢复出厂设置）。"""
+    """清理旧场景数据与旧 VSE 场景（不恢复出厂设置）。"""
+    # 确保当前激活主场景不是 VSE_Master_Edit
+    if bpy.context.scene.name == "VSE_Master_Edit":
+        other = next((s for s in bpy.data.scenes if s.name != "VSE_Master_Edit"), None)
+        if other is not None:
+            bpy.context.window.scene = other
+
+    # 删除旧 VSE_Master_Edit 场景
+    vse_sc = bpy.data.scenes.get("VSE_Master_Edit")
+    if vse_sc is not None and len(bpy.data.scenes) > 1:
+        bpy.data.scenes.remove(vse_sc)
+
     scene = bpy.context.scene
     scene.timeline_markers.clear()
 
@@ -313,12 +319,11 @@ def make_material(
 
     links.new(bsdf.outputs["BSDF"], out.inputs["Surface"])
 
-    if alpha < 1.0:
-        if hasattr(mat, "blend_method"):
-            try:
-                mat.blend_method = "BLEND"
-            except Exception:
-                pass
+    if alpha < 1.0 and hasattr(mat, "blend_method"):
+        try:
+            mat.blend_method = "BLEND"
+        except Exception:
+            pass
     return mat
 
 
@@ -483,12 +488,12 @@ def kf_scale(obj, frame, scale):
 # ==============================================================================
 # 2. 渲染、色彩管理与合成器配置（含 #12 黑白定格效果）
 # ==============================================================================
-def configure_scene():
-    scene = bpy.context.scene
+def configure_scene(scene):
     scene.render.fps = FPS
     scene.render.resolution_x = RES_X
     scene.render.resolution_y = RES_Y
     scene.render.resolution_percentage = 100
+    scene.render.use_sequencer = False
 
     engine_prop = scene.render.bl_rna.properties["engine"]
     valid_engines = {item.identifier for item in engine_prop.enum_items}
@@ -505,7 +510,7 @@ def configure_scene():
             scene.view_settings.view_transform = "Filmic"
         except Exception:
             pass
-    scene.view_settings.exposure = 0.15
+    scene.view_settings.exposure = 0.20
 
     if scene.world is None:
         scene.world = bpy.data.worlds.new("WarmLivingRoomWorld")
@@ -514,11 +519,10 @@ def configure_scene():
     bg = next((n for n in nt.nodes if n.type == "BACKGROUND"), None)
     if bg is not None:
         bg.inputs[0].default_value = (0.95, 0.88, 0.78, 1.0)
-        bg.inputs[1].default_value = 0.25
+        bg.inputs[1].default_value = 0.30
 
 
 def setup_bw_freeze_compositor(bw_start_frame):
-    """配置合成器 Hue/Saturation 节点，在 #12 黑白定格处瞬间降饱和度至 0。"""
     scene = bpy.context.scene
     try:
         nt = None
@@ -541,7 +545,6 @@ def setup_bw_freeze_compositor(bw_start_frame):
 
         rl = nodes.new("CompositorNodeRLayers")
         rl.location = (-300, 0)
-
         hsv = nodes.new("CompositorNodeHueSat")
         hsv.location = (0, 0)
 
@@ -563,7 +566,6 @@ def setup_bw_freeze_compositor(bw_start_frame):
         sat_input.default_value = 1.0
         sat_input.keyframe_insert("default_value", frame=1)
         sat_input.keyframe_insert("default_value", frame=max(1, bw_start_frame - 1))
-
         sat_input.default_value = 0.0
         sat_input.keyframe_insert("default_value", frame=bw_start_frame)
     except Exception as exc:
@@ -571,7 +573,7 @@ def setup_bw_freeze_compositor(bw_start_frame):
 
 
 # ==============================================================================
-# 3. 场景搭建：现代温馨客厅（对照 ref_sofa_landscape & ref_sofa_9x16）
+# 3. 场景搭建（相机朝 -Y：+X 为画面左侧，-X 为画面右侧）
 # ==============================================================================
 def build_living_room(col):
     mats = {
@@ -608,23 +610,26 @@ def build_living_room(col):
 
     make_box("Room_Wall_Back", (6.2, 0.16, 3.0), (0.0, -0.73, 1.5), col, mats["wall"])
     make_box("Room_Baseboard_Back", (6.0, 0.025, 0.10), (0.0, -0.64, 0.05), col, mats["baseboard"])
-    make_box("Room_Wall_Right", (0.16, 5.2, 3.0), (2.65, 0.8, 1.5), col, mats["wall"])
+    # 画面右侧实墙 (-X)
+    make_box("Room_Wall_Right", (0.16, 5.2, 3.0), (-2.65, 0.8, 1.5), col, mats["wall"])
     make_box("Room_Ceiling", (6.2, 5.2, 0.12), (0.0, 0.8, 3.06), col, mats["wall"])
 
-    make_box("Room_Wall_LeftBack", (0.16, 0.85, 3.0), (-2.45, -0.30, 1.5), col, mats["wall"])
-    make_box("Room_Wall_LeftFront", (0.16, 1.25, 3.0), (-2.45, 2.85, 1.5), col, mats["wall"])
-    make_box("Room_Window_TopHeader", (0.18, 2.2, 0.45), (-2.45, 1.15, 2.78), col, mats["wall"])
-    make_box("Room_Window_FrameL", (0.08, 0.06, 2.55), (-2.42, 0.14, 1.28), col, mats["win_frame"])
-    make_box("Room_Window_FrameR", (0.08, 0.06, 2.55), (-2.42, 2.18, 1.28), col, mats["win_frame"])
-    make_box("Room_Window_Mullion", (0.06, 0.05, 2.55), (-2.42, 1.16, 1.28), col, mats["win_frame"])
+    # 画面左侧落地窗 (+X)
+    make_box("Room_Wall_LeftBack", (0.16, 0.85, 3.0), (2.45, -0.30, 1.5), col, mats["wall"])
+    make_box("Room_Wall_LeftFront", (0.16, 1.25, 3.0), (2.45, 2.85, 1.5), col, mats["wall"])
+    make_box("Room_Window_TopHeader", (0.18, 2.2, 0.45), (2.45, 1.15, 2.78), col, mats["wall"])
+    make_box("Room_Window_FrameL", (0.08, 0.06, 2.55), (2.42, 0.14, 1.28), col, mats["win_frame"])
+    make_box("Room_Window_FrameR", (0.08, 0.06, 2.55), (2.42, 2.18, 1.28), col, mats["win_frame"])
+    make_box("Room_Window_Mullion", (0.06, 0.05, 2.55), (2.42, 1.16, 1.28), col, mats["win_frame"])
 
+    # 画面左侧窗帘 (+X)
     for i in range(6):
         y_pos = -0.52 + i * 0.14
         make_cylinder(
             f"Curtain_Drape_{i+1}",
             radius=0.075,
             depth=2.72,
-            location=(-2.22 + (i % 2) * 0.025, y_pos, 1.38),
+            location=(2.22 - (i % 2) * 0.025, y_pos, 1.38),
             col=col,
             mat=mats["curtain_drape"],
             vertices=16,
@@ -635,12 +640,13 @@ def build_living_room(col):
             f"Curtain_Sheer_{i+1}",
             radius=0.055,
             depth=2.68,
-            location=(-2.30 + (i % 2) * 0.02, y_pos, 1.36),
+            location=(2.30 - (i % 2) * 0.02, y_pos, 1.36),
             col=col,
             mat=mats["curtain_sheer"],
             vertices=14,
         )
 
+    # 浅灰色三人布艺沙发
     sofa_root = make_empty("Sofa_Root", (0.0, 0.0, 0.0), col)
     make_box("Sofa_Base", (2.28, 0.90, 0.20), (0.0, 0.02, 0.20), col, mats["sofa"], bevel=0.03, parent=sofa_root)
     for idx, (lx, ly) in enumerate([(-1.02, -0.34), (1.02, -0.34), (-1.02, 0.38), (1.02, 0.38)], 1):
@@ -669,39 +675,41 @@ def build_living_room(col):
             rotation=(math.radians(-10), 0, 0),
             parent=sofa_root,
         )
-    make_box("Sofa_Arm_Left", (0.18, 0.88, 0.52), (-1.12, 0.02, 0.46), col, mats["sofa"], bevel=0.05, segments=3, parent=sofa_root)
-    make_box("Sofa_Arm_Right", (0.18, 0.88, 0.52), (1.12, 0.02, 0.46), col, mats["sofa"], bevel=0.05, segments=3, parent=sofa_root)
+    make_box("Sofa_Arm_Left", (0.18, 0.88, 0.52), (1.12, 0.02, 0.46), col, mats["sofa"], bevel=0.05, segments=3, parent=sofa_root)
+    make_box("Sofa_Arm_Right", (0.18, 0.88, 0.52), (-1.12, 0.02, 0.46), col, mats["sofa"], bevel=0.05, segments=3, parent=sofa_root)
     make_box(
         "Sofa_Pillow_Left",
         (0.38, 0.15, 0.38),
-        (-0.92, -0.05, 0.62),
+        (0.92, -0.05, 0.62),
         col,
         mats["pillow_cream"],
         bevel=0.065,
         segments=3,
-        rotation=(math.radians(-14), math.radians(8), math.radians(24)),
+        rotation=(math.radians(-14), math.radians(-8), math.radians(-24)),
         parent=sofa_root,
     )
     make_box(
         "Sofa_Pillow_Right",
         (0.38, 0.15, 0.38),
-        (0.92, -0.05, 0.62),
+        (-0.92, -0.05, 0.62),
         col,
         mats["pillow_camel"],
         bevel=0.065,
         segments=3,
-        rotation=(math.radians(-14), math.radians(-8), math.radians(-26)),
+        rotation=(math.radians(-14), math.radians(8), math.radians(26)),
         parent=sofa_root,
     )
 
+    # 原木茶几
     table_root = make_empty("CoffeeTable_Root", (0.0, 1.12, 0.0), col)
     make_box("CoffeeTable_Top", (1.26, 0.62, 0.042), (0.0, 0.0, 0.42), col, mats["oak"], bevel=0.01, parent=table_root)
     for idx, (tx, ty) in enumerate([(-0.54, -0.24), (0.54, -0.24), (-0.54, 0.24), (0.54, 0.24)], 1):
         make_cylinder(f"CoffeeTable_Leg_{idx}", 0.024, 0.40, (tx, ty, 0.20), col, mats["oak"], vertices=14, parent=table_root)
-    make_box("Table_TissueBox", (0.20, 0.11, 0.085), (0.05, 0.04, 0.483), col, mats["pillow_cream"], bevel=0.01, parent=table_root)
-    make_cylinder("Table_Mug", 0.04, 0.09, (-0.34, -0.08, 0.486), col, mats["ceramic"], vertices=20, parent=table_root)
+    make_box("Table_TissueBox", (0.20, 0.11, 0.085), (-0.05, 0.04, 0.483), col, mats["pillow_cream"], bevel=0.01, parent=table_root)
+    make_cylinder("Table_Mug", 0.04, 0.09, (0.34, -0.08, 0.486), col, mats["ceramic"], vertices=20, parent=table_root)
 
-    lamp_root = make_empty("FloorLamp_Root", (-1.52, -0.32, 0.0), col)
+    # 画面左侧角落亚麻落地灯 (+X)
+    lamp_root = make_empty("FloorLamp_Root", (1.42, -0.32, 0.0), col)
     make_cylinder("FloorLamp_Base", 0.16, 0.025, (0.0, 0.0, 0.0125), col, mats["oak"], vertices=24, parent=lamp_root)
     make_cylinder("FloorLamp_Pole", 0.015, 1.48, (0.0, 0.0, 0.74), col, mats["oak"], vertices=16, parent=lamp_root)
     make_cylinder(
@@ -716,16 +724,19 @@ def build_living_room(col):
         parent=lamp_root,
     )
 
-    ac_root = make_empty("Wall_AC_Root", (-0.82, -0.54, 2.22), col)
+    # 画面左上方白色壁挂空调 (+X)
+    ac_root = make_empty("Wall_AC_Root", (0.78, -0.54, 2.18), col)
     make_box("Wall_AC_Body", (0.94, 0.21, 0.29), (0.0, 0.0, 0.0), col, mats["ac_white"], bevel=0.035, segments=3, parent=ac_root)
     make_box("Wall_AC_Vent", (0.80, 0.03, 0.045), (0.0, 0.10, -0.095), col, mats["ac_vent"], bevel=0.006, parent=ac_root)
 
-    art_root = make_empty("Wall_Art_Root", (0.95, -0.62, 1.72), col)
+    # 画面右侧极简木框画 (-X)
+    art_root = make_empty("Wall_Art_Root", (-0.92, -0.62, 1.68), col)
     make_box("Wall_Art_Frame", (0.76, 0.035, 0.58), (0.0, 0.0, 0.0), col, mats["frame_wood"], bevel=0.005, parent=art_root)
     make_box("Wall_Art_Canvas", (0.68, 0.02, 0.50), (0.0, 0.012, 0.0), col, mats["art_canvas"], parent=art_root)
     make_box("Wall_Art_Horizon", (0.56, 0.008, 0.14), (0.0, 0.023, -0.05), col, mats["art_ink"], parent=art_root)
 
-    plant_root = make_empty("Corner_Plant_Root", (-1.92, 0.45, 0.0), col)
+    # 画面左侧窗边绿植 (+X)
+    plant_root = make_empty("Corner_Plant_Root", (1.92, 0.45, 0.0), col)
     make_cylinder("Plant_Pot", 0.14, 0.28, (0.0, 0.0, 0.14), col, mats["pot"], radius2=0.17, vertices=20, parent=plant_root)
     for i in range(7):
         ang = i * (2.0 * math.pi / 7.0)
@@ -744,49 +755,49 @@ def build_living_room(col):
 
 
 # ==============================================================================
-# 4. 灯光布置：午后暖阳光 + 室内柔和补光 + 落地灯暖光
+# 4. 灯光布置（左侧 +X 窗外暖阳照入）
 # ==============================================================================
 def build_lighting(col):
     win_data = bpy.data.lights.new("Light_Window_Key", type="AREA")
-    win_data.energy = 260.0
+    win_data.energy = 280.0
     win_data.color = (1.0, 0.90, 0.76)
     win_data.shape = "RECTANGLE"
     win_data.size = 1.8
     win_data.size_y = 2.2
     win_obj = bpy.data.objects.new("Light_Window_Key", win_data)
-    win_obj.location = (-2.15, 0.95, 1.65)
-    win_obj.rotation_euler = Euler((math.radians(72), math.radians(10), math.radians(-62)), "XYZ")
+    win_obj.location = (2.15, 0.95, 1.65)
+    win_obj.rotation_euler = Euler((math.radians(72), math.radians(-10), math.radians(62)), "XYZ")
     link_obj(win_obj, col)
 
     sun_data = bpy.data.lights.new("Light_Afternoon_Sun", type="SUN")
-    sun_data.energy = 1.6
+    sun_data.energy = 1.8
     sun_data.color = (1.0, 0.88, 0.72)
     sun_data.angle = math.radians(4.5)
     sun_obj = bpy.data.objects.new("Light_Afternoon_Sun", sun_data)
-    sun_obj.location = (-3.0, 1.5, 3.0)
-    sun_obj.rotation_euler = Euler((math.radians(52), math.radians(18), math.radians(-58)), "XYZ")
+    sun_obj.location = (3.0, 1.5, 3.0)
+    sun_obj.rotation_euler = Euler((math.radians(52), math.radians(-18), math.radians(58)), "XYZ")
     link_obj(sun_obj, col)
 
     fill_data = bpy.data.lights.new("Light_Room_Fill", type="AREA")
-    fill_data.energy = 75.0
+    fill_data.energy = 85.0
     fill_data.color = (0.96, 0.94, 0.92)
     fill_data.size = 2.0
     fill_obj = bpy.data.objects.new("Light_Room_Fill", fill_data)
-    fill_obj.location = (1.8, 2.2, 2.0)
-    fill_obj.rotation_euler = Euler((math.radians(65), 0.0, math.radians(38)), "XYZ")
+    fill_obj.location = (-1.8, 2.2, 2.0)
+    fill_obj.rotation_euler = Euler((math.radians(65), 0.0, math.radians(-38)), "XYZ")
     link_obj(fill_obj, col)
 
     lamp_data = bpy.data.lights.new("Light_FloorLamp_Warm", type="POINT")
-    lamp_data.energy = 42.0
+    lamp_data.energy = 45.0
     lamp_data.color = (1.0, 0.78, 0.48)
     lamp_data.shadow_soft_size = 0.22
     lamp_obj = bpy.data.objects.new("Light_FloorLamp_Warm", lamp_data)
-    lamp_obj.location = (-1.52, -0.32, 1.50)
+    lamp_obj.location = (1.42, -0.32, 1.50)
     link_obj(lamp_obj, col)
 
 
 # ==============================================================================
-# 5. 风格化 3D 角色搭建（带可动头部、躯干、手臂、表情五官）
+# 5. 风格化 3D 角色（男主在画面左侧 +0.34，女主在画面右侧 -0.34）
 # ==============================================================================
 def build_character(name_prefix, seat_x, is_girl, col):
     skin = make_material(
@@ -972,7 +983,7 @@ def build_character(name_prefix, seat_x, is_girl, col):
 
 
 # ==============================================================================
-# 6. 核心视觉道具：黑色智能手机 + 鲜红亮面番茄味薯片袋
+# 6. 核心道具（手机在男主 +X 侧，红袋薯片在女主 -X 侧）
 # ==============================================================================
 def build_props(col):
     phone_body_mat = make_material("Mat_Phone_BlackBody", (0.03, 0.03, 0.035, 1.0), roughness=0.22, metallic=0.6)
@@ -987,11 +998,11 @@ def build_props(col):
     chips_gold_mat = make_material("Mat_Chips_Golden", (0.92, 0.68, 0.16, 1.0), roughness=0.65)
     tomato_mat = make_material("Mat_Chips_TomatoIcon", (0.95, 0.16, 0.08, 1.0), roughness=0.3)
 
-    phone = make_empty("Prop_Phone_Ctrl", (-0.38, 0.36, 0.72), col, display_size=0.10)
+    phone = make_empty("Prop_Phone_Ctrl", (0.34, 0.36, 0.72), col, display_size=0.10)
     make_box("Prop_Phone_Body", (0.075, 0.009, 0.155), (0.0, 0.0, 0.0), col, phone_body_mat, bevel=0.004, parent=phone)
     make_box("Prop_Phone_Screen", (0.068, 0.002, 0.142), (0.0, -0.005, 0.0), col, phone_screen_mat, parent=phone)
 
-    chips = make_empty("Prop_ChipsBag_Ctrl", (0.36, 0.30, 0.62), col, display_size=0.12)
+    chips = make_empty("Prop_ChipsBag_Ctrl", (-0.34, 0.30, 0.62), col, display_size=0.12)
     make_box("Prop_Chips_Pouch", (0.18, 0.085, 0.24), (0.0, 0.0, 0.0), col, chips_bag_mat, bevel=0.028, segments=3, parent=chips)
     make_sphere("Prop_Chips_TomatoMark", 0.032, (0.0, 0.044, -0.02), col, tomato_mat, scale=(1.1, 0.25, 0.95), parent=chips)
     for i, (cx, cy, cz, rz) in enumerate([
@@ -1016,7 +1027,7 @@ def build_props(col):
 
 
 # ==============================================================================
-# 7. 三机位摄制组（A 双人中景、B 女主特写、C 男主特写）
+# 7. 三机位摄制组（修正左右与居中构图）
 # ==============================================================================
 def make_camera(name, location, target, lens, col):
     cam_data = bpy.data.cameras.new(name + "_Data")
@@ -1034,15 +1045,18 @@ def make_camera(name, location, target, lens, col):
 
 
 def build_cameras(col):
-    cam_a = make_camera("Cam_A_TwoShot", (0.12, 2.55, 1.08), (-0.02, 0.02, 0.94), lens=44.0, col=col)
-    cam_b = make_camera("Cam_B_GirlCU", (-0.18, 1.48, 1.12), (0.36, 0.04, 1.06), lens=68.0, col=col)
-    cam_c = make_camera("Cam_C_BoyCU", (0.20, 1.50, 1.15), (-0.38, 0.04, 1.09), lens=68.0, col=col)
+    # A 双人中景：男主在画面左 (~0.30)，女主在画面右 (~0.70)
+    cam_a = make_camera("Cam_A_TwoShot", (-0.04, 2.78, 1.06), (0.00, 0.02, 0.92), lens=38.0, col=col)
+    # B 女主特写（女主在 -0.34）：居中于 u ≈ 0.50
+    cam_b = make_camera("Cam_B_GirlCU", (0.14, 1.54, 1.10), (-0.34, 0.04, 1.04), lens=64.0, col=col)
+    # C 男主特写（男主在 +0.34）：居中于 u ≈ 0.50
+    cam_c = make_camera("Cam_C_BoyCU", (-0.14, 1.54, 1.13), (0.34, 0.04, 1.08), lens=64.0, col=col)
     bpy.context.scene.camera = cam_a
     return {"Cam_A_TwoShot": cam_a, "Cam_B_GirlCU": cam_b, "Cam_C_BoyCU": cam_c}
 
 
 # ==============================================================================
-# 8. 12 镜表演动画、相机切镜 Marker 与推镜 K 帧
+# 8. 12 镜表演动画与切镜 Marker
 # ==============================================================================
 def add_talk_mouth_keys(mouth_obj, f_start, f_end):
     f = f_start
@@ -1059,22 +1073,23 @@ def animate_12_shots(boy, girl, props, cams):
     shot_ranges = []
     cur_f = 1
 
+    # 男主在 +X，向右看女主为 +Z 旋转；女主在 -X，向左看男主为 -Z 旋转
     kf_rot(boy["torso"], 1, (0, 0, 0))
-    kf_rot(boy["head"], 1, (10, 0, -10))
+    kf_rot(boy["head"], 1, (10, 0, 10))
     kf_rot(boy["arm_L"], 1, (10, 0, 14))
     kf_rot(boy["arm_R"], 1, (10, 0, -14))
     kf_scale(boy["mouth"], 1, (1.2, 0.45, 0.35))
 
     kf_rot(girl["torso"], 1, (0, 0, 0))
-    kf_rot(girl["head"], 1, (4, 0, 12))
+    kf_rot(girl["head"], 1, (4, 0, -12))
     kf_rot(girl["arm_L"], 1, (0, 0, 8))
     kf_rot(girl["arm_R"], 1, (0, 0, -8))
     kf_scale(girl["mouth"], 1, (1.2, 0.45, 0.35))
 
-    kf_loc(props["phone"], 1, (-0.38, 0.36, 0.72))
+    kf_loc(props["phone"], 1, (0.34, 0.36, 0.72))
     kf_rot(props["phone"], 1, (22, 0, 0))
-    kf_loc(props["chips"], 1, (0.36, 0.30, 0.62))
-    kf_rot(props["chips"], 1, (-12, 0, -8))
+    kf_loc(props["chips"], 1, (-0.34, 0.30, 0.62))
+    kf_rot(props["chips"], 1, (-12, 0, 8))
 
     bw_freeze_frame = 1
 
@@ -1098,119 +1113,120 @@ def animate_12_shots(boy, girl, props, cams):
 
         if sid == "01":
             kf_rot(boy["head"], f0, (16, 0, 0))
-            kf_rot(boy["head"], f0 + 30, (2, 0, -28))
-            kf_rot(girl["head"], f0, (8, 0, 8))
-            kf_rot(girl["head"], f0 + int(n_frames * 0.76), (0, 0, 26))
+            kf_rot(boy["head"], f0 + 30, (2, 0, 26))
+            kf_rot(girl["head"], f0, (8, 0, -8))
+            kf_rot(girl["head"], f0 + int(n_frames * 0.76), (0, 0, -24))
 
         elif sid == "02":
-            kf_rot(boy["torso"], f0, (6, 0, -8))
-            kf_rot(boy["arm_R"], f0 + 10, (32, 0, -22))
-            kf_rot(boy["arm_R"], f0 + 70, (14, 0, -14))
+            kf_rot(boy["torso"], f0, (6, 0, 8))
+            kf_rot(boy["arm_L"], f0 + 10, (32, 0, 22))
+            kf_rot(boy["arm_L"], f0 + 70, (14, 0, 14))
             g_mid = f0 + int(n_frames * 0.62)
-            kf_rot(girl["head"], g_mid, (0, 0, 32))
-            kf_rot(girl["head"], g_mid + 10, (0, 0, 18))
-            kf_rot(girl["head"], g_mid + 20, (0, 0, 36))
+            kf_rot(girl["head"], g_mid, (0, 0, -30))
+            kf_rot(girl["head"], g_mid + 10, (0, 0, -16))
+            kf_rot(girl["head"], g_mid + 20, (0, 0, -34))
 
         elif sid == "03":
-            kf_rot(girl["torso"], f0, (0, 0, 4))
-            kf_rot(girl["head"], f0, (-6, 0, 22))
-            kf_rot(girl["head"], f1, (-8, 0, 22))
+            kf_rot(girl["torso"], f0, (0, 0, -4))
+            kf_rot(girl["head"], f0, (-6, 0, -20))
+            kf_rot(girl["head"], f1, (-8, 0, -20))
 
         elif sid == "04":
-            kf_rot(boy["torso"], f0, (-6, 0, -4))
-            kf_rot(boy["head"], f0, (-4, 0, -20))
+            kf_rot(boy["torso"], f0, (-6, 0, 4))
+            kf_rot(boy["head"], f0, (-4, 0, 18))
             kf_scale(boy["mouth"], f0 + 4, (1.15, 0.5, 1.65))
             kf_scale(boy["mouth"], f1, (1.15, 0.5, 1.65))
             for b in boy["brows"]:
                 kf_loc(b, f0, (b.location.x, b.location.y, 0.100))
                 kf_loc(b, f0 + 5, (b.location.x, b.location.y, 0.114))
-            kf_loc(props["phone"], f0 + 6, (-0.38, 0.36, 0.72))
-            kf_loc(props["phone"], f0 + 16, (-0.52, 0.14, 0.475))
-            kf_rot(props["phone"], f0 + 16, (90, 0, 28))
+            kf_loc(props["phone"], f0 + 6, (0.34, 0.36, 0.72))
+            kf_loc(props["phone"], f0 + 16, (0.48, 0.14, 0.475))
+            kf_rot(props["phone"], f0 + 16, (90, 0, -28))
 
         elif sid == "05":
             for b in boy["brows"]:
                 kf_loc(b, f0, (b.location.x, b.location.y, 0.100))
-            kf_rot(boy["torso"], f0, (-14, 0, -6))
-            kf_rot(boy["head"], f0, (-18, 0, -14))
+            kf_rot(boy["torso"], f0, (-14, 0, 6))
+            kf_rot(boy["head"], f0, (-18, 0, 14))
             kf_rot(boy["arm_L"], f0 + 12, (34, 0, 30))
             kf_rot(boy["arm_R"], f0 + 12, (38, 0, -32))
-            kf_rot(boy["torso"], f1 - 15, (6, 0, -10))
-            kf_rot(boy["head"], f1 - 15, (0, 0, -28))
-            kf_loc(props["chips"], f0, (0.28, 1.05, 0.56))
-            kf_rot(props["chips"], f0, (0, 0, 15))
+            kf_rot(boy["torso"], f1 - 15, (6, 0, 10))
+            kf_rot(boy["head"], f1 - 15, (0, 0, 26))
+            kf_loc(props["chips"], f0, (-0.28, 1.05, 0.56))
+            kf_rot(props["chips"], f0, (0, 0, -15))
 
         elif sid == "06":
-            kf_loc(props["chips"], f0, (0.36, 0.30, 0.62))
-            kf_rot(props["chips"], f0, (-12, 0, -8))
-            kf_rot(girl["torso"], f0, (6, 0, 12))
-            kf_rot(girl["head"], f0, (-4, 0, 32))
+            kf_loc(props["chips"], f0, (-0.34, 0.30, 0.62))
+            kf_rot(props["chips"], f0, (-12, 0, 8))
+            kf_rot(girl["torso"], f0, (6, 0, -12))
+            kf_rot(girl["head"], f0, (-4, 0, -30))
             b_mid = f0 + int(n_frames * 0.46)
-            kf_rot(boy["torso"], b_mid, (0, 0, -6))
+            kf_rot(boy["torso"], b_mid, (0, 0, 6))
             kf_rot(boy["arm_L"], b_mid + 6, (18, 0, 22))
             kf_rot(boy["arm_R"], b_mid + 6, (18, 0, -22))
 
         elif sid == "07":
-            kf_loc(cams["Cam_A_TwoShot"], f0 - 1, (0.12, 2.55, 1.08))
-            kf_loc(cams["Cam_A_TwoShot"], f0, (0.12, 2.85, 1.12))
-            kf_loc(props["chips"], f0, (0.28, 1.05, 0.56))
-            kf_rot(boy["torso"], f0, (-8, 0, -4))
-            kf_rot(boy["head"], f0, (0, 0, -26))
+            kf_loc(cams["Cam_A_TwoShot"], f0 - 1, (-0.04, 2.78, 1.06))
+            kf_loc(cams["Cam_A_TwoShot"], f0, (-0.04, 3.05, 1.10))
+            kf_loc(props["chips"], f0, (-0.28, 1.05, 0.56))
+            kf_rot(boy["torso"], f0, (-8, 0, 4))
+            kf_rot(boy["head"], f0, (0, 0, 24))
             for k in range(0, n_frames, 14):
                 kf = f0 + k
                 sway = 8 if (k // 14) % 2 == 0 else -8
-                kf_rot(girl["torso"], kf, (8, sway, 10))
+                kf_rot(girl["torso"], kf, (8, sway, -10))
                 kf_rot(girl["arm_L"], kf, (42, 0, -24 if sway > 0 else -12))
                 kf_rot(girl["arm_R"], kf, (42, 0, 24 if sway > 0 else 12))
 
         elif sid == "08":
-            kf_loc(cams["Cam_A_TwoShot"], f0, (0.04, 2.08, 1.06))
+            kf_loc(cams["Cam_A_TwoShot"], f0, (-0.02, 2.25, 1.05))
             kf_rot(boy["torso"], f0, (-22, 0, 0))
-            kf_rot(boy["head"], f0, (-10, 0, -8))
+            kf_rot(boy["head"], f0, (-10, 0, 8))
             kf_rot(boy["arm_L"], f0, (-10, 0, 8))
             kf_rot(boy["arm_R"], f0, (-10, 0, -8))
-            kf_rot(girl["torso"], f0, (14, 0, 22))
-            kf_rot(girl["head"], f0, (-4, 0, 34))
+            kf_rot(girl["torso"], f0, (14, 0, -22))
+            kf_rot(girl["head"], f0, (-4, 0, -32))
             kf_rot(girl["arm_L"], f0, (12, 0, 8))
             kf_rot(girl["arm_R"], f0, (12, 0, -8))
 
         elif sid == "09":
-            kf_loc(cams["Cam_A_TwoShot"], f0, (0.12, 2.55, 1.08))
-            kf_rot(boy["torso"], f0, (-18, 0, -4))
-            kf_rot(boy["arm_R"], f0 + 15, (28, 0, -20))
-            kf_rot(boy["arm_R"], f0 + 45, (4, 0, -10))
-            kf_rot(girl["torso"], f0, (0, 0, 12))
+            kf_loc(cams["Cam_A_TwoShot"], f0, (-0.04, 2.78, 1.06))
+            kf_rot(boy["torso"], f0, (-18, 0, 4))
+            kf_rot(boy["arm_L"], f0 + 15, (28, 0, 20))
+            kf_rot(boy["arm_L"], f0 + 45, (4, 0, 10))
+            kf_rot(girl["torso"], f0, (0, 0, -12))
             kf_rot(girl["arm_L"], f0 + 20, (24, 0, -34))
             kf_rot(girl["arm_R"], f0 + 20, (24, 0, 34))
-            kf_rot(girl["head"], f0 + int(n_frames * 0.56), (2, 0, 30))
+            kf_rot(girl["head"], f0 + int(n_frames * 0.56), (2, 0, -28))
 
         elif sid == "10":
-            kf_loc(props["chips"], f0, (0.36, 0.30, 0.62))
-            kf_rot(boy["torso"], f0, (14, 0, -14))
-            kf_rot(boy["head"], f0, (0, 0, -32))
+            kf_loc(props["chips"], f0, (-0.34, 0.30, 0.62))
+            kf_rot(boy["torso"], f0, (14, 0, 14))
+            kf_rot(boy["head"], f0, (0, 0, 30))
             kf_rot(boy["arm_L"], f0 + 4, (45, 0, 28))
             kf_rot(boy["arm_R"], f0 + 4, (45, 0, -28))
 
             sw = f0 + int(round(2.45 * FPS))
-            kf_rot(girl["arm_L"], sw, (36, 0, 22))
-            kf_rot(girl["arm_R"], sw, (10, 0, -10))
-            kf_rot(girl["head"], sw, (0, 0, 32))
-            kf_rot(boy["torso"], sw + 24, (-4, 0, -10))
+            kf_rot(girl["arm_R"], sw, (36, 0, -22))
+            kf_rot(girl["arm_L"], sw, (10, 0, 10))
+            kf_rot(girl["head"], sw, (0, 0, -30))
+            kf_rot(boy["torso"], sw + 24, (-4, 0, 10))
 
         elif sid == "11":
-            kf_rot(girl["torso"], f0, (4, 0, 10))
-            kf_rot(girl["head"], f0, (4, 4, 24))
+            kf_rot(girl["torso"], f0, (4, 0, -10))
+            kf_rot(girl["head"], f0, (4, -4, -22))
             kf_rot(girl["arm_L"], f0, (10, 0, 8))
             kf_rot(girl["arm_R"], f0, (10, 0, -8))
 
         elif sid == "12":
+            # 2.5s 快速推镜到男主脸部居中 + 1.5s 黑白定格
             bw_freeze_frame = f0 + int(round(2.50 * FPS))
-            kf_rot(boy["torso"], f0, (-12, 0, -4))
-            kf_rot(boy["head"], f0, (-4, 0, -18))
+            kf_rot(boy["torso"], f0, (-12, 0, 4))
+            kf_rot(boy["head"], f0, (-4, 0, 16))
             kf_scale(boy["mouth"], f0, (1.1, 0.5, 1.35))
-            kf_loc(cams["Cam_C_BoyCU"], f0, (0.20, 1.50, 1.15))
-            kf_loc(cams["Cam_C_BoyCU"], bw_freeze_frame, (0.04, 1.06, 1.13))
-            kf_loc(cams["Cam_C_BoyCU"], f1, (0.04, 1.06, 1.13))
+            kf_loc(cams["Cam_C_BoyCU"], f0, (-0.14, 1.54, 1.13))
+            kf_loc(cams["Cam_C_BoyCU"], bw_freeze_frame, (0.04, 1.08, 1.12))
+            kf_loc(cams["Cam_C_BoyCU"], f1, (0.04, 1.08, 1.12))
 
         cur_f = f1 + 1
 
@@ -1221,31 +1237,56 @@ def animate_12_shots(boy, girl, props, cams):
 
 
 # ==============================================================================
-# 9. VSE 自动铺轨：11 条音频 + 中文字幕条 + 可选隐藏首帧参考轨
+# 9. 本机音频自动探测与独立 VSE 成片场景（3D 画面 + 配音 + 中文字幕）
 # ==============================================================================
-def detect_pack_dir():
+def detect_audio_and_kf_dirs():
     candidates = []
     if PACK_DIR:
         candidates.append(PACK_DIR)
     repo_dir = globals().get("BLENDER_REPO_DIR") or ""
-    if repo_dir:
-        candidates.append(repo_dir)
-        candidates.append(os.path.join(repo_dir, "he_nvpengyou_liao_ai_blender_pack"))
-    try:
-        blend_dir = bpy.path.abspath("//")
-        if blend_dir:
-            candidates.append(blend_dir)
-            candidates.append(os.path.join(blend_dir, "he_nvpengyou_liao_ai_blender_pack"))
-    except Exception:
-        pass
-    for base in (os.getcwd(), os.path.expanduser("~/Desktop"), os.path.expanduser("~/Downloads")):
-        candidates.append(base)
-        candidates.append(os.path.join(base, "he_nvpengyou_liao_ai_blender_pack"))
+    home = os.path.expanduser("~")
+    bases = [
+        repo_dir,
+        os.path.join(home, "Desktop"),
+        os.path.join(home, "Downloads"),
+        os.path.join(home, "Documents"),
+        r"D:\ComfyUI\assets\tts_hybrid",
+        r"D:\ComfyUI\assets",
+        "D:\\",
+        "C:\\",
+    ]
+    for b in bases:
+        if not b or not os.path.isdir(b):
+            continue
+        candidates.append(b)
+        candidates.append(os.path.join(b, "he_nvpengyou_liao_ai_blender_pack"))
+        # 扫描 1 层子目录找 audio_wav 或直接包含 shot_01.wav 的目录
+        try:
+            for name in os.listdir(b):
+                sub = os.path.join(b, name)
+                if os.path.isdir(sub):
+                    if os.path.isfile(os.path.join(sub, "shot_01.wav")) or os.path.isdir(os.path.join(sub, "audio_wav")):
+                        candidates.append(sub)
+        except Exception:
+            pass
 
+    audio_dir = ""
+    kf_dir = ""
     for c in candidates:
-        if c and os.path.isdir(os.path.join(c, "audio_wav")):
-            return c
-    return ""
+        if not c:
+            continue
+        if os.path.isfile(os.path.join(c, "audio_wav", "shot_01.wav")):
+            audio_dir = os.path.join(c, "audio_wav")
+            if os.path.isdir(os.path.join(c, "keyframes")):
+                kf_dir = os.path.join(c, "keyframes")
+            break
+        if os.path.isfile(os.path.join(c, "shot_01.wav")):
+            audio_dir = c
+            parent_kf = os.path.join(os.path.dirname(c), "keyframes")
+            if os.path.isdir(parent_kf):
+                kf_dir = parent_kf
+            break
+    return audio_dir, kf_dir
 
 
 def load_cjk_font():
@@ -1266,14 +1307,39 @@ def load_cjk_font():
     return None
 
 
-def setup_vse(shot_ranges):
-    scene = bpy.context.scene
-    se = scene.sequence_editor or scene.sequence_editor_create()
+def setup_vse_master_scene(main_scene, shot_ranges):
+    """创建独立成片场景 VSE_Master_Edit：轨1=3D主场景，轨2=11条配音，轨3=参考首帧(隐藏)，轨4=18条字幕。"""
+    vse_scene = bpy.data.scenes.new("VSE_Master_Edit")
+    vse_scene.render.fps = FPS
+    vse_scene.render.resolution_x = RES_X
+    vse_scene.render.resolution_y = RES_Y
+    vse_scene.render.resolution_percentage = 100
+    vse_scene.render.use_sequencer = True
+    vse_scene.frame_start = main_scene.frame_start
+    vse_scene.frame_end = main_scene.frame_end
+
+    # 预配成片 MP4 输出格式
+    try:
+        vse_scene.render.image_settings.file_format = "FFMPEG"
+        vse_scene.render.ffmpeg.format = "MPEG4"
+        vse_scene.render.ffmpeg.codec = "H264"
+        vse_scene.render.ffmpeg.constant_rate_factor = "HIGH"
+        vse_scene.render.ffmpeg.audio_codec = "AAC"
+    except Exception:
+        pass
+
+    se = vse_scene.sequence_editor_create()
     strips = getattr(se, "strips", None)
     if strips is None:
         strips = se.sequences
 
-    pack_dir = detect_pack_dir()
+    # Channel 1：挂入 3D 主场景作为画面轨
+    try:
+        strips.new_scene(name="3D_Main_Scene", scene=main_scene, channel=1, frame_start=1)
+    except Exception as exc:
+        log(f"[VSE] 主场景轨添加提示：{exc}")
+
+    audio_dir, kf_dir = detect_audio_and_kf_dirs()
     cjk_font = load_cjk_font()
     loaded_audio = 0
     loaded_kfs = 0
@@ -1283,8 +1349,8 @@ def setup_vse(shot_ranges):
         sid = shot["id"]
         n_frames = f1 - f0 + 1
 
-        if pack_dir and shot["wav"]:
-            wav_path = os.path.join(pack_dir, "audio_wav", shot["wav"])
+        if audio_dir and shot["wav"]:
+            wav_path = os.path.join(audio_dir, shot["wav"])
             if os.path.isfile(wav_path):
                 try:
                     snd = strips.new_sound(name=f"Audio_{sid}", filepath=wav_path, channel=2, frame_start=f0)
@@ -1294,8 +1360,8 @@ def setup_vse(shot_ranges):
                 except Exception as exc:
                     log(f"[VSE] 音频加载失败 {wav_path}: {exc}")
 
-        if pack_dir and shot["kf"]:
-            kf_path = os.path.join(pack_dir, "keyframes", shot["kf"])
+        if kf_dir and shot["kf"]:
+            kf_path = os.path.join(kf_dir, shot["kf"])
             if os.path.isfile(kf_path):
                 try:
                     img = strips.new_image(name=f"RefKF_{sid}", filepath=kf_path, channel=3, frame_start=f0)
@@ -1310,18 +1376,30 @@ def setup_vse(shot_ranges):
                 continue
             sf0 = f0 + int(round(st * n_frames))
             sf1 = max(sf0 + 4, f0 + int(round(ed * n_frames)))
+            sub_len = max(4, sf1 - sf0)
             try:
-                t = strips.new_effect(
-                    name=f"Sub_{sid}_{idx}",
-                    type="TEXT",
-                    channel=4,
-                    frame_start=sf0,
-                    frame_end=sf1,
-                )
+                # Blender 5.3.1 使用 length 参数；兼容旧版 frame_end
+                try:
+                    t = strips.new_effect(
+                        name=f"Sub_{sid}_{idx}",
+                        type="TEXT",
+                        channel=4,
+                        frame_start=sf0,
+                        length=sub_len,
+                    )
+                except TypeError:
+                    t = strips.new_effect(
+                        name=f"Sub_{sid}_{idx}",
+                        type="TEXT",
+                        channel=4,
+                        frame_start=sf0,
+                        frame_end=sf1,
+                    )
                 t.text = text
-                t.font_size = 54 if spk != "fx" else 64
+                t.font_size = 52 if spk != "fx" else 62
                 t.location = (0.5, 0.14 if spk != "fx" else 0.78)
-                t.wrap_width = 0.84
+                if hasattr(t, "wrap_width"):
+                    t.wrap_width = 0.84
                 if hasattr(t, "use_shadow"):
                     t.use_shadow = True
                 if hasattr(t, "use_box"):
@@ -1339,11 +1417,11 @@ def setup_vse(shot_ranges):
             except Exception as exc:
                 log(f"[VSE] 字幕创建失败 Sub_{sid}_{idx}: {exc}")
 
-    return pack_dir, loaded_audio, loaded_kfs, created_subs
+    return audio_dir, loaded_audio, loaded_kfs, created_subs
 
 
 # ==============================================================================
-# 9.5 自动构图体检与关键帧预览图渲染（供 blender_bridge.mjs 自动回传检查）
+# 9.5 自动构图体检与关键帧预览图渲染
 # ==============================================================================
 def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, cams):
     scene = bpy.context.scene
@@ -1369,7 +1447,7 @@ def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, ca
     orig_frame = scene.frame_current
     orig_samples = getattr(scene.eevee, "taa_render_samples", None) if hasattr(scene, "eevee") else None
 
-    log("--- 构图坐标自检 (u, v ∈ [0, 1] 表示在画面内) ---")
+    log("--- 构图坐标自检 (u∈[0,1] 左→右, v∈[0,1] 下→上) ---")
     rendered_files = []
 
     for label, sid, frame_num, cam_name in checks:
@@ -1425,7 +1503,8 @@ def audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, ca
 # ==============================================================================
 def main():
     clear_current_scene()
-    configure_scene()
+    main_scene = bpy.context.scene
+    configure_scene(main_scene)
 
     col_room = make_collection("01_Set_LivingRoom")
     col_lights = make_collection("02_Lighting")
@@ -1436,14 +1515,15 @@ def main():
     build_living_room(col_room)
     build_lighting(col_lights)
 
-    boy = build_character("Boy", seat_x=-0.38, is_girl=False, col=col_chars)
-    girl = build_character("Girl", seat_x=0.36, is_girl=True, col=col_chars)
+    # 男主坐画面左侧 (+0.34)，女主坐画面右侧 (-0.34)
+    boy = build_character("Boy", seat_x=0.34, is_girl=False, col=col_chars)
+    girl = build_character("Girl", seat_x=-0.34, is_girl=True, col=col_chars)
     props = build_props(col_props)
     cams = build_cameras(col_cams)
 
     shot_ranges, bw_freeze_frame = animate_12_shots(boy, girl, props, cams)
     setup_bw_freeze_compositor(bw_freeze_frame)
-    pack_dir, loaded_audio, loaded_kfs, created_subs = setup_vse(shot_ranges)
+    audio_dir, loaded_audio, loaded_kfs, created_subs = setup_vse_master_scene(main_scene, shot_ranges)
     rendered_previews = audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, cams)
 
     by_type = {}
@@ -1451,19 +1531,19 @@ def main():
         by_type[obj.type] = by_type.get(obj.type, 0) + 1
 
     log("=" * 68)
-    log("《和女朋友聊AI》Blender 5.3.1 情景短剧工程构建完成！")
+    log("《和女朋友聊AI》Blender 5.3.1 情景短剧工程（v2）构建完成！")
     log(f"画幅与帧率：{RES_X}x{RES_Y} (9:16 竖屏) @ {FPS}fps")
-    log(f"时间轴总长：Frame 1 ~ {bpy.context.scene.frame_end} ({bpy.context.scene.frame_end / FPS:.2f}s，共 {len(SHOTS)} 镜)")
+    log(f"时间轴总长：Frame 1 ~ {main_scene.frame_end} ({main_scene.frame_end / FPS:.2f}s，共 {len(SHOTS)} 镜)")
     log(f"#12 黑白定格起始帧：Frame {bw_freeze_frame}")
     log(f"创建对象总计：{len(CREATED_OBJECTS)} 个 | 分类统计：{by_type}")
     log(f"集合结构：{[c.name for c in bpy.data.collections]}")
-    log(f"三机位镜头：{list(cams.keys())}")
-    log(f"VSE 状态：字幕条 {created_subs} 条 | 配音 {loaded_audio}/11 条 | 首帧参考 {loaded_kfs}/12 张")
-    log(f"预览图回传：{rendered_previews if rendered_previews else '未触发（通过 blender_bridge.mjs 运行时自动生成）'}")
-    if not pack_dir:
-        log("提示：未自动探测到 audio_wav/ 目录。如需自动导入配音与首帧参考，请将脚本顶部 PACK_DIR 设为素材包解压路径后重新运行。")
+    log(f"场景列表：{[s.name for s in bpy.data.scenes]}")
+    log(f"VSE_Master_Edit 状态：字幕条 {created_subs}/18 条 | 配音 {loaded_audio}/11 条 | 首帧参考 {loaded_kfs}/12 张")
+    log(f"预览图回传：{rendered_previews}")
+    if audio_dir:
+        log(f"已自动挂载本机音频目录：{audio_dir}")
     else:
-        log(f"已挂载本地素材包目录：{pack_dir}")
+        log("未探测到本机 audio_wav 目录（可将解压包放到桌面/下载目录或 D:\\ComfyUI\\assets\\tts_hybrid）。")
     log("=" * 68)
 
 
