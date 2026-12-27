@@ -7,11 +7,11 @@ import time
 import traceback
 import urllib.error
 import urllib.request
-import wave
 
 COMFY_URL = os.environ.get("COMFYUI_URL", "http://127.0.0.1:8188").rstrip("/")
 COMFY_DIR = os.environ.get("COMFYUI_DIR", r"D:\ComfyUI")
-OUT_ROOT = os.path.join(COMFY_DIR, "output", "live_action_480p")
+KF_SOURCE_DIR = os.path.join(COMFY_DIR, "output", "blender_assets", "keyframes")
+OUT_ROOT = os.path.join(COMFY_DIR, "output", "live_action_480p_glasses")
 FINAL_DIR = os.path.join(OUT_ROOT, "final")
 PREV_DIR = os.path.join(OUT_ROOT, "previews")
 PROGRESS_JSON = os.path.join(OUT_ROOT, "progress.json")
@@ -21,215 +21,219 @@ os.makedirs(FINAL_DIR, exist_ok=True)
 os.makedirs(PREV_DIR, exist_ok=True)
 
 NEG_DEADPAN = (
+    "looking at camera, staring at camera, eye contact with camera, gazing into lens, facing camera, breaking fourth wall, "
+    "看镜头, 直视镜头, 盯着镜头, "
     "smiling, grin, laughing, smirk, happy smile, teeth showing, 大笑, 微笑, 笑容, 咧嘴笑, "
     "phone at ear, phone call, holding phone to ear, raising hand to ear, hand near ear, "
     "subtitles, captions, text, Chinese characters, watermark, logo, "
-    "blurry, low quality, distorted fingers, extra limbs, deformed face, flickering, camera shake, "
-    "glasses, eyeglasses, spectacles"
+    "blurry, low quality, distorted fingers, extra limbs, deformed face, flickering, camera shake"
 )
 
 NEG_ALLOW_SMILE = (
+    "looking at camera, staring at camera, eye contact with camera, gazing into lens, facing camera, breaking fourth wall, "
+    "看镜头, 直视镜头, 盯着镜头, "
     "phone at ear, phone call, holding phone to ear, "
     "subtitles, captions, text, Chinese characters, watermark, logo, "
-    "blurry, low quality, distorted fingers, extra limbs, deformed face, flickering, camera shake, "
-    "glasses, eyeglasses, spectacles"
+    "blurry, low quality, distorted fingers, extra limbs, deformed face, flickering, camera shake"
 )
 
 SHOTS = [
     {
         "id": "01",
-        "kf": "kf_01.png",
+        "kf": "glasses_kf_01.png",
         "wav": "shot_01.wav",
         "wav_duration": 0,
         "length": 89,
-        "seed": 10102,
+        "seed": 20101,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both people stay seated cleanly on the light-grey fabric sofa. "
-            "On the left, the handsome young man rests BOTH elbows down on his lap holding the black smartphone flat at waist level looking down at the screen, "
-            "keeping BOTH hands locked low at lap and chest level the entire time (STRICTLY never lifting either hand or the phone toward his ear or head), "
-            "then lifts only his head turning right speaking seriously with a completely deadpan face and strictly zero smile. "
-            "On the right, the young woman calmly sits holding the bright crimson-red tomato potato chip bag in her lap eating a chip with a calm neutral expression and strictly zero smile. "
-            "Natural eye blinking, realistic skin texture, warm afternoon daylight, static locked-off camera, no subtitles, no text."
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Neither person EVER looks at the camera. "
+            "Immediately from the first second, on the left, the handsome young man looks DOWN at his black smartphone held low in both hands at lap and chest level "
+            "(elbows low, strictly NEVER lifting phone or hands toward his ear), then turns his head sideways to the right looking directly at the woman speaking seriously with a deadpan face and strictly zero smile. "
+            "On the right, the young woman wearing thin gold round glasses keeps her glasses on cleanly, turns her head left looking at the man listening calmly with a neutral deadpan face and strictly zero smile. "
+            "Natural eye blinking, side-to-side eye contact between the two characters only, warm daylight, static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "02",
-        "kf": "kf_02.png",
+        "kf": "glasses_kf_02.png",
         "wav": "shot_02.wav",
         "wav_duration": 6.35,
         "length": 101,
-        "seed": 10201,
+        "seed": 20201,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both people stay seated on the light-grey fabric sofa. "
-            "On the left, the young man keeps his black smartphone held low at chest and lap level, pointing earnestly down at the phone screen speaking intensely with strictly zero smile "
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Neither person EVER looks at the camera; they only look at each other or down at the phone. "
+            "On the left, the young man keeps his black smartphone held low at lap and chest level, pointing earnestly down at the phone screen and turning right toward the woman speaking intensely with strictly zero smile "
             "(strictly never lifting phone to his ear). "
-            "On the right, the young woman holds the bright crimson-red tomato potato chip bag in her lap, wrinkling her nose disapprovingly with strictly zero smile. "
+            "On the right, the young woman wearing thin gold round glasses turns left looking at the man, wrinkling her nose disapprovingly with strictly zero smile. "
             "Natural eye blinking, warm afternoon daylight, static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "03",
-        "kf": "kf_03.png",
+        "kf": "glasses_kf_03.png",
         "wav": "shot_03.wav",
         "wav_duration": 0,
         "length": 21,
-        "seed": 10301,
+        "seed": 20301,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium close-up of the young woman seated on the light-grey sofa holding the bright crimson-red tomato potato chip bag near her lap, looking slightly left. "
-            "Eyes wide open, crystal clear, chin slightly raised, dead-serious solemn vow expression, zero blinking, strictly zero smile, speaking calmly and firmly in one steady breath. "
+            "Photorealistic candid vertical medium close-up of the young woman wearing thin gold round glasses seated on the sofa. "
+            "She turns her gaze off-frame to the LEFT looking at her boyfriend (strictly NEVER looking at the camera). "
+            "Eyes wide open behind her thin gold glasses, chin slightly raised, dead-serious solemn vow expression, strictly zero smile, speaking calmly and firmly in one steady breath. "
             "Warm natural daylight, static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "04",
-        "kf": "kf_04.png",
+        "kf": "glasses_kf_04.png",
         "wav": "shot_04.wav",
         "wav_duration": 0,
         "length": 33,
-        "seed": 10401,
+        "seed": 20401,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium close-up of the handsome young man seated on the light-grey sofa looking slightly right. "
+            "Photorealistic candid vertical medium close-up of the handsome young man seated on the sofa. "
+            "He looks off-frame to the RIGHT at his girlfriend (strictly NEVER looking at the camera). "
             "Completely shocked bewildered dumbfounded expression, eyebrows raised high, eyes wide open, mouth clearly open in comical surprise asking a short stunned question, strictly zero smile, then freezes still in disbelief. "
             "Warm natural daylight, static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "05",
-        "kf": "kf_05.png",
+        "kf": "glasses_kf_05.png",
         "wav": "shot_05.wav",
         "wav_duration": 0,
         "length": 105,
-        "seed": 10501,
+        "seed": 20501,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both stay seated on the light-grey fabric sofa. "
-            "On the left, the young man rolls his eyes upward exasperated and gestures empty-handed roasting the woman with strictly zero smile, keeping his face visible. "
-            "On the right, the young woman stays calmly seated wearing her plain cream-white long-sleeve sweater with her high hair bun intact and a calm deadpan face with strictly zero smile. "
-            "Red chip bag stays undisturbed on the coffee table. Static locked-off camera, no subtitles, no text."
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Neither person EVER looks at the camera; they only look at each other. "
+            "On the left, the young man turns right toward the woman, rolling his eyes upward exasperated and gesturing empty-handed roasting her with strictly zero smile. "
+            "On the right, the young woman wearing thin gold round glasses stays calmly seated looking left at him with a calm deadpan face and strictly zero smile. "
+            "Static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "06",
-        "kf": "kf_06.png",
+        "kf": "glasses_kf_06.png",
         "wav": "shot_06.wav",
         "wav_duration": 0,
         "length": 93,
-        "seed": 10601,
+        "seed": 20601,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both stay seated cleanly on the sofa the entire time (do not stand up). "
-            "On the right, the young woman holds the crimson-red tomato chip bag in her lap, turning left eagerly with wide hopeful eyes asking a serious question with strictly zero smile. "
-            "On the left, the young man blinks blankly empty-handed and shrugs slightly with a deadpan confused expression and strictly zero smile. "
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Both stay seated cleanly on the sofa and NEVER look at the camera. "
+            "On the right, the young woman wearing thin gold round glasses turns left looking directly at the man eagerly with wide hopeful eyes asking a serious question with strictly zero smile. "
+            "On the left, the young man turns right looking at her, blinking blankly empty-handed and shrugging slightly with a deadpan confused expression and strictly zero smile. "
             "Static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "07",
-        "kf": "kf_07.png",
+        "kf": "glasses_kf_07.png",
         "wav": "shot_07.wav",
         "wav_duration": 0,
         "length": 105,
-        "seed": 10701,
+        "seed": 20701,
         "lipsync": False,
         "allow_smile": True,
         "prompt": (
-            "Photorealistic candid vertical medium-wide two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both stay seated cleanly on the light-grey fabric sofa the entire time (do not stand up, do not jump). "
-            "On the right, the young woman celebrates joyfully while seated, clapping both hands together in front of her chest and swaying her shoulders happily with a big excited smile. "
-            "On the left, the young man sits stunned watching her empty-handed with zero smile. "
-            "Red chip bag rests on the wooden coffee table. Static locked-off camera, no subtitles, no text."
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Both stay seated cleanly on the sofa (do not stand up) and NEVER look at the camera. "
+            "On the right, the young woman wearing thin gold round glasses looks left at the man and celebrates joyfully while seated, clapping both hands together in front of her chest and swaying her shoulders happily with a big excited smile. "
+            "On the left, the young man looks right at her stunned empty-handed with zero smile. "
+            "Static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "08",
-        "kf": "kf_08.png",
+        "kf": "glasses_kf_08.png",
         "wav": "shot_08.wav",
         "wav_duration": 0,
         "length": 65,
-        "seed": 10801,
+        "seed": 20801,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium close-up waist-up two-shot on the light-grey fabric sofa. "
-            "On the right, the young woman leans slightly closer eagerly asking a question with wide eyes and zero smile. "
-            "On the left, the young man stays completely slumped deep into the sofa cushions, hollow-eyed, dazed and lifeless with strictly zero smile. "
+            "Photorealistic candid waist-up two-shot on the light-grey fabric sofa. "
+            "Neither person EVER looks at the camera. "
+            "On the right, the young woman wearing thin gold round glasses leans slightly closer turning left looking at the man eagerly asking a question with wide eyes and zero smile. "
+            "On the left, the young man stays completely slumped deep into the sofa cushions looking blankly off to the side, hollow-eyed, dazed and lifeless with strictly zero smile. "
             "Warm natural daylight, static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "09",
-        "kf": "kf_09.png",
+        "kf": "glasses_kf_09.png",
         "wav": "shot_09.wav",
         "wav_duration": 0,
         "length": 117,
-        "seed": 10901,
+        "seed": 20901,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both stay seated on the light-grey fabric sofa. "
-            "On the left, the young man sighs defeated waving one empty hand weakly with strictly zero smile. "
-            "On the right, the young woman sits upright with arms crossed looking left at him delivering a calm deadpan reply with strictly zero smile. "
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Both stay seated on the sofa and NEVER look at the camera. "
+            "On the left, the young man turns right looking defeated at the woman, sighing and waving one empty hand weakly with strictly zero smile. "
+            "On the right, the young woman wearing thin gold round glasses sits upright looking left at him delivering a calm deadpan reply with strictly zero smile. "
             "Static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "10",
-        "kf": "kf_10.png",
+        "kf": "glasses_kf_10.png",
         "wav": "shot_10.wav",
         "wav_duration": 0,
         "length": 129,
-        "seed": 11001,
+        "seed": 21001,
         "lipsync": True,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium two-shot in a cozy bright modern Chinese apartment living room. "
-            "Both stay seated cleanly on the sofa. "
-            "On the left, the young man sits upright outraged protesting and waving empty hands with strictly zero smile. "
-            "On the right, the young woman holds the crimson-red tomato potato chip bag in her lap, calmly pointing dismissively left at him speaking deadpan with strictly zero smile. "
+            "Photorealistic candid film scene in a cozy modern Chinese apartment living room. "
+            "Both stay seated cleanly on the sofa and NEVER look at the camera. "
+            "On the left, the young man sits upright turning right toward the woman outraged, protesting and waving empty hands with strictly zero smile. "
+            "On the right, the young woman wearing thin gold round glasses turns left looking at him, calmly pointing dismissively at him speaking deadpan with strictly zero smile. "
             "Static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "11",
-        "kf": "kf_11.png",
+        "kf": "glasses_kf_11.png",
         "wav": "shot_11.wav",
         "wav_duration": 0,
         "length": 105,
-        "seed": 11101,
+        "seed": 21101,
         "lipsync": True,
         "allow_smile": True,
         "prompt": (
-            "Photorealistic candid vertical medium close-up of the young woman seated holding the crimson-red tomato potato chip bag in her lap, "
-            "turning smoothly looking slightly left with a gentle sweet comforting smirk, speaking softly and reassuringly. "
+            "Photorealistic candid vertical medium close-up of the young woman wearing thin gold round glasses seated on the sofa. "
+            "She turns smoothly looking off-frame to the LEFT at her boyfriend (strictly NEVER looking at the camera) with a gentle sweet comforting smirk, speaking softly and reassuringly. "
             "Warm natural daylight, static locked-off camera, no subtitles, no text."
         ),
     },
     {
         "id": "12",
-        "kf": "kf_12.png",
+        "kf": "glasses_kf_12.png",
         "wav": None,
         "wav_duration": 0,
         "length": 41,
-        "seed": 11201,
+        "seed": 21201,
         "lipsync": False,
         "allow_smile": False,
         "prompt": (
-            "Photorealistic candid vertical medium close-up of the handsome young man sitting on the light-grey sofa looking slightly right. "
+            "Photorealistic candid vertical medium close-up of the handsome young man sitting on the light-grey sofa looking off-frame to the RIGHT (strictly NEVER looking at the camera). "
             "He blinks once in disbelief, then his eyes widen even more and his jaw drops slightly as his face completely freezes in utter shock and bewilderment, staring off to the right without moving, strictly zero smile. "
             "Smooth rapid camera push-in onto his stunned face, then completely still. Warm daylight, no subtitles, no text."
         ),
@@ -312,7 +316,6 @@ def extract_preview(video_path, out_png, frac=0.5):
     ffmpeg = shutil.which("ffmpeg")
     if ffmpeg:
         try:
-            # Get duration via ffprobe if available
             ffprobe = shutil.which("ffprobe")
             ts = "1.0"
             if ffprobe:
@@ -349,7 +352,6 @@ def extract_preview(video_path, out_png, frac=0.5):
 
 
 def finalize_audio_headroom(src_mp4, dst_mp4, external_wav=None, wav_duration=0):
-    """Apply -1.5dB headroom to audio (or mux external WAV for non-lipsync Shot 07)."""
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
         shutil.copy2(src_mp4, dst_mp4)
@@ -368,7 +370,6 @@ def finalize_audio_headroom(src_mp4, dst_mp4, external_wav=None, wav_duration=0)
             dst_mp4,
         ]
     else:
-        # Check if src_mp4 has audio stream
         ffprobe = shutil.which("ffprobe")
         has_audio = True
         if ffprobe:
@@ -409,12 +410,12 @@ def run_wan22_i2v(template_wf, shot, length_override=None):
         wf["16"]["inputs"]["width"] = 480
         wf["16"]["inputs"]["height"] = 832
     wf["18"]["inputs"]["frame_rate"] = 16
-    wf["18"]["inputs"]["filename_prefix"] = f"live_action_480p/shot_{shot['id']}_raw_v2"
+    wf["18"]["inputs"]["filename_prefix"] = f"live_action_480p_glasses/shot_{shot['id']}_raw"
     wf["18"]["inputs"]["save_output"] = True
 
     res = queue_prompt(wf)
     pid = res["prompt_id"]
-    log(f"Shot {shot['id']} Pass 1 (Wan2.2 480p, len={length}) queued: {pid}")
+    log(f"Shot {shot['id']} Pass 1 (Wan2.2 480p GLASSES, len={length}) queued: {pid}")
     hist, dur = wait_for_prompt(pid, timeout_s=1800)
     mp4 = find_video_in_outputs(hist)
     if not mp4 or not os.path.exists(mp4):
@@ -462,7 +463,7 @@ def run_latentsync(raw_mp4, wav_path, shot):
                 "audio": ["3", 1],
                 "frame_rate": 25,
                 "loop_count": 0,
-                "filename_prefix": f"live_action_480p/shot_{shot['id']}_sync_v2",
+                "filename_prefix": f"live_action_480p_glasses/shot_{shot['id']}_sync",
                 "format": "video/h264-mp4",
                 "pix_fmt": "yuv420p",
                 "crf": 16,
@@ -488,18 +489,16 @@ def main():
     with open(PID_FILE, "w", encoding="utf-8") as f:
         f.write(str(os.getpid()))
 
-    log("=== BATCH 12-SHOT LIVE-ACTION 480P WORKER STARTED ===")
-    # Ensure all 12 keyframes exist in D:\ComfyUI\input\
+    log("=== BATCH 12-SHOT LIVE-ACTION 480P (GLASSES + ANTI-CAMERA-GAZE) STARTED ===")
+    # FORCE-COPY all 12 glasses-version keyframes from blender_assets\keyframes to D:\ComfyUI\input\glasses_kf_XX.png
     input_dir = os.path.join(COMFY_DIR, "input")
-    kf_backup = os.path.join(COMFY_DIR, "output", "blender_assets", "keyframes")
     for i in range(1, 13):
-        name = f"kf_{i:02d}.png"
-        dst = os.path.join(input_dir, name)
-        if not os.path.exists(dst):
-            src = os.path.join(kf_backup, name)
-            if os.path.exists(src):
-                shutil.copy2(src, dst)
-                log(f"Copied missing keyframe {name} to input/")
+        src = os.path.join(KF_SOURCE_DIR, f"kf_{i:02d}.png")
+        dst = os.path.join(input_dir, f"glasses_kf_{i:02d}.png")
+        if not os.path.exists(src):
+            raise FileNotFoundError(f"Missing glasses-version keyframe: {src}")
+        shutil.copy2(src, dst)
+    log(f"Force-copied all 12 glasses-version keyframes from {KF_SOURCE_DIR} -> glasses_kf_01..12.png")
 
     wf_path = os.path.join(COMFY_DIR, "workflows", "wan22_local_i2v_api.json")
     with open(wf_path, "r", encoding="utf-8") as f:
@@ -510,6 +509,7 @@ def main():
     state = {
         "started_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "pid": os.getpid(),
+        "version": "glasses_v2_no_camera_gaze",
         "status": "running",
         "current_shot": None,
         "completed": {},
@@ -530,7 +530,6 @@ def main():
         save_progress(state)
 
         try:
-            # Pass 1: Wan2.2 I2V (with fallback length=97 if long shot OOMs)
             try:
                 raw_mp4, p1_s = run_wan22_i2v(template_wf, shot)
             except Exception as e:
@@ -540,7 +539,6 @@ def main():
                 else:
                     raise
 
-            # Pass 2: LatentSync or direct audio mux
             p2_s = 0.0
             if shot["lipsync"] and shot["wav"]:
                 wav_path = os.path.join(wav_dir, shot["wav"])
@@ -552,7 +550,6 @@ def main():
             else:
                 shutil.copy2(raw_mp4, final_mp4)
 
-            # Extract preview frame(s)
             mid_png = os.path.join(PREV_DIR, f"shot_{sid}_mid.png")
             extract_preview(final_mp4, mid_png, frac=0.5)
             if sid == "01":
