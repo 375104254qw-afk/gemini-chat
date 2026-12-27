@@ -1,11 +1,16 @@
 {
-  "timestamp": "2026-12-27T15:47:46.113Z",
+  "timestamp": "2026-12-27T15:51:22.007Z",
   "target": "comfyui_scripts/patch_shot01_and_build_final.py",
-  "source_commit": "61bcaf31cf1fffb8b06d84d41e330f9a62181a0d",
+  "source_commit": "f7949830c89bb711ccfbe22021f1dad967b0e562",
   "prompt_id": null,
-  "status": "error",
+  "status": "success",
   "outputs": [],
-  "previews": [],
-  "stdout": "",
-  "error": "Traceback (most recent call last):\r\n  File \"C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\.tmp_comfyui_script.py\", line 34, in <module>\r\n    FFPROBE = find_bin(\"ffprobe\")\r\n              ^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\.tmp_comfyui_script.py\", line 30, in find_bin\r\n    raise FileNotFoundError(f\"{name} not found in PATH or {cand}\")\r\nFileNotFoundError: ffprobe not found in PATH or D:\\ComfyUI\\venv\\Scripts\\ffprobe.exe\r\n\nCommand failed: D:\\ComfyUI\\venv\\Scripts\\python.exe C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\.tmp_comfyui_script.py\nTraceback (most recent call last):\r\n  File \"C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\.tmp_comfyui_script.py\", line 34, in <module>\r\n    FFPROBE = find_bin(\"ffprobe\")\r\n              ^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\.tmp_comfyui_script.py\", line 30, in find_bin\r\n    raise FileNotFoundError(f\"{name} not found in PATH or {cand}\")\r\nFileNotFoundError: ffprobe not found in PATH or D:\\ComfyUI\\venv\\Scripts\\ffprobe.exe"
+  "previews": [
+    "comfyui_feedback/previews/final_qa_01_shot01_boy_sync.png",
+    "comfyui_feedback/previews/final_qa_02_shot03_giraffe.png",
+    "comfyui_feedback/previews/final_qa_03_shot07_clap.png",
+    "comfyui_feedback/previews/final_qa_04_shot12_bw_freeze.png"
+  ],
+  "stdout": "=== 1. Patching Shot 01 seg0 (Left-Half Boy LatentSync 0.00s-4.28s) ===\r\nQueued Shot 01 seg0 patch prompt_id=22f759d5-24c4-48e2-b718-968fbfc3a7cd\r\nShot 01 seg0 LatentSync DONE in 110.7s -> D:\\ComfyUI\\output\\live_action_480p_final\\ls\\s01_seg0_left_patch_00001-audio.mp4\r\nPatched Shot 01 saved: D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_01.mp4 (754329 B)\r\n\r\n=== 2. Building Final 1080x1920 Live-Action Master MP4 (Subtitles + Shot 04 Pause + Shot 12 B&W Freeze) ===\r\n  Norm Shot 01: 5.600s\r\n  Norm Shot 02: 6.320s\r\n  Norm Shot 03: 1.060s\r\n  Norm Shot 04: 2.000s\r\n  Norm Shot 05: 6.420s\r\n  Norm Shot 06: 5.840s\r\n  Norm Shot 07: 6.580s\r\n  Norm Shot 08: 4.090s\r\n  Norm Shot 09: 7.280s\r\n  Norm Shot 10: 8.000s\r\n  Norm Shot 11: 6.480s\r\n  Norm Shot 12: 4.060s\r\n\r\n=== FINAL LIVE-ACTION MASTER MP4 READY ===\r\n  Path 1: D:\\ComfyUI\\output\\live_action_480p_final\\he_nvpengyou_liao_ai_live_action_final.mp4\r\n  Path 2: C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\output\\he_nvpengyou_liao_ai_live_action_final.mp4\r\n  Duration: 63.75s | Size: 36.61 MB | Resolution: 1080x1920 @ 25fps | Zero BGM\r\n  Saved QA preview: C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\comfyui_feedback\\previews\\final_qa_01_shot01_boy_sync.png\r\n  Saved QA preview: C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\comfyui_feedback\\previews\\final_qa_02_shot03_giraffe.png\r\n  Saved QA preview: C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\comfyui_feedback\\previews\\final_qa_03_shot07_clap.png\r\n  Saved QA preview: C:\\Users\\37510\\.gemini\\antigravity\\scratch\\gemini-chat\\comfyui_feedback\\previews\\final_qa_04_shot12_bw_freeze.png",
+  "error": ""
 }
