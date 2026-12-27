@@ -1,0 +1,162 @@
+{
+  "updated_at": "2026-12-27T10:29:13.626Z",
+  "comfyui_url": "http://127.0.0.1:8188",
+  "comfyui_dir": "D:\\ComfyUI",
+  "online": true,
+  "system": {
+    "os": "win32",
+    "ram_total": 33408679936,
+    "ram_free": 21759270912,
+    "comfyui_version": "0.50.0",
+    "required_frontend_version": "1.62.3",
+    "installed_templates_version": "0.11.145",
+    "required_templates_version": "0.11.145",
+    "comfy_package_versions": [
+      {
+        "name": "comfyui-frontend-package",
+        "installed": "1.62.3",
+        "required": "1.62.3"
+      },
+      {
+        "name": "comfyui-workflow-templates",
+        "installed": "0.11.145",
+        "required": "0.11.145"
+      },
+      {
+        "name": "comfyui-embedded-docs",
+        "installed": "0.5.21",
+        "required": "0.5.21"
+      },
+      {
+        "name": "comfy-aimdo",
+        "installed": "0.6.2",
+        "required": "0.6.2"
+      },
+      {
+        "name": "comfy-kitchen",
+        "installed": "0.2.45",
+        "required": "0.2.45"
+      }
+    ],
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "pytorch_version": "2.14.1+cu130",
+    "embedded_python": false,
+    "deploy_environment": "local-git",
+    "argv": [
+      "D:\\ComfyUI\\main.py",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "8188",
+      "--reserve-vram",
+      "1.5",
+      "--cache-none",
+      "--disable-auto-launch"
+    ]
+  },
+  "devices": [
+    {
+      "name": "cuda:0 NVIDIA GeForce RTX 4070 Ti SUPER : cudaMallocAsync",
+      "type": "cuda",
+      "index": 0,
+      "vram_total": 17170825216,
+      "vram_free": 15847129088,
+      "torch_vram_total": 0,
+      "torch_vram_free": 0
+    }
+  ],
+  "custom_nodes": [
+    "ComfyUI-Frame-Interpolation",
+    "ComfyUI-GGUF",
+    "ComfyUI-Impact-Pack",
+    "ComfyUI-Impact-Subpack",
+    "ComfyUI-LatentSyncWrapper",
+    "ComfyUI-Manager",
+    "ComfyUI-MiniMax-DirectAPI",
+    "ComfyUI-VideoHelperSuite",
+    "ComfyUI_PuLID_Flux_ll",
+    "comfyui_controlnet_aux",
+    "facerestore_cf"
+  ],
+  "workflows": [
+    "minimax_hybrid_api.json",
+    "pass2_upscale_api.json",
+    "wan22_local_i2v_api.json",
+    "workflow_api.json"
+  ],
+  "models": {
+    "clip": [
+      "EVA02_CLIP_L_336_psz14_s6B.pt"
+    ],
+    "clip_vision": [
+      "sigclip_vision_patch14_384.safetensors"
+    ],
+    "controlnet": [
+      "flux1-dev-controlnet-union-pro.safetensors"
+    ],
+    "diffusion_models": [
+      "flux1-dev-fp8.safetensors"
+    ],
+    "f5_tts": [
+      "F5TTS_v1_Base/model_1250000.safetensors"
+    ],
+    "facedetection": [
+      "detection_Resnet50_Final.pth",
+      "parsing_parsenet.pth"
+    ],
+    "facerestore_models": [
+      "codeformer-v0.1.0.pth"
+    ],
+    "facexlib": [
+      "detection_Resnet50_Final.pth",
+      "parsing_bisenet.pth"
+    ],
+    "frame_interpolation": [
+      "rife/rife49.pth"
+    ],
+    "insightface": [
+      "inswapper_128.onnx",
+      "models/antelopev2/1k3d68.onnx",
+      "models/antelopev2/2d106det.onnx",
+      "models/antelopev2/genderage.onnx",
+      "models/antelopev2/glintr100.onnx",
+      "models/antelopev2/scrfd_10g_bnkps.onnx",
+      "models/buffalo_l/1k3d68.onnx",
+      "models/buffalo_l/2d106det.onnx",
+      "models/buffalo_l/det_10g.onnx",
+      "models/buffalo_l/genderage.onnx",
+      "models/buffalo_l/w600k_r50.onnx"
+    ],
+    "loras": [
+      "Hyper-FLUX.1-dev-8steps-lora.safetensors",
+      "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+      "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"
+    ],
+    "pulid": [
+      "pulid_flux_v0.9.1.safetensors"
+    ],
+    "style_models": [
+      "flux1-redux-dev.safetensors"
+    ],
+    "text_encoders": [
+      "clip_l.safetensors",
+      "t5xxl_fp8_e4m3fn.safetensors",
+      "umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    ],
+    "ultralytics": [
+      "bbox/face_yolov8m.pt"
+    ],
+    "unet": [
+      "Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf",
+      "Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf"
+    ],
+    "upscale_models": [
+      "4x-UltraSharp.pth",
+      "GFPGANv1.4.pth"
+    ],
+    "vae": [
+      "ae.safetensors",
+      "wan_2.1_vae.safetensors"
+    ]
+  }
+}
