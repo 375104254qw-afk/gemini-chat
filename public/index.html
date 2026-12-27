@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini 聊天与决策窗口</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --panel: #161922;
+      --panel-hover: #1e2230;
+      --border: #262b3a;
+      --text: #e6e8ee;
+      --muted: #8b93a7;
+      --accent: #4f8cff;
+      --accent-hover: #3b78f0;
+      --user-bg: #23304c;
+      --bot-bg: #171b26;
+      --code-bg: #0b0d12;
+      --danger: #ff5c6c;
+      --ok: #3ad29f;
+      --radius: 12px;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+
+    .app {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+      gap: 14px;
+      overflow: hidden;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--muted);
+      box-shadow: 0 0 0 3px rgba(139, 147, 167, 0.15);
+    }
+    .brand-dot.ok {
+      background: var(--ok);
+      box-shadow: 0 0 0 3px rgba(58, 210, 159, 0.2);
+    }
+
+    .new-btn {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #1d2230;
+      color: var(--text);
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .new-btn:hover { background: #262d40; border-color: var(--accent); }
+
+    .history-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .history-list {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .history-item {
+      padding: 9px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      transition: background 0.12s, color 0.12s;
+    }
+    .history-item:hover { background: var(--panel-hover); color: var(--text); }
+    .history-item.active { background: #232a3d; color: var(--text); font-weight: 500; }
+    .history-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+    .history-del {
+      opacity: 0;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 14px;
+      padding: 0 4px;
+    }
+    .history-item:hover .history-del { opacity: 0.8; }
+    .history-del:hover { color: var(--danger); opacity: 1; }
+
+    .settings {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .settings label { font-size: 12px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+    .settings select, .settings textarea {
+      width: 100%;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 9px;
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    .settings select:focus, .settings textarea:focus { border-color: var(--accent); }
+    .settings textarea { resize: vertical; min-height: 54px; max-height: 120px; line-height: 1.4; }
+
+    /* Main Chat */
+    .main {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .topbar {
+      padding: 12px 22px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(22, 25, 34, 0.7);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .topbar-title { font-size: 15px; font-weight: 600; }
+    .topbar-meta { font-size: 12px; color: var(--muted); }
+
+    .messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px 20px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .messages-inner {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .empty {
+      margin: auto;
+      max-width: 560px;
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+    }
+    .empty h2 { font-size: 22px; color: var(--text); margin-bottom: 8px; font-weight: 600; }
+    .empty p { font-size: 14px; line-height: 1.6; margin-bottom: 20px; }
+    .quick-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      text-align: left;
+    }
+    .quick-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      cursor: pointer;
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1.45;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .quick-card:hover { border-color: var(--accent); background: var(--panel-hover); }
+    .quick-card span { display: block; font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+    .msg {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .msg.user { align-items: flex-end; }
+    .msg.model { align-items: flex-start; }
+
+    .msg-role {
+      font-size: 11.5px;
+      color: var(--muted);
+      padding: 0 4px;
+    }
+
+    .bubble {
+      max-width: 90%;
+      padding: 12px 15px;
+      border-radius: var(--radius);
+      line-height: 1.62;
+      font-size: 14.5px;
+      word-break: break-word;
+    }
+    .msg.user .bubble {
+      background: var(--user-bg);
+      border: 1px solid #304166;
+      white-space: pre-wrap;
+    }
+    .msg.model .bubble {
+      background: var(--bot-bg);
+      border: 1px solid var(--border);
+      width: 100%;
+    }
+    .msg.error .bubble {
+      border-color: var(--danger);
+      color: #ffb3ba;
+    }
+
+    .thought {
+      font-size: 12.5px;
+      color: var(--muted);
+      background: rgba(255,255,255,0.03);
+      border-left: 2px solid #44506d;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+      border-radius: 4px;
+    }
+    .thought summary { cursor: pointer; user-select: none; }
+    .thought pre { white-space: pre-wrap; font-family: inherit; margin-top: 6px; line-height: 1.5; }
+
+    .bubble p { margin-bottom: 8px; }
+    .bubble p:last-child { margin-bottom: 0; }
+    .bubble ul, .bubble ol { margin: 6px 0 10px 20px; }
+    .bubble li { margin-bottom: 4px; }
+    .bubble code {
+      background: var(--code-bg);
+      padding: 2px 5px;
+      border-radius: 5px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+    }
+    .code-wrap {
+      position: relative;
+      margin: 10px 0;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .code-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 10px;
+      background: #141822;
+      font-size: 11.5px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+    .copy-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { color: var(--text); border-color: var(--accent); }
+    .code-wrap pre {
+      margin: 0;
+      padding: 12px;
+      overflow-x: auto;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .code-wrap pre code { background: transparent; padding: 0; }
+
+    .cursor {
+      display: inline-block;
+      width: 7px;
+      height: 14px;
+      background: var(--accent);
+      vertical-align: text-bottom;
+      margin-left: 2px;
+      animation: blink 0.9s infinite;
+    }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+    /* Composer */
+    .composer-wrap {
+      padding: 12px 20px 18px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .composer {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+      align-items: flex-end;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
+    }
+    .composer:focus-within { border-color: var(--accent); }
+    .composer textarea {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 14.5px;
+      font-family: inherit;
+      line-height: 1.5;
+      resize: none;
+      max-height: 180px;
+      min-height: 24px;
+      outline: none;
+    }
+    .send-btn {
+      padding: 8px 16px;
+      border-radius: 9px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .send-btn:hover { background: var(--accent-hover); }
+    .send-btn.stop { background: var(--danger); }
+    .hint {
+      max-width: 820px;
+      margin: 6px auto 0;
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    @media (max-width: 760px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .quick-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-dot" id="statusDot"></span>
+        <span>Gemini 决策窗口</span>
+      </div>
+      <button class="new-btn" id="newChatBtn">＋ 新建对话</button>
+      <div class="history-label">历史会话</div>
+      <div class="history-list" id="historyList"></div>
+
+      <div class="settings">
+        <label>
+          模型选择
+          <select id="modelSelect">
+            <option value="gemini-3-flash-preview">Gemini 3 Flash（快速）</option>
+            <option value="gemini-3-pro-preview">Gemini 3 Pro（深度决策）</option>
+          </select>
+        </label>
+        <label>
+          思考深度
+          <select id="thinkingSelect">
+            <option value="">默认</option>
+            <option value="low">Low（快）</option>
+            <option value="medium">Medium（均衡）</option>
+            <option value="high">High（深度推理）</option>
+          </select>
+        </label>
+        <label>
+          角色预设
+          <select id="presetSelect">
+            <option value="general">通用助手</option>
+            <option value="advisor">决策顾问（权衡利弊）</option>
+            <option value="reviewer">代码审查专家</option>
+            <option value="brainstorm">头脑风暴伙伴</option>
+          </select>
+        </label>
+        <label>
+          系统提示词（可自定义）
+          <textarea id="systemPrompt" placeholder="可选：给 Gemini 设定角色和决策标准..."></textarea>
+        </label>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="topbar-title" id="chatTitle">新对话</div>
+        <div class="topbar-meta" id="statusText">正在检测连接...</div>
+      </div>
+
+      <div class="messages" id="messagesScroll">
+        <div class="messages-inner" id="messagesInner"></div>
+      </div>
+
+      <div class="composer-wrap">
+        <div class="composer">
+          <textarea id="input" rows="1" placeholder="输入问题、方案或代码，让 Gemini 帮你分析与决策..."></textarea>
+          <button class="send-btn" id="sendBtn">发送</button>
+        </div>
+        <div class="hint">
+          <span>Enter 发送 · Shift + Enter 换行</span>
+          <span>本地直连 · API Key 仅保存在服务端</span>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const PRESETS = {
+      general: '',
+      advisor: '你是一位冷静、严谨的高级决策顾问。遇到问题时，请明确列出关键假设、可选方案、各自利弊与风险，最后给出清晰的推荐结论及理由。',
+      reviewer: '你是一位资深代码审查专家。请重点关注正确性、安全性、性能与可维护性，按严重程度给出具体的改进建议和修复示例。',
+      brainstorm: '你是一位富有创意的头脑风暴伙伴。请从不同角度提出新颖且可落地的方案，避免空泛套话，帮助用户拓展思路。',
+    };
+
+    const STORAGE_KEY = 'gemini_chat_sessions_v1';
+    let sessions = loadSessions();
+    let activeId = sessions[0]?.id || null;
+    let abortCtrl = null;
+
+    const statusDot = document.getElementById('statusDot');
+    const statusText = document.getElementById('statusText');
+    const historyList = document.getElementById('historyList');
+    const messagesInner = document.getElementById('messagesInner');
+    const messagesScroll = document.getElementById('messagesScroll');
+    const chatTitle = document.getElementById('chatTitle');
+    const input = document.getElementById('input');
+    const sendBtn = document.getElementById('sendBtn');
+    const newChatBtn = document.getElementById('newChatBtn');
+    const modelSelect = document.getElementById('modelSelect');
+    const thinkingSelect = document.getElementById('thinkingSelect');
+    const presetSelect = document.getElementById('presetSelect');
+    const systemPrompt = document.getElementById('systemPrompt');
+
+    presetSelect.addEventListener('change', () => {
+      systemPrompt.value = PRESETS[presetSelect.value] || '';
+    });
+
+    function loadSessions() {
+      try {
+        const arr = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        return Array.isArray(arr) ? arr : [];
+      } catch {
+        return [];
+      }
+    }
+    function saveSessions() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
+    }
+    function getActive() {
+      return sessions.find((s) => s.id === activeId) || null;
+    }
+    function createSession() {
+      const s = { id: 's_' + Date.now(), title: '新对话', messages: [] };
+      sessions.unshift(s);
+      activeId = s.id;
+      saveSessions();
+      renderAll();
+      input.focus();
+      return s;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function renderMarkdown(md) {
+      const blocks = [];
+      let text = String(md || '').replace(/```([a-zA-Z0-9_-]*)\n([\s\S]*?)```/g, (_, lang, code) => {
+        const idx = blocks.length;
+        blocks.push(
+          `<div class="code-wrap"><div class="code-head"><span>${escapeHtml(lang || 'code')}</span><button class="copy-btn" data-copy="${idx}">复制</button></div><pre><code>${escapeHtml(code.replace(/\n$/, ''))}</code></pre></div>`
+        );
+        return `@@BLOCK_${idx}@@`;
+      });
+
+      text = escapeHtml(text);
+      text = text.replace(/`([^`\n]+)`/g, '<code>$1</code>');
+      text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+
+      const lines = text.split('\n');
+      let html = '';
+      let inList = false;
+      for (const raw of lines) {
+        const line = raw.trim();
+        if (/^@@BLOCK_\d+@@$/.test(line)) {
+          if (inList) { html += '</ul>'; inList = false; }
+          const idx = Number(line.match(/\d+/)[0]);
+          html += blocks[idx];
+        } else if (/^[-*]\s+/.test(line)) {
+          if (!inList) { html += '<ul>'; inList = true; }
+          html += `<li>${line.replace(/^[-*]\s+/, '')}</li>`;
+        } else if (/^#{1,4}\s+/.test(line)) {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<p><strong>${line.replace(/^#{1,4}\s+/, '')}</strong></p>`;
+        } else if (line === '') {
+          if (inList) { html += '</ul>'; inList = false; }
+        } else {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<p>${raw}</p>`;
+        }
+      }
+      if (inList) html += '</ul>';
+      return html || '<p></p>';
+    }
+
+    function renderHistory() {
+      historyList.innerHTML = '';
+      for (const s of sessions) {
+        const el = document.createElement('div');
+        el.className = 'history-item' + (s.id === activeId ? ' active' : '');
+        el.innerHTML = `<span class="history-title">${escapeHtml(s.title)}</span><button class="history-del" title="删除">×</button>`;
+        el.querySelector('.history-title').addEventListener('click', () => {
+          activeId = s.id;
+          renderAll();
+        });
+        el.querySelector('.history-del').addEventListener('click', (e) => {
+          e.stopPropagation();
+          sessions = sessions.filter((x) => x.id !== s.id);
+          if (activeId === s.id) activeId = sessions[0]?.id || null;
+          saveSessions();
+          renderAll();
+        });
+        historyList.appendChild(el);
+      }
+    }
+
+    function renderMessages(streamingIndex = -1) {
+      const s = getActive();
+      chatTitle.textContent = s ? s.title : '新对话';
+      messagesInner.innerHTML = '';
+
+      if (!s || s.messages.length === 0) {
+        messagesInner.innerHTML = `
+          <div class="empty">
+            <h2>你好，有什么需要 Gemini 帮你决策或分析？</h2>
+            <p>已直连你的本地 Gemini 服务，支持多轮对话、模型切换、思考深度控制与角色预设。</p>
+            <div class="quick-grid">
+              <div class="quick-card" data-prompt="帮我对比 React 和 Vue 做中后台管理系统的利弊，并给出推荐结论。">方案决策对比<span>架构选型 · 利弊权衡</span></div>
+              <div class="quick-card" data-prompt="你好！请用一句话自我介绍，并告诉我你当前能帮我做什么。">快速测试连通性<span>确认模型响应</span></div>
+              <div class="quick-card" data-prompt="如果我要从零做一个面向开发者的效率工具，给我 3 个差异化切入点。">头脑风暴<span>拓展思路 · 找切入点</span></div>
+              <div class="quick-card" data-prompt="帮我写一个清晰的技术方案评审清单，包含性能、安全、可维护性三个维度。">生成评审清单<span>工程规范 · 决策框架</span></div>
+            </div>
+          </div>`;
+        messagesInner.querySelectorAll('.quick-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            input.value = card.dataset.prompt;
+            sendMessage();
+          });
+        });
+        return;
+      }
+
+      s.messages.forEach((m, idx) => {
+        const div = document.createElement('div');
+        div.className = `msg ${m.role}${m.error ? ' error' : ''}`;
+        const roleLabel = m.role === 'user' ? '你' : (m.modelLabel || 'Gemini');
+        let inner = '';
+        if (m.role === 'user') {
+          inner = `<div class="bubble">${escapeHtml(m.text)}</div>`;
+        } else {
+          const thoughtHtml = m.thought
+            ? `<details class="thought"><summary>思考过程</summary><pre>${escapeHtml(m.thought)}</pre></details>`
+            : '';
+          const cursor = idx === streamingIndex ? '<span class="cursor"></span>' : '';
+          inner = `<div class="bubble">${thoughtHtml}${renderMarkdown(m.text)}${cursor}</div>`;
+        }
+        div.innerHTML = `<div class="msg-role">${escapeHtml(roleLabel)}</div>${inner}`;
+        messagesInner.appendChild(div);
+      });
+
+      messagesInner.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const codeEl = btn.closest('.code-wrap').querySelector('code');
+          navigator.clipboard?.writeText(codeEl.textContent || '');
+          const old = btn.textContent;
+          btn.textContent = '已复制';
+          setTimeout(() => (btn.textContent = old), 1200);
+        });
+      });
+
+      messagesScroll.scrollTop = messagesScroll.scrollHeight;
+    }
+
+    function renderAll() {
+      renderHistory();
+      renderMessages();
+    }
+
+    async function sendMessage() {
+      if (abortCtrl) {
+        abortCtrl.abort();
+        return;
+      }
+      const text = input.value.trim();
+      if (!text) return;
+
+      let s = getActive();
+      if (!s) s = createSession();
+      if (s.messages.length === 0) {
+        s.title = text.slice(0, 22) + (text.length > 22 ? '…' : '');
+      }
+
+      const historyPayload = [...s.messages.filter((m) => !m.error), { role: 'user', text }];
+      s.messages.push({ role: 'user', text });
+      const botMsg = {
+        role: 'model',
+        text: '',
+        thought: '',
+        modelLabel: modelSelect.options[modelSelect.selectedIndex]?.text?.replace(/（.*）/, '') || 'Gemini',
+      };
+      s.messages.push(botMsg);
+      const botIdx = s.messages.length - 1;
+
+      input.value = '';
+      autoResize();
+      sendBtn.textContent = '停止';
+      sendBtn.classList.add('stop');
+      saveSessions();
+      renderHistory();
+      renderMessages(botIdx);
+
+      abortCtrl = new AbortController();
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: abortCtrl.signal,
+          body: JSON.stringify({
+            model: modelSelect.value,
+            thinkingLevel: thinkingSelect.value,
+            systemPrompt: systemPrompt.value,
+            messages: historyPayload.map((m) => ({ role: m.role, text: m.text })),
+          }),
+        });
+
+        if (!res.ok) {
+          const errObj = await res.json().catch(() => ({ error: `HTTP ${res.status}` }));
+          throw new Error(errObj.error || `HTTP ${res.status}`);
+        }
+
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = '';
+
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split(/\r?\n/);
+          buffer = lines.pop() || '';
+          for (const line of lines) {
+            if (!line.startsWith('data:')) continue;
+            const str = line.slice(5).trim();
+            if (!str) continue;
+            try {
+              const evt = JSON.parse(str);
+              if (evt.type === 'text') botMsg.text += evt.text;
+              else if (evt.type === 'thought') botMsg.thought += evt.text;
+              else if (evt.type === 'error') throw new Error(evt.error);
+            } catch (e) {
+              if (e.message && !e.message.includes('JSON')) throw e;
+            }
+          }
+          renderMessages(botIdx);
+        }
+      } catch (err) {
+        if (err.name === 'AbortError') {
+          if (!botMsg.text) botMsg.text = '（已停止生成）';
+        } else {
+          botMsg.error = true;
+          botMsg.text = `调用失败：${err.message || String(err)}`;
+        }
+      } finally {
+        abortCtrl = null;
+        sendBtn.textContent = '发送';
+        sendBtn.classList.remove('stop');
+        saveSessions();
+        renderMessages();
+      }
+    }
+
+    function autoResize() {
+      input.style.height = 'auto';
+      input.style.height = Math.min(input.scrollHeight, 180) + 'px';
+    }
+
+    input.addEventListener('input', autoResize);
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+    sendBtn.addEventListener('click', sendMessage);
+    newChatBtn.addEventListener('click', () => createSession());
+
+    async function checkStatus() {
+      try {
+        const res = await fetch('/api/status');
+        const data = await res.json();
+        if (data.ok) {
+          statusDot.classList.add('ok');
+          statusText.textContent = '已连接 Gemini API';
+        } else {
+          statusText.textContent = '未检测到 API Key';
+        }
+      } catch {
+        statusText.textContent = '服务未连接';
+      }
+    }
+
+    renderAll();
+    checkStatus();
+  </script>
+</body>
+</html>
