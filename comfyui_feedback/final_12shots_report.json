@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-27 21:59:09",
+  "pid": 12244,
+  "version": "final_12shots_glasses_split_lipsync",
+  "status": "done_with_errors",
+  "current_shot": null,
+  "completed": {},
+  "failed": {
+    "01": "ffmpeg not found in PATH!",
+    "02": "ffmpeg not found in PATH!",
+    "03": "ffmpeg not found in PATH!",
+    "04": "ffmpeg not found in PATH!",
+    "05": "ffmpeg not found in PATH!",
+    "06": "ffmpeg not found in PATH!",
+    "07": "ffmpeg not found in PATH!",
+    "08": "ffmpeg not found in PATH!",
+    "09": "ffmpeg not found in PATH!",
+    "10": "ffmpeg not found in PATH!",
+    "11": "ffmpeg not found in PATH!",
+    "12": "ffmpeg not found in PATH!"
+  },
+  "finished_at": "2026-12-27 22:31:08"
+}
