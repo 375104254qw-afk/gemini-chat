@@ -13,6 +13,8 @@ v2 迭代优化：
 
 import math
 import os
+import subprocess
+import time
 import traceback as _tb
 import bpy
 import bmesh
@@ -494,6 +496,9 @@ def configure_scene(scene):
     scene.render.resolution_y = RES_Y
     scene.render.resolution_percentage = 100
     scene.render.use_sequencer = False
+    scene.render.use_compositing = True
+    if hasattr(scene, 'eevee') and hasattr(scene.eevee, 'taa_render_samples'):
+        scene.eevee.taa_render_samples = 24
 
     engine_prop = scene.render.bl_rna.properties["engine"]
     valid_engines = {item.identifier for item in engine_prop.enum_items}
@@ -1333,9 +1338,13 @@ def setup_vse_master_scene(main_scene, shot_ranges):
     if strips is None:
         strips = se.sequences
 
-    # Channel 1：挂入 3D 主场景作为画面轨
+    # Channel 1：挂入 3D 主场景作为画面轨（显式指定 CAMERA 输入，跟随切镜 Marker 与合成器）
     try:
-        strips.new_scene(name="3D_Main_Scene", scene=main_scene, channel=1, frame_start=1)
+        sc_strip = strips.new_scene(name="3D_Main_Scene", scene=main_scene, channel=1, frame_start=1)
+        if hasattr(sc_strip, "scene_input"):
+            sc_strip.scene_input = "CAMERA"
+        if hasattr(sc_strip, "use_sequence"):
+            sc_strip.use_sequence = False
     except Exception as exc:
         log(f"[VSE] 主场景轨添加提示：{exc}")
 
@@ -1417,7 +1426,7 @@ def setup_vse_master_scene(main_scene, shot_ranges):
             except Exception as exc:
                 log(f"[VSE] 字幕创建失败 Sub_{sid}_{idx}: {exc}")
 
-    return audio_dir, loaded_audio, loaded_kfs, created_subs
+    return vse_scene, audio_dir, loaded_audio, loaded_kfs, created_subs
 
 
 # ==============================================================================
@@ -1523,15 +1532,120 @@ def main():
 
     shot_ranges, bw_freeze_frame = animate_12_shots(boy, girl, props, cams)
     setup_bw_freeze_compositor(bw_freeze_frame)
-    audio_dir, loaded_audio, loaded_kfs, created_subs = setup_vse_master_scene(main_scene, shot_ranges)
+    vse_scene, audio_dir, loaded_audio, loaded_kfs, created_subs = setup_vse_master_scene(main_scene, shot_ranges)
     rendered_previews = audit_and_render_previews(shot_ranges, bw_freeze_frame, boy, girl, props, cams)
+
+    # 验证 VSE_Master_Edit 合成画面（3D + 黑白合成器 + 中文字幕）
+    feedback_dir = globals().get("BLENDER_FEEDBACK_DIR") or os.environ.get("BLENDER_FEEDBACK_DIR") or ""
+    previews_dir = os.path.join(feedback_dir, "previews") if feedback_dir else ""
+    vse_preview_timing = []
+    if previews_dir:
+        os.makedirs(previews_dir, exist_ok=True)
+        orig_win_scene = bpy.context.window.scene if bpy.context.window else main_scene
+        try:
+            if bpy.context.window:
+                bpy.context.window.scene = vse_scene
+            vse_orig_rx, vse_orig_ry = vse_scene.render.resolution_x, vse_scene.render.resolution_y
+            vse_orig_fmt = vse_scene.render.image_settings.file_format
+            vse_orig_fp = vse_scene.render.filepath
+            vse_scene.render.resolution_x = 540
+            vse_scene.render.resolution_y = 960
+            vse_scene.render.image_settings.file_format = "PNG"
+            for label, fnum in [("05_vse_shot01_sub", 30), ("06_vse_shot12_bw_sub", main_scene.frame_end)]:
+                t0 = time.time()
+                vse_scene.frame_set(fnum)
+                out_png = os.path.join(previews_dir, f"{label}.png")
+                vse_scene.render.filepath = out_png
+                bpy.ops.render.render(write_still=True, scene=vse_scene.name)
+                dt = time.time() - t0
+                if os.path.isfile(out_png):
+                    rendered_previews.append(os.path.basename(out_png))
+                    vse_preview_timing.append(f"{label}={dt:.2f}s")
+            vse_scene.render.resolution_x = vse_orig_rx
+            vse_scene.render.resolution_y = vse_orig_ry
+            vse_scene.render.image_settings.file_format = vse_orig_fmt
+            vse_scene.render.filepath = vse_orig_fp
+        except Exception as exc:
+            log(f"[VSE Preview] 合成帧验证异常：{exc}")
+        finally:
+            if bpy.context.window:
+                bpy.context.window.scene = orig_win_scene
+
+    # 保存工程文件并启动后台无头渲染导出完整 1080x1920 24fps MP4 成片
+    repo_dir = globals().get("BLENDER_REPO_DIR") or os.path.expanduser("~")
+    out_dir = os.path.join(repo_dir, "output")
+    os.makedirs(out_dir, exist_ok=True)
+    blend_path = os.path.join(out_dir, "he_nvpengyou_liao_ai.blend")
+    mp4_base = os.path.join(out_dir, "he_nvpengyou_liao_ai_final.mp4")
+    vse_scene.render.filepath = mp4_base
+    vse_scene.render.use_file_extension = True
+
+    blend_saved = False
+    render_pid = None
+    try:
+        bpy.ops.wm.save_as_mainfile(filepath=blend_path)
+        blend_saved = os.path.isfile(blend_path)
+    except Exception as exc:
+        log(f"[Save] 保存 .blend 失败：{exc}")
+
+    if blend_saved:
+        status_path = os.path.join(out_dir, "render_status.txt")
+        render_log = os.path.join(out_dir, "render_mp4.log")
+        worker_path = os.path.join(out_dir, "render_worker.py")
+        worker_code = f'''import os, time, glob, bpy
+t0 = time.time()
+status_path = {status_path!r}
+out_dir = {out_dir!r}
+target_mp4 = {mp4_base!r}
+def write_status(txt):
+    with open(status_path, "w", encoding="utf-8") as f:
+        f.write(txt + chr(10))
+try:
+    write_status("RUNNING | start=" + time.strftime("%Y-%m-%d %H:%M:%S"))
+    sc = bpy.data.scenes["VSE_Master_Edit"]
+    sc.render.filepath = target_mp4
+    sc.render.image_settings.file_format = "FFMPEG"
+    sc.render.ffmpeg.format = "MPEG4"
+    sc.render.ffmpeg.codec = "H264"
+    sc.render.ffmpeg.constant_rate_factor = "HIGH"
+    sc.render.ffmpeg.audio_codec = "AAC"
+    sc.render.ffmpeg.audio_bitrate = 192
+    bpy.ops.render.render(animation=True, scene="VSE_Master_Edit")
+    dt = time.time() - t0
+    found = target_mp4 if os.path.isfile(target_mp4) else ""
+    if not found:
+        cands = sorted(glob.glob(os.path.join(out_dir, "*.mp4")), key=os.path.getmtime, reverse=True)
+        if cands:
+            found = cands[0]
+    size_mb = (os.path.getsize(found) / (1024 * 1024)) if found and os.path.isfile(found) else 0.0
+    write_status(f"DONE | file={{found}} | size_mb={{size_mb:.2f}} | elapsed_s={{dt:.1f}}")
+except Exception as e:
+    import traceback
+    write_status("ERROR | " + repr(e) + chr(10) + traceback.format_exc())
+'''
+        try:
+            with open(worker_path, "w", encoding="utf-8") as wf:
+                wf.write(worker_code)
+            creationflags = 0
+            if os.name == "nt":
+                creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0x08000000) | getattr(subprocess, "DETACHED_PROCESS", 0x00000008)
+            log_fp = open(render_log, "w", encoding="utf-8")
+            proc = subprocess.Popen(
+                [bpy.app.binary_path, "-b", blend_path, "-P", worker_path],
+                stdout=log_fp,
+                stderr=subprocess.STDOUT,
+                creationflags=creationflags,
+            )
+            render_pid = proc.pid
+        except Exception as exc:
+            log(f"[Render Worker] 启动后台渲染失败：{exc}")
 
     by_type = {}
     for obj in CREATED_OBJECTS:
         by_type[obj.type] = by_type.get(obj.type, 0) + 1
 
     log("=" * 68)
-    log("《和女朋友聊AI》Blender 5.3.1 情景短剧工程（v2）构建完成！")
+    log("《和女朋友聊AI》Blender 5.3.1 情景短剧工程（v3 含成片自动渲染）构建完成！")
     log(f"画幅与帧率：{RES_X}x{RES_Y} (9:16 竖屏) @ {FPS}fps")
     log(f"时间轴总长：Frame 1 ~ {main_scene.frame_end} ({main_scene.frame_end / FPS:.2f}s，共 {len(SHOTS)} 镜)")
     log(f"#12 黑白定格起始帧：Frame {bw_freeze_frame}")
@@ -1539,7 +1653,9 @@ def main():
     log(f"集合结构：{[c.name for c in bpy.data.collections]}")
     log(f"场景列表：{[s.name for s in bpy.data.scenes]}")
     log(f"VSE_Master_Edit 状态：字幕条 {created_subs}/18 条 | 配音 {loaded_audio}/11 条 | 首帧参考 {loaded_kfs}/12 张")
-    log(f"预览图回传：{rendered_previews}")
+    log(f"预览图回传：{rendered_previews} | VSE 耗时：{vse_preview_timing}")
+    log(f"工程文件已保存：{blend_path if blend_saved else 'FAILED'}")
+    log(f"后台 MP4 渲染已启动：PID={render_pid} | 目标输出：{mp4_base}")
     if audio_dir:
         log(f"已自动挂载本机音频目录：{audio_dir}")
     else:
