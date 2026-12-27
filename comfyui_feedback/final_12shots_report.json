@@ -1,23 +1,107 @@
 {
-  "started_at": "2026-12-27 21:59:09",
-  "pid": 12244,
+  "started_at": "2026-12-27 23:15:10",
+  "pid": 25696,
   "version": "final_12shots_glasses_split_lipsync",
-  "status": "done_with_errors",
+  "status": "done",
   "current_shot": null,
-  "completed": {},
-  "failed": {
-    "01": "ffmpeg not found in PATH!",
-    "02": "ffmpeg not found in PATH!",
-    "03": "ffmpeg not found in PATH!",
-    "04": "ffmpeg not found in PATH!",
-    "05": "ffmpeg not found in PATH!",
-    "06": "ffmpeg not found in PATH!",
-    "07": "ffmpeg not found in PATH!",
-    "08": "ffmpeg not found in PATH!",
-    "09": "ffmpeg not found in PATH!",
-    "10": "ffmpeg not found in PATH!",
-    "11": "ffmpeg not found in PATH!",
-    "12": "ffmpeg not found in PATH!"
+  "completed": {
+    "01": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_01.mp4",
+      "size_bytes": 806249,
+      "pass1_s": 0.0,
+      "pass2_s": 181.9,
+      "routing": "seg0:left_fallback,seg1:right(182s)",
+      "finished_at": "2026-12-27 23:20:48"
+    },
+    "02": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_02.mp4",
+      "size_bytes": 958963,
+      "pass1_s": 0.0,
+      "pass2_s": 128.7,
+      "routing": "seg0:left(88s),seg1:right(41s),seg2:none",
+      "finished_at": "2026-12-27 23:22:58"
+    },
+    "03": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_03.mp4",
+      "size_bytes": 147562,
+      "pass1_s": 0.0,
+      "pass2_s": 21.7,
+      "routing": "seg0:full(22s)",
+      "finished_at": "2026-12-27 23:23:21"
+    },
+    "04": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_04.mp4",
+      "size_bytes": 220709,
+      "pass1_s": 0.0,
+      "pass2_s": 25.5,
+      "routing": "seg0:full(26s),seg1:none",
+      "finished_at": "2026-12-27 23:23:47"
+    },
+    "05": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_05.mp4",
+      "size_bytes": 777719,
+      "pass1_s": 0.0,
+      "pass2_s": 234.4,
+      "routing": "seg0:left(234s)",
+      "finished_at": "2026-12-27 23:27:42"
+    },
+    "06": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_06.mp4",
+      "size_bytes": 783468,
+      "pass1_s": 0.0,
+      "pass2_s": 168.6,
+      "routing": "seg0:right(76s),seg1:left(92s)",
+      "finished_at": "2026-12-27 23:30:32"
+    },
+    "07": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_07.mp4",
+      "size_bytes": 1412963,
+      "pass1_s": 0.0,
+      "pass2_s": 0.0,
+      "routing": "direct_mux_no_lipsync",
+      "finished_at": "2026-12-27 23:30:33"
+    },
+    "08": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_08.mp4",
+      "size_bytes": 644181,
+      "pass1_s": 0.0,
+      "pass2_s": 111.2,
+      "routing": "seg0:right(111s)",
+      "finished_at": "2026-12-27 23:32:25"
+    },
+    "09": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_09.mp4",
+      "size_bytes": 838517,
+      "pass1_s": 0.0,
+      "pass2_s": 169.3,
+      "routing": "seg0:left(83s),seg1:right(86s)",
+      "finished_at": "2026-12-27 23:35:16"
+    },
+    "10": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_10.mp4",
+      "size_bytes": 1096428,
+      "pass1_s": 0.0,
+      "pass2_s": 241.0,
+      "routing": "seg0:left(57s),seg1:right(184s)",
+      "finished_at": "2026-12-27 23:39:19"
+    },
+    "11": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_11.mp4",
+      "size_bytes": 963759,
+      "pass1_s": 0.0,
+      "pass2_s": 283.4,
+      "routing": "seg0:right(283s)",
+      "finished_at": "2026-12-27 23:44:04"
+    },
+    "12": {
+      "final_mp4": "D:\\ComfyUI\\output\\live_action_480p_final\\final\\shot_12.mp4",
+      "size_bytes": 524751,
+      "pass1_s": 0.0,
+      "pass2_s": 0.0,
+      "routing": "no_audio_25fps",
+      "finished_at": "2026-12-27 23:44:04"
+    }
   },
-  "finished_at": "2026-12-27 22:31:08"
+  "failed": {},
+  "finished_at": "2026-12-27 23:44:04"
 }
