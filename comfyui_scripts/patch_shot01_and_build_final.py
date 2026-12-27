@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import shutil
 import subprocess
 import time
@@ -20,18 +21,17 @@ MASTER_MP4 = os.path.join(OUT_ROOT, "he_nvpengyou_liao_ai_live_action_final.mp4"
 REPO_MASTER_MP4 = os.path.join(REPO_DIR, "output", "he_nvpengyou_liao_ai_live_action_final.mp4")
 
 
-def find_bin(name):
-    p = shutil.which(name)
+def find_ffmpeg():
+    p = shutil.which("ffmpeg")
     if p:
         return p
-    cand = os.path.join(COMFY_DIR, "venv", "Scripts", f"{name}.exe")
+    cand = os.path.join(COMFY_DIR, "venv", "Scripts", "ffmpeg.exe")
     if os.path.exists(cand):
         return cand
-    raise FileNotFoundError(f"{name} not found in PATH or {cand}")
+    raise FileNotFoundError(f"ffmpeg not found in PATH or {cand}")
 
 
-FFMPEG = find_bin("ffmpeg")
-FFPROBE = find_bin("ffprobe")
+FFMPEG = find_ffmpeg()
 
 
 def run_cmd(cmd):
@@ -42,13 +42,12 @@ def run_cmd(cmd):
 
 
 def get_duration(mp4_path):
-    r = run_cmd([
-        FFPROBE, "-v", "error",
-        "-show_entries", "format=duration",
-        "-of", "default=noprint_wrappers=1:nokey=1",
-        mp4_path,
-    ])
-    return float(r.stdout.strip())
+    # Parse Duration directly from ffmpeg -i (no ffprobe dependency!)
+    r = subprocess.run([FFMPEG, "-i", mp4_path], capture_output=True, text=True)
+    m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", r.stderr)
+    if not m:
+        raise RuntimeError(f"Could not parse duration from ffmpeg -i {mp4_path}")
+    return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
 
 
 def http_get_json_retry(path, retries=5):
@@ -218,7 +217,6 @@ def build_final_master():
     build_dir = os.path.join(WORK_DIR, "master_build")
     os.makedirs(build_dir, exist_ok=True)
 
-    # Normalize each shot to uniform 1080x1920 @ 25fps + 44100Hz stereo audio (Shot 04 +0.5s freeze, Shot 12 +1.5s B&W freeze)
     norm_clips = []
     shot_durs = {}
     for i in range(1, 13):
@@ -230,7 +228,6 @@ def build_final_master():
         raw_dur = get_duration(src)
 
         if i == 4:
-            # Add 0.5s comedic stunned freeze at end of Shot 04
             run_cmd([
                 FFMPEG, "-y", "-i", src,
                 "-vf", "scale=1080:1920:flags=lanczos,tpad=stop_mode=clone:stop_duration=0.5",
@@ -241,7 +238,6 @@ def build_final_master():
                 dst,
             ])
         elif i == 12:
-            # 2.56s color push-in + 1.50s B&W freeze-frame (silent)
             color_part = os.path.join(build_dir, "s12_color.mp4")
             bw_part = os.path.join(build_dir, "s12_bw.mp4")
             last_png = os.path.join(build_dir, "s12_last.png")
@@ -291,7 +287,6 @@ def build_final_master():
         norm_clips.append(dst)
         print(f"  Norm Shot {sid}: {d:.3f}s")
 
-    # Concat all 12 normalized clips into clean intermediate master (no subtitles yet)
     concat_list = os.path.join(build_dir, "concat.txt")
     with open(concat_list, "w", encoding="utf-8") as f:
         for p in norm_clips:
@@ -303,8 +298,6 @@ def build_final_master():
         "-c", "copy", nosub_mp4,
     ])
 
-    # Build frame-accurate manually line-wrapped CJK ASS subtitles
-    # (shot_id, start_frac_of_raw, end_frac_of_raw, style, text)
     sub_specs = [
         ("01", 0.00, 0.75, "Sub", "宝宝，我刚看个文章，\\N以后超级AI根本不会杀害人类。"),
         ("01", 0.76, 1.00, "Sub", "那它干嘛？"),
@@ -328,7 +321,6 @@ def build_final_master():
         ("11", 0.42, 1.00, "Sub", "平时闲着没事，我伸长脖子看看你，\\N顺便给你丢根香蕉。"),
     ]
 
-    # Compute exact timeline offset per shot
     offsets = {}
     cur = 0.0
     for i in range(1, 13):
@@ -359,7 +351,6 @@ def build_final_master():
         t1 = base_t + raw_d * f1
         ass_lines.append(f"Dialogue: 0,{fmt_ass_time(t0)},{fmt_ass_time(t1)},{style},,0,0,0,,{text}")
 
-    # Shot 12 B&W freeze comic caption
     s12_bw_start = offsets["12"] + shot_durs["12"][0]
     s12_bw_end = total_dur
     ass_lines.append(f"Dialogue: 0,{fmt_ass_time(s12_bw_start)},{fmt_ass_time(s12_bw_end)},FreezeFX,,0,0,0,,我成黑猩猩了？！")
@@ -368,7 +359,6 @@ def build_final_master():
     with open(ass_path, "w", encoding="utf-8-sig") as f:
         f.write("\n".join(ass_lines) + "\n")
 
-    # Burn ASS subtitles into final 1080x1920 master MP4 (use cwd=build_dir so ass=subtitles.ass avoids Windows drive-colon escaping issues!)
     r = subprocess.run(
         [
             FFMPEG, "-y", "-i", nosub_mp4,
@@ -394,7 +384,6 @@ def build_final_master():
     print(f"  Path 2: {REPO_MASTER_MP4}")
     print(f"  Duration: {final_dur:.2f}s | Size: {final_mb:.2f} MB | Resolution: 1080x1920 @ 25fps | Zero BGM")
 
-    # Extract 4 QA verification frames to comfyui_feedback/previews/
     qa_points = [
         ("final_qa_01_shot01_boy_sync.png", offsets["01"] + 2.0),
         ("final_qa_02_shot03_giraffe.png", offsets["03"] + 0.5),
