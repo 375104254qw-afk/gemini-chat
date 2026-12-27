@@ -1325,6 +1325,8 @@ def setup_vse_master_scene(main_scene, shot_ranges):
 
     # 预配成片 MP4 输出格式
     try:
+        if hasattr(vse_scene.render.image_settings, "media_type"):
+            vse_scene.render.image_settings.media_type = "VIDEO"
         vse_scene.render.image_settings.file_format = "FFMPEG"
         vse_scene.render.ffmpeg.format = "MPEG4"
         vse_scene.render.ffmpeg.codec = "H264"
@@ -1546,10 +1548,13 @@ def main():
             if bpy.context.window:
                 bpy.context.window.scene = vse_scene
             vse_orig_rx, vse_orig_ry = vse_scene.render.resolution_x, vse_scene.render.resolution_y
+            vse_orig_media = getattr(vse_scene.render.image_settings, "media_type", None)
             vse_orig_fmt = vse_scene.render.image_settings.file_format
             vse_orig_fp = vse_scene.render.filepath
             vse_scene.render.resolution_x = 540
             vse_scene.render.resolution_y = 960
+            if hasattr(vse_scene.render.image_settings, "media_type"):
+                vse_scene.render.image_settings.media_type = "IMAGE"
             vse_scene.render.image_settings.file_format = "PNG"
             for label, fnum in [("05_vse_shot01_sub", 30), ("06_vse_shot12_bw_sub", main_scene.frame_end)]:
                 t0 = time.time()
@@ -1563,6 +1568,8 @@ def main():
                     vse_preview_timing.append(f"{label}={dt:.2f}s")
             vse_scene.render.resolution_x = vse_orig_rx
             vse_scene.render.resolution_y = vse_orig_ry
+            if vse_orig_media is not None and hasattr(vse_scene.render.image_settings, "media_type"):
+                vse_scene.render.image_settings.media_type = vse_orig_media
             vse_scene.render.image_settings.file_format = vse_orig_fmt
             vse_scene.render.filepath = vse_orig_fp
         except Exception as exc:
@@ -1604,6 +1611,8 @@ try:
     write_status("RUNNING | start=" + time.strftime("%Y-%m-%d %H:%M:%S"))
     sc = bpy.data.scenes["VSE_Master_Edit"]
     sc.render.filepath = target_mp4
+    if hasattr(sc.render.image_settings, "media_type"):
+        sc.render.image_settings.media_type = "VIDEO"
     sc.render.image_settings.file_format = "FFMPEG"
     sc.render.ffmpeg.format = "MPEG4"
     sc.render.ffmpeg.codec = "H264"
