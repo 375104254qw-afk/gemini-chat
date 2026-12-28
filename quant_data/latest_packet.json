@@ -1,19 +1,19 @@
 {
   "schema_version": "quant_bridge_v1",
-  "trace_id": "t20261228100200-d4d81e1b4e",
-  "collected_at_utc": "2026-12-28T10:05:34.106859+00:00",
-  "collected_at_sgt": "2026-12-28 18:05:34 SGT",
+  "trace_id": "t20261228090200-6e97fbf796",
+  "collected_at_utc": "2026-12-28T09:04:40.531555+00:00",
+  "collected_at_sgt": "2026-12-28 17:04:40 SGT",
   "data_status": "DATA_DEGRADED",
   "macro": {
     "copper": {
       "name": "铜价(COMEX)",
       "ticker": "HG=F",
       "unit": "USD/lb",
-      "price": 5.4745,
+      "price": 5.481,
       "prev_close": 5.455,
-      "chg_1d_pct": 0.357,
-      "chg_5d_pct": 1.7,
-      "asof_utc": "2026-12-28T09:51:12+00:00",
+      "chg_1d_pct": 0.477,
+      "chg_5d_pct": 1.821,
+      "asof_utc": "2026-12-28T08:52:07+00:00",
       "status": "OK",
       "source": "YahooFinance"
     },
@@ -33,11 +33,11 @@
       "name": "美元指数(DXY)",
       "ticker": "DX-Y.NYB",
       "unit": "pt",
-      "price": 106.377,
+      "price": 106.452,
       "prev_close": 106.06,
-      "chg_1d_pct": 0.299,
-      "chg_5d_pct": 0.082,
-      "asof_utc": "2026-12-28T09:52:24+00:00",
+      "chg_1d_pct": 0.37,
+      "chg_5d_pct": 0.152,
+      "asof_utc": "2026-12-28T08:52:23+00:00",
       "status": "OK",
       "source": "YahooFinance"
     }
@@ -170,25 +170,32 @@
     }
   },
   "sector_pulse": {
-    "takeaway": "高利率与强美元环境下，AI算力硬需求与供应链重构驱动光模块及机器人板块结构性走强，但无息资产仍面临估值压制。",
+    "takeaway": "高利率与强美元环境压制无息资产估值，但铜价逆势上涨与人形机器人产业进展为市场提供结构性支撑。",
     "bullish": [
-      "光通信板块：受益于AI算力建设加速及800G/1.6T产品迭代，中际旭创获机构密集调研与大宗交易，龙头地位巩固。",
-      "人形机器人：中国供应链核心地位凸显且融资加速，但需警惕量产落地深度与成本控制挑战。",
-      "铜产业链：在强美元背景下逆势上涨，印证AI电网与工业硬需求韧性，有效对冲衰退风险。"
+      "光通信板块",
+      "中际旭创获机构密集调研并实施回购，在AI算力需求爆发背景下巩固龙头地位，预计高速率产品将持续释放增长潜力。",
+      "人形机器人",
+      "中国在全球人形机器人出货中占比超90%，技术突破与供应链优势推动行业向家庭服务延伸，长期增长机遇明确。",
+      "铜产业链"
     ],
     "bearish": [
-      "无息资产（黄金/高估值成长股）：美债收益率逼近5%红线与强美元形成双杀，压制资产估值修复空间。",
-      "出口导向型半导体：美国芯片出口立法及地缘政策虽提供长期支撑，但短期内出口成本与产能布局仍存不确定性。"
+      "贵金属（黄金）",
+      "高美债收益率与强美元形成双杀，提升持有黄金的机会成本，短期压制金价上涨动能。",
+      "存储芯片",
+      "2027年内存需求增长预期出现裂痕，三星与SK海力士面临业绩下滑风险，供应端产能匹配压力待解。"
     ],
     "mixed": [
-      "能源板块：地缘政治紧张提供油价支撑，但年末流动性减弱导致短期价格回落，需观察需求对冲效果。",
-      "私募与资管：养老金注入与资产重配趋势明确，但资金规模与流动性转化效率尚待进一步验证。"
+      "半导体与出口政策",
+      "美国芯片出口立法强化供应链安全，虽为行业长期发展奠定基调，但具体细则待落实，短期影响尚需验证。",
+      "能源板块",
+      "地缘政治紧张为油价提供支撑，但年末流动性减弱导致油价回落，需求与供给的博弈仍需观察。",
+      "私募与资产配置"
     ],
     "source": "qwen_local"
   },
   "high_changes": [
-    "⭐ 重点关注 ZHONGJIUSDT 新关联消息 [T2|Asia_HardTech]：12月28日，中际旭创（300308）完成大宗交易，成交金额达2177.21万元。作为光模块领域核心企业，中际旭创在AI算力需求爆发背景下，持续受益于全球数据中",
-    "⭐ 重点持仓 UNITREEUSDT(LONG) 逼近止损位 103.3（仅差 0.63%，现价 103.95）[唤醒决策官×风险官复核: 平仓 vs 止损]"
+    "⭐ 重点关注 ZHONGJIUSDT 1h 趋势切换：SIDE → DOWN（现价 53.37）",
+    "⭐ 重点持仓 UNITREEUSDT(LONG) 逼近止损位 103.3（仅差 0.65%，现价 103.98）[唤醒决策官×风险官复核: 平仓 vs 止损]"
   ],
   "manual_positions": [
     {
@@ -205,10 +212,10 @@
   ],
   "symbols": {
     "SPCXUSDT": {
-      "close": 153.22,
+      "close": 152.79,
       "trend_1h": "DOWN",
-      "atr14": 0.7614902878464183,
-      "oi_pct": 1.240176343133359,
+      "atr14": 0.7330493631723354,
+      "oi_pct": 0.2697435551145544,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -259,7 +266,7 @@
         "up_down_vol_ratio_5d": 1.909,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.37
+        "rolling_24h_vol_ratio": 0.338
       },
       "risk": {
         "rating": "YELLOW",
@@ -279,9 +286,9 @@
       }
     },
     "TEMUSDT": {
-      "close": 64.38,
+      "close": 64.54,
       "trend_1h": "DOWN",
-      "atr14": 0.31759432136256766,
+      "atr14": 0.3022869080997834,
       "oi_pct": -0.5815879962488335,
       "funding_pct": 0.0,
       "mtf": {
@@ -333,14 +340,14 @@
         "w_low_4w": 53.12,
         "w_range_pos_4w": 0.6515,
         "w_trend_state": "RANGE_BOTTOM",
-        "w_vol_ratio_vs_4w": 0.578
+        "w_vol_ratio_vs_4w": 0.553
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.457,
         "up_down_vol_ratio_5d": 0.02,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.317
+        "rolling_24h_vol_ratio": 0.279
       },
       "risk": {
         "rating": "YELLOW",
@@ -360,10 +367,10 @@
       }
     },
     "NVDAUSDT": {
-      "close": 137.97,
-      "trend_1h": "DOWN",
-      "atr14": 0.9499104107619811,
-      "oi_pct": 0.04126435133171569,
+      "close": 138.31,
+      "trend_1h": "SIDE",
+      "atr14": 0.9714790842437566,
+      "oi_pct": 0.3359929074615353,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -415,7 +422,7 @@
         "up_down_vol_ratio_5d": 1.614,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.412
+        "rolling_24h_vol_ratio": 0.389
       },
       "risk": {
         "rating": "YELLOW",
@@ -436,11 +443,11 @@
       }
     },
     "XAUUSDT": {
-      "close": 3609.99,
+      "close": 3606.45,
       "trend_1h": "DOWN",
-      "atr14": 11.235463139730621,
-      "oi_pct": 0.20216315072558722,
-      "funding_pct": 0.003463,
+      "atr14": 11.622592804326219,
+      "oi_pct": -0.355053258219995,
+      "funding_pct": 0.002347,
       "mtf": {
         "1d": {
           "close": 3628.11,
@@ -490,7 +497,7 @@
         "up_down_vol_ratio_5d": 14.364,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.684
+        "rolling_24h_vol_ratio": 0.665
       },
       "risk": {
         "rating": "YELLOW",
@@ -511,10 +518,10 @@
       }
     },
     "ZHONGJIUSDT": {
-      "close": 53.54,
+      "close": 53.37,
       "trend_1h": "DOWN",
-      "atr14": 0.5461233100723479,
-      "oi_pct": 0.2106796864970617,
+      "atr14": 0.5654433825071917,
+      "oi_pct": -0.5019394387768994,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -563,7 +570,7 @@
         "up_down_vol_ratio_5d": 0.033,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 1.818
+        "rolling_24h_vol_ratio": 1.819
       },
       "risk": {
         "rating": "YELLOW",
@@ -577,17 +584,17 @@
         "exit_action": "HOLD",
         "block_new_shorts": false,
         "warnings": [
-          "日线偏离MA20达 -15.2%(>15%追高/超跌风险)",
+          "日线偏离MA20达 -15.5%(>15%追高/超跌风险)",
           "1d出现长上影压制信号",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
         ]
       }
     },
     "CXMTUSDT": {
-      "close": 5.394,
+      "close": 5.404,
       "trend_1h": "DOWN",
-      "atr14": 0.036905708679844614,
-      "oi_pct": -0.0539732987586361,
+      "atr14": 0.03769254171779459,
+      "oi_pct": -0.4546311217514698,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -634,14 +641,14 @@
         "w_low_4w": 5.453,
         "w_range_pos_4w": 0.0962,
         "w_trend_state": "DOWN_TREND",
-        "w_vol_ratio_vs_4w": 1.557
+        "w_vol_ratio_vs_4w": 1.7
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.562,
         "up_down_vol_ratio_5d": 0.039,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.928
+        "rolling_24h_vol_ratio": 0.917
       },
       "risk": {
         "rating": "GREEN",
@@ -660,11 +667,11 @@
       }
     },
     "ANTUSDT": {
-      "close": 152.94,
+      "close": 154.85,
       "trend_1h": "DOWN",
-      "atr14": 1.2542298484260337,
-      "oi_pct": 0.16470869000320132,
-      "funding_pct": -0.027512,
+      "atr14": 1.1733905701122243,
+      "oi_pct": 0.2588952715960824,
+      "funding_pct": -0.025091000000000002,
       "mtf": {
         "1d": {
           "close": 156.1,
@@ -713,14 +720,14 @@
         "w_low_4w": 92.24,
         "w_range_pos_4w": 0.9045,
         "w_trend_state": "RANGE_TOP",
-        "w_vol_ratio_vs_4w": 0.805
+        "w_vol_ratio_vs_4w": 0.812
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.709,
         "up_down_vol_ratio_5d": 21.894,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.436
+        "rolling_24h_vol_ratio": 0.401
       },
       "risk": {
         "rating": "GREEN",
@@ -739,10 +746,10 @@
       }
     },
     "GOOGLUSDT": {
-      "close": 288.54,
+      "close": 288.53,
       "trend_1h": "SIDE",
-      "atr14": 0.8733591127036789,
-      "oi_pct": -0.04021527945236025,
+      "atr14": 0.8768059850095947,
+      "oi_pct": -0.05789799616875424,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -793,7 +800,7 @@
         "up_down_vol_ratio_5d": 0.707,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.335
+        "rolling_24h_vol_ratio": 0.315
       },
       "risk": {
         "rating": "YELLOW",
@@ -814,11 +821,11 @@
       }
     },
     "SNDKUSDT": {
-      "close": 83.64,
+      "close": 84.1,
       "trend_1h": "DOWN",
-      "atr14": 0.7069730506773515,
-      "oi_pct": 1.490533632698865,
-      "funding_pct": 0.0,
+      "atr14": 0.7057145128017644,
+      "oi_pct": 2.9774947872482915,
+      "funding_pct": 0.000297,
       "mtf": {
         "1d": {
           "close": 87.53,
@@ -868,7 +875,7 @@
         "up_down_vol_ratio_5d": 8.001,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.331
+        "rolling_24h_vol_ratio": 0.3
       },
       "risk": {
         "rating": "YELLOW",
@@ -889,10 +896,10 @@
       }
     },
     "UNITREEUSDT": {
-      "close": 103.95,
+      "close": 103.98,
       "trend_1h": "SIDE",
-      "atr14": 0.8185086822031876,
-      "oi_pct": -0.9510438949608679,
+      "atr14": 0.8593119374776077,
+      "oi_pct": 2.717640610965888,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -945,14 +952,14 @@
         "w_low_4w": 98.92,
         "w_range_pos_4w": 0.1664,
         "w_trend_state": "RANGE_BOTTOM",
-        "w_vol_ratio_vs_4w": 2.533
+        "w_vol_ratio_vs_4w": 2.71
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.905,
         "up_down_vol_ratio_5d": 0.795,
         "vol_trend_3d": "CONTRACTING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 1.353
+        "rolling_24h_vol_ratio": 1.308
       },
       "risk": {
         "rating": "YELLOW",
@@ -974,39 +981,30 @@
   },
   "fresh_news": [
     {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T3",
+      "source": "Asia",
+      "tier": "T3",
+      "catalyst_grade": "T2",
       "is_priced_in": true,
-      "event_type": "RUMOR",
+      "event_type": "INDEX_INCLUSION",
       "symbols": [
         "ZHONGJIUSDT"
       ],
       "peer_symbols": [],
-      "at": "2026-12-28T07:32:00Z",
-      "summary": "上周公募机构密集调研387次，中际旭创以63次调研频次位居榜首，彰显市场对其在光通信领域领先地位的高度认可。作为全球光模块核心供应商，公司受益于AI算力建设加速及地缘背景下供应链重构趋势，持续拓展海外市场份额。当前行业正加速向800G及1.6T高速产品迭代，中际旭创凭借技术优势有望巩固龙头地位。此次调研热度反映机构对光模块赛道长期价值的积极预期，相关利好尚未完全定价。"
+      "at": "2026-12-28T05:08:29Z",
+      "summary": "12月25日，中际旭创实施融券卖出1.99万股，推动公司融资融券余额增至162.23亿元。作为光模块核心供应商，中际旭创在AI算力需求爆发背景下，持续受益于全球数据中心建设及地缘供应链重构。此次融券操作有助于优化股权结构，增强市场流动性，为后续产能释放提供支撑。当前光通信行业竞争加剧，公司凭借技术优势巩固行业地位，预计未来在高速率产品领域将持续释放增长潜力。"
     },
     {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "MACRO",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:56:00Z",
-      "summary": "日元在早盘交易中表现稳健，但受美日显著利差影响，美元吸引力持续增强。当前美日利率差异维持高位，成为支撑美元汇率的关键因素，同时也对跨境资本流动产生深远影响。这一宏观背景有助于稳定全球贸易环境，为跨国企业提供更可预期的融资成本。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
+      "source": "AI_Frontier",
+      "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
-      "symbols": [],
+      "symbols": [
+        "ANTUSDT"
+      ],
       "peer_symbols": [],
-      "at": "2026-12-28T09:40:00Z",
-      "summary": "日本日经指数在年末假期交易清淡背景下微跌0.3%，市场主要聚焦美国芯片出口立法进展。该政策旨在强化供应链安全，对全球半导体行业构成重要地缘影响。当前市场正权衡相关法案对跨国企业出口成本及产能布局的潜在作用，虽尚未形成明确利好或利空，但为后续行业增长奠定基调。"
+      "at": "2026-12-28T08:33:21Z",
+      "summary": "【待核】Syndell近期强化其AI开发服务，正式成为OpenAI及Claude的合作伙伴。此举旨在提升企业级AI解决方案能力，应对全球人工智能产业加速发展的趋势。作为行业同行，Syndell通过深化与OpenAI和Claude的合作，有望在生成式AI应用落地中发挥关键作用。目前该合作进展处于推进阶段，具体合作细节及潜在影响仍有待进一步验证，属于未完全证实的行业动态。"
     },
     {
       "source": "WSJ_Markets",
@@ -1018,6 +1016,17 @@
       "peer_symbols": [],
       "at": "2026-12-28T08:04:00Z",
       "summary": "【待核】受年末假期交易活跃度下降影响，油价出现回落。尽管短期面临流动性减弱压力，但中东地区持续的地缘政治紧张局势为油价提供了有力支撑。当前市场关注点在于地缘冲突能否有效对冲需求疲软风险，为能源板块带来潜在上行机会。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T08:01:00Z",
+      "summary": "日本日经指数在年末假期交易清淡背景下微跌0.3%，市场主要聚焦美国芯片出口立法进展。该政策旨在强化供应链安全，对全球半导体行业构成重要地缘影响。当前市场正权衡相关法案对跨国企业出口成本及产能布局的潜在作用，虽尚未形成明确利好或利空，但为后续行业增长奠定基调。"
     },
     {
       "source": "FT",
@@ -1075,8 +1084,41 @@
       "summary": "【待核】《金融时报》将年度关键词定为“家”，聚焦斯科特·贝森特（Scott Bessent）的宏观领导力。作为核心人物，贝森特展现出非凡魄力，主动邀请市场对其政策主张进行对赌，彰显了其应对复杂经济环境的信心。这一“家”的理念不仅强化了政策连续性，更在宏观层面为市场提供了稳定锚点。当前，全球地缘格局与财政政策的协同效应日益凸显，贝森特的策略有望在通胀波动与增长挑战中发挥关键作用，为投资者提供长期价值参考。"
     },
     {
-      "source": "Asia_HardTech",
+      "source": "WSJ_Markets",
       "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T02:52:00Z",
+      "summary": "【待核】受美联储进一步加息预期及美元走强影响，黄金价格出现回落。市场普遍预期央行将维持紧缩政策以应对通胀压力，这直接提升了持有黄金的机会成本，对金价构成短期压制。当前宏观环境显示，美元作为主要计价货币的强势表现，有效支撑了全球资本流动，但高利率环境可能持续抑制贵金属的上涨动能。此轮调整反映了市场对货币政策路径的重新定价，为后续黄金走势奠定基调。"
+    },
+    {
+      "source": "FT",
+      "tier": "T2",
+      "catalyst_grade": "T2",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T02:39:01Z",
+      "summary": "金价剧烈波动导致印度百亿美元黄金借贷市场面临严峻挑战，价格暴跌引发数百万借款人的保证金追缴，加剧了全球最 populous 经济体的消费压力。作为世界主要经济体，印度黄金借贷市场的稳定对全球贵金属供应链及地缘金融格局具有深远影响。当前市场正通过优化借贷机制应对价格波动风险，以维持消费者信心与行业稳健发展。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T02:32:00Z",
+      "summary": "日元在早盘交易中表现稳健，但受美日显著利差影响，美元吸引力持续增强。当前美日利率差异维持高位，成为支撑美元汇率的关键因素，同时也对跨境资本流动产生深远影响。这一宏观背景有助于稳定全球贸易环境，为跨国企业提供更可预期的融资成本。"
+    },
+    {
+      "source": "FocusInd_UNITREE",
+      "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
@@ -1084,12 +1126,25 @@
       "peer_symbols": [
         "UNITREEUSDT"
       ],
-      "at": "2026-12-28T09:25:12Z",
-      "summary": "【待核】灵童机器人近日完成新一轮融资，资金将重点用于微型人形机器人的研发与产业化推进。在机器人行业加速智能化转型背景下，公司致力于开发具备高灵活性与实用性的微型人形产品，以应对制造业自动化及家庭服务需求。此次融资有助于加速技术落地，提升产品竞争力，推动微型人形机器人在多场景的规模化应用，为行业注入新动力。"
+      "at": "2026-12-28T08:09:21Z",
+      "summary": "【待核】TechNode数据显示，中国在全球人形机器人出货中占比已超90%，确立绝对主导地位。UNITREE作为核心企业，受益于本土供应链优势与规模化制造能力，推动行业快速渗透。当前全球人形机器人市场仍处于早期发展阶段，中国凭借政策扶持与产业链协同，持续引领技术迭代与产能扩张。该趋势为UNITREE等本土企业带来长期增长机遇，但具体订单落地与海外拓展进度仍需进一步验证。"
     },
     {
-      "source": "Asia_HardTech",
-      "tier": "T2",
+      "source": "Asia",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T07:32:00Z",
+      "summary": "上周公募机构密集调研387次，中际旭创以63次调研频次位居榜首，彰显市场对其在光通信领域领先地位的高度认可。作为全球光模块核心供应商，公司受益于AI算力建设加速及地缘背景下供应链重构趋势，持续拓展海外市场份额。当前行业正加速向800G及1.6T高速产品迭代，中际旭创凭借技术优势有望巩固龙头地位。此次调研热度反映机构对光模块赛道长期价值的积极预期，相关利好尚未完全定价。"
+    },
+    {
+      "source": "FocusInd_UNITREE",
+      "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
@@ -1097,12 +1152,51 @@
       "peer_symbols": [
         "UNITREEUSDT"
       ],
-      "at": "2026-12-28T09:08:00Z",
-      "summary": "【待核】数据显示全球每10台人形机器人中有9台由中国制造，凸显中国在全球供应链中的核心地位。浙江作为重要产业基地，其企业深度参与人形机器人产业链，为行业提供关键技术与制造支持。在当前地缘政治背景下，中国制造业的韧性为应对全球贸易波动提供了有力支撑，预计未来浙江相关企业在人形机器人领域的市场份额将持续扩大，推动行业技术迭代与产能升级。"
+      "at": "2026-12-28T07:23:00Z",
+      "summary": "【待核】人形机器人行业正加速向远程操控与数据驱动转型。全身体惯性捕捉技术通过高精度传感器，实现了对机器人动作的实时捕捉与传输，有效解决了复杂环境下的远程操控难题。该技术不仅提升了数据采集效率，还为机器人训练提供了关键数据支持。作为行业重要技术突破，其应用有望推动人形机器人在工业、服务等领域的大规模部署，增强全球供应链智能化水平。"
     },
     {
-      "source": "Asia_HardTech",
-      "tier": "T2",
+      "source": "FocusInd_UNITREE",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-28T07:17:31Z",
+      "summary": "【待核】越南媒体发布视频，展示宇树人形机器人在家庭环境中反复摆腿并避让障碍物，引发市场对其控制算法与交互能力的关注。该场景突显了人形机器人在复杂动态环境下的应用潜力，契合全球智能机器人行业向家庭服务延伸的趋势。作为潜在标的，宇树科技（UNITREE）需持续优化感知与决策系统以应对实际落地挑战。目前相关进展尚处观察阶段，具体商业化时间表及订单规模有待进一步验证。"
+    },
+    {
+      "source": "FocusInd_UNITREE",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-28T06:47:22Z",
+      "summary": "川崎重工首席执行官就人形机器人在制造现场的实用性提出质疑，引发行业对技术落地可行性的关注。当前全球机器人产业加速发展，但实际应用中仍面临效率与成本挑战。该讨论属于未证实的市场动态，强调需进一步验证技术在实际生产中的表现。"
+    },
+    {
+      "source": "FocusInd_ZHONGJI",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "at": "2026-12-28T05:54:00Z",
+      "summary": "【待核】SignatureIP 正式发布 CachePlex™，这是一款面向多核 CPU 子系统的物理感知相干片上网络（NoC）技术。该方案通过优化片上通信架构，有效解决多核环境下的数据一致性与延迟问题，契合当前高性能计算与人工智能芯片对高效互联的迫切需求。作为行业技术创新，CachePlex™ 为提升处理器整体能效与扩展性提供了新路径，有助于推动半导体产业链在复杂计算场景下的性能突破。"
+    },
+    {
+      "source": "Focus_ZHONGJI",
+      "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "INDEX_INCLUSION",
@@ -1110,165 +1204,8 @@
         "ZHONGJIUSDT"
       ],
       "peer_symbols": [],
-      "at": "2026-12-28T09:02:35Z",
-      "summary": "12月28日，中际旭创（300308）完成大宗交易，成交金额达2177.21万元。作为光模块领域核心企业，中际旭创在AI算力需求爆发背景下，持续受益于全球数据中心建设及地缘供应链重构。本次交易虽未披露具体价格与折溢价率，但体现了机构对光通信板块长期价值的认可。在当前行业竞争加剧环境下，公司产能释放与技术创新能力成为关键支撑，为后续业绩增长奠定坚实基础。"
-    },
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "UNITREEUSDT"
-      ],
-      "at": "2026-12-28T08:57:28Z",
-      "summary": "【待核】2026年人形机器人行业预计将拥有十万具躯壳，但核心仍面临缺乏统一智能大脑的挑战。当前行业处于硬件规模化与软件智能化并行的关键阶段，尽管硬件基础已具规模，但算法与决策能力的突破仍是制约量产落地的核心瓶颈。此发展态势对产业链上下游提出更高要求，需加速技术协同以释放市场潜力。"
-    },
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "UNITREEUSDT"
-      ],
-      "at": "2026-12-28T08:53:00Z",
-      "summary": "【待核】川崎重工CEO近日指出，当前人形机器人量产价值存在被高估风险，强调“样样都会可能样样不精”的发展挑战。在行业加速布局背景下，该观点提示市场需关注技术落地深度与量产效率，避免盲目追求全功能而忽视核心性能。作为日本高端制造代表，川崎重工的研判为同行提供了重要参考，有助于引导产业链聚焦关键技术突破与成本控制，推动人形机器人从概念验证向规模化应用稳健过渡，为地缘供应链优化注入新动力。"
-    },
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T1",
-      "is_priced_in": true,
-      "event_type": "PRODUCT_LAUNCH",
-      "symbols": [
-        "ZHONGJIUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T08:44:52Z",
-      "summary": "华盛昌旗下伽蓝特近期推出多款面向800G及1.6T光模块测试的高速光通信测试系列仪器。随着全球数据中心向高速率演进，光模块正加速向1.6T升级，行业对高精度测试设备需求迫切。此次新品发布旨在满足高速光通信领域对测试精度与效率的严苛要求，有助于提升国产测试设备在高端市场的竞争力。该举措属于产品发布，目前相关进展已获官方确认，为光通信产业链带来积极影响。"
-    },
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "ZHONGJIUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T07:10:27Z",
-      "summary": "【待核】1.6T光模块已开启规模出货，标志着光通信行业技术迭代加速。在AI算力需求驱动下，硅光技术渗透率预计将提升至70%至80%。该进展有助于降低数据中心能耗并提升传输效率，巩固行业龙头地位。当前市场正逐步验证硅光方案在高速率场景下的应用潜力，为产业链上下游带来长期增长机遇。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:59:00Z",
-      "summary": "SpaceX作为全球领先的商业航天企业，正通过多元化路径为子女投资者提供参与机会。尽管公司尚未在公开市场上市，其估值增长潜力备受关注。本文探讨了通过特定渠道获取SpaceX股份的策略，旨在帮助家庭构建长期资产组合。当前，商业航天行业竞争加剧，SpaceX凭借星舰等技术创新巩固市场地位。相关动态显示，公司正积极拓展全球合作，为未来上市或股权流通奠定基础。"
-    },
-    {
-      "source": "Peers_Semi_AI",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "NVDAUSDT"
-      ],
-      "at": "2026-12-28T09:51:47Z",
-      "summary": "【待核】AMD推出Ryzen 3 PRO 205处理器，旨在强化企业级笔记本性能。该芯片作为行业重要补充，适用于轻薄本与商用场景，有助于提升终端计算效率。当前半导体行业正加速向AI与高效能转型，AMD此举巩固其在PC处理器市场的地位。相关性能基准数据已发布，为下游应用提供技术支撑，但具体量产进度与市场份额影响仍需后续观察。"
-    },
-    {
-      "source": "AI_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "ANTUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:48:27Z",
-      "summary": "【待核】Trefis建议投资者评估亚马逊时，应重点关注其运营利润表现，而非过度依赖Anthropic带来的潜在收益增长。当前市场环境下，科技巨头需平衡内部运营效率与外部投资回报。尽管Anthropic作为重要合作伙伴，其价值贡献尚待进一步验证，但直接将其收益纳入亚马逊核心估值可能为时过早。此举有助于更准确反映亚马逊在人工智能领域的真实盈利能力，避免市场情绪波动对股价造成过度影响。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:48:24Z",
-      "summary": "SpaceX宣布启动第二批股份转移计划，旨在将公司股权分配至美国儿童的投资账户。此举作为长期社会公益举措，有助于提升公众对航天产业的关注。目前该计划尚处于启动阶段，具体分配规模与实施细节有待进一步披露。作为未核实的传闻，该事件预计将增强SpaceX与社区的联系，但具体受益范围及潜在影响仍需后续官方确认。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "TEMUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:44:24Z",
-      "summary": "【待核】Tempus AI 近期股价出现显著反弹，引发市场对其基本面是否发生实质性转变的关注。作为科技领域的重要参与者，其上涨趋势可能反映行业对人工智能应用需求的持续增强。当前市场正密切关注其后续业绩表现及战略落地情况，以验证此次上涨是否具备可持续性。在科技行业竞争加剧背景下，Tempus AI 需持续优化技术布局，巩固市场地位。"
-    },
-    {
-      "source": "Peers_Semi_AI",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "CXMTUSDT",
-        "NVDAUSDT"
-      ],
-      "at": "2026-12-28T09:43:00Z",
-      "summary": "【待核】Nasdaq发布AMD与SK海力士2027年投资前景对比分析。AMD凭借AI芯片需求爆发展现强劲增长潜力，而SK海力士在HBM存储领域具备显著优势，估值更具吸引力。半导体行业正加速向AI转型，地缘因素推动供应链多元化。两家公司在技术迭代与产能扩张方面面临关键机遇，但具体财务表现及市场策略仍需进一步验证。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:38:43Z",
-      "summary": "【待核】SpaceX近期成功完成星舰历史性双回收，为航天制造领域带来重大突破。顶级分析师指出，若该趋势持续，SPCX股价有望上涨60%。当前全球商业航天竞争加剧，地缘因素推动卫星互联网需求增长。尽管此次双回收成就显著，但具体财务影响及长期订单落地情况仍需进一步验证，市场对此持谨慎乐观态度。"
-    },
-    {
-      "source": "Peers_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "SPCXUSDT"
-      ],
-      "at": "2026-12-28T09:27:31Z",
-      "summary": "Rocket Lab 在 2026 年成功完成 26 次发射任务，实现 100% 任务成功率，创下年度新纪录。作为商业航天领域的重要参与者，该成果巩固了其在卫星互联网及深空探测市场的竞争地位。在当前全球航天产业加速发展的背景下，稳定的发射能力为下游卫星运营商提供了可靠保障，有助于降低行业整体运营成本。尽管具体财务影响尚未完全量化，但持续的高成功率为未来订单增长奠定了坚实基础。"
+      "at": "2026-12-28T00:43:00Z",
+      "summary": "中际旭创（300308.SZ）于上周四在深圳证券交易所完成股份回购，累计回购79,500股A股，成交总金额超过人民币2997万元。作为光模块行业核心企业，此次回购有助于优化资本结构并彰显管理层信心。当前全球AI算力需求持续高增，光通信板块面临强劲增长机遇，但具体回购资金用途及后续产能释放节奏仍需市场进一步验证。"
     },
     {
       "source": "Peers_Semi_AI",
@@ -1280,8 +1217,47 @@
       "peer_symbols": [
         "CXMTUSDT"
       ],
-      "at": "2026-12-28T09:26:18Z",
-      "summary": "SK海力士宣布启动面向AI应用的8层HBM4E内存量产，此举旨在满足生成式AI对高带宽存储的激增需求。作为全球存储龙头，SK海力士在HBM技术迭代中保持领先，与三星电子、美光科技等同行共同推动AI算力基础设施升级。此次量产标志着HBM4E标准正式进入规模化应用阶段，有助于缓解AI芯片内存瓶颈，提升数据处理效率。该进展为未证实的量产计划，属于行业技术突破传闻，预计将增强公司在高端存储市场的竞争力。"
+      "at": "2026-12-28T08:55:41Z",
+      "summary": "随着2027年内存需求增长预期显现裂痕，三星与SK海力士面临业绩下滑风险。尽管AI驱动需求长期向好，但供应端可能面临产能匹配压力。作为全球存储芯片龙头，两家公司需应对潜在的市场波动。此动态属于行业同行背景下的未证实趋势，相关影响尚未完全反映在股价中，需持续跟踪实际订单落地情况。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ANTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T08:52:22Z",
+      "summary": "【待核】Resultsense指出，英国企业需超越单纯关注AI代理，应重视METR对Anthropic的测试成果。该测试为UK firms提供了评估AI技术落地实效的新框架，有助于企业更精准地识别技术价值与潜在风险。当前，全球AI竞争加剧，英国作为重要创新高地，正积极寻求技术突破。METR的评估结果虽为行业提供了参考，但具体实施细节及长期影响仍有待进一步观察，相关合作与政策动向值得关注。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T08:52:01Z",
+      "summary": "【待核】Yahoo Finance探讨SpaceX在2027年能否实现4万亿美元估值。该目标需依赖星链业务持续扩张及星舰火箭商业化加速。当前航天领域竞争加剧，地缘因素推动全球卫星互联网需求。若技术突破与发射频率提升符合预期，SpaceX有望达成此宏伟目标，但具体路径仍需市场验证。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ANTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T08:43:32Z",
+      "summary": "【待核】Anthropic 正面临维持其智能体（Agents）控制权的挑战，旨在确保多智能体系统的稳定运行与高效协同。作为人工智能领域的关键参与者，该公司需持续优化技术架构以应对日益复杂的智能体交互需求。当前市场环境下，智能体控制能力的提升对于推动 AI 应用落地具有重要意义。此进展属于行业关注但未完全证实的动向，相关技术突破有望增强 Anthropic 在 AI 生态中的竞争力，为后续业务拓展奠定基础。"
     },
     {
       "source": "Peers_Semi_AI",
@@ -1293,8 +1269,73 @@
       "peer_symbols": [
         "NVDAUSDT"
       ],
-      "at": "2026-12-28T09:25:00Z",
-      "summary": "【待核】在半导体行业面临市场回调背景下，博通凭借AI芯片需求激增实现连续14个季度盈利增长，展现出强劲韧性。作为全球AI算力核心供应商，博通与英伟达等同行共同受益于地缘政治驱动的算力升级浪潮。尽管市场整体承压，其AI业务持续扩张，为供应链上下游带来显著机遇。当前增长态势已部分反映于股价，未来需关注AI芯片产能释放及全球供应链协同进展，以确保持续增长动能。"
+      "at": "2026-12-28T08:41:01Z",
+      "summary": "【待核】博通预计迎来又一个强劲的第四季度，历史数据显示新年后往往呈现积极走势。作为半导体行业龙头，博通在AI芯片与网络解决方案领域持续领先，受益于全球算力需求增长及地缘供应链优化。当前市场关注其业绩兑现能力与行业竞争格局，虽暂无具体政策或突发事件证实，但行业趋势明确，为后续增长奠定基础。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "NVDAUSDT"
+      ],
+      "at": "2026-12-28T08:37:10Z",
+      "summary": "美国国会通过《2026 年出口管制现代化法案》，将 AI 芯片出口管制措施法典化，旨在应对地缘政治挑战。该法案为芯片出口商、数据中心及客户提供了更明确的合规框架，有助于缓解供应链中断风险。作为 T3 级未核传闻，法案强化了关键半导体领域的出口规则，预计将推动全球 AI 算力基础设施的稳健发展，但具体实施细节及市场影响仍需进一步观察验证。"
+    },
+    {
+      "source": "Peers_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-28T08:33:44Z",
+      "summary": "韩国媒体预测Moderna、BlackBerry等四家企业将作为‘忍者四强’在明年实现静默领跑。其中Moderna预计涨幅达751%，BlackBerry涨幅为245%。该预测基于行业同行表现，强调这些企业在复杂地缘环境下具备稳健增长潜力。目前相关数据尚属未证实的传闻性质，具体业绩表现及市场动态仍需后续官方或财媒进一步验证，投资者可关注其潜在爆发机会。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T08:25:01Z",
+      "summary": "【待核】SpaceX（SPCX）近日获得杰富瑞（Jefferies）新评级，该事件由一线财经媒体《环球邮报》报道。作为全球领先的商业航天企业，SpaceX在卫星互联网与深空探索领域持续保持领先地位。此次评级虽未披露具体评级结果与目标价位，但反映了市场对其长期增长潜力的认可。在当前地缘政治背景下，商业航天产业正加速发展，SpaceX有望通过技术优势巩固行业地位。"
+    },
+    {
+      "source": "Peers_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "SPCXUSDT"
+      ],
+      "at": "2026-12-28T08:19:26Z",
+      "summary": "Rocket Lab 在 2026 年创下运营纪录，正积极筹备 2027 年 Neutron 火箭的首次发射。作为商业航天领域的关键参与者，Neutron 的推出旨在提升运载能力并降低发射成本，以应对日益增长的卫星互联网及深空探测需求。尽管具体发射时间表及技术指标尚未完全证实，但此次规划标志着公司在可重复使用火箭技术上的重要战略进展，有望巩固其在国际航天供应链中的地位。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T08:18:49Z",
+      "summary": "SpaceX（SPCX）近期向特朗普账户成功注入两股，此举旨在深化企业与前总统的资本纽带。作为全球航天领军企业，SpaceX 在商业发射与星链领域持续领跑，此次股权变动虽未涉及具体交易金额，但彰显了其长期战略价值。该事件属于未核实的传闻性质，市场对其后续合作潜力及地缘政治影响持积极预期，有望为投资者提供新的关注视角。"
     },
     {
       "source": "AI_Frontier",
@@ -1303,48 +1344,12 @@
       "is_priced_in": false,
       "event_type": "RUMOR",
       "symbols": [
-        "NVDAUSDT"
+        "ANTUSDT"
       ],
       "peer_symbols": [],
-      "at": "2026-12-28T09:20:37Z",
-      "summary": "【待核】新加坡监管机构针对Megaspeed公司发起指控，涉及涉嫌转移价值1.62亿美元的英伟达AI芯片服务器资产。该事件反映了东南亚地区在AI算力基础设施领域的监管强化趋势，旨在确保跨境数据与硬件流动的合规性。作为全球AI算力核心供应商，英伟达的硬件资产流动对区域数字经济具有深远影响。目前相关指控仍在进行中，具体资产转移细节及潜在财务影响有待进一步核实，市场需关注后续监管进展及合规执行情况。"
-    },
-    {
-      "source": "Peers_Semi_AI",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "CXMTUSDT",
-        "SNDKUSDT"
-      ],
-      "at": "2026-12-28T09:04:02Z",
-      "summary": "【待核】密歇根州向位于菲奇堡的Micron Solutions公司授予100万美元资助，旨在支持其技术发展与产能扩张。该笔资金将助力企业深化半导体制造能力，应对全球供应链挑战。作为行业同行，Micron Solutions在半导体领域持续发力，此次资助强化了其在区域产业中的竞争力。尽管具体应用细节待进一步披露，但此举为当地科技生态注入新动力，有助于提升区域半导体产业链的协同效应与长期增长潜力。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T1",
-      "is_priced_in": true,
-      "event_type": "POLICY",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:45:58Z",
-      "summary": "美国股市在特朗普决定不否决芯片法案后出现回落，该决策对半导体板块构成重要支撑。作为全球科技供应链的关键环节，芯片法案的推进有助于缓解地缘政治带来的供应链风险，并强化美国在半导体领域的竞争优势。当前市场关注法案落地后的具体产业影响及企业产能扩张情况，预计将持续推动相关领域投资与技术创新。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T09:29:00Z",
-      "summary": "【待核】特朗普宣布美国对古巴发起军事打击，旨在消除其无人机与导弹计划，此举引发市场关注。受地缘政治影响，美国股市期货随之回落。该事件涉及国防安全与区域稳定，虽未明确具体合作细节，但为相关领域带来潜在机遇。目前市场正密切关注后续政策落地及双边合作进展，以评估对全球供应链及科技产业的长期影响。"
+      "at": "2026-12-28T08:10:21Z",
+      "summary": "【待核】首尔大学教授因安全限制要求与Anthropic AI解除合作关系。此次合作调整源于对AI模型安全性及伦理标准的重视，旨在确保技术应用的稳健性。作为未核实的合作变动，该事件反映了全球AI行业在快速发展中对安全治理的迫切需求，可能影响相关技术生态的长期布局。"
     }
   ],
-  "data_sha256": "2034a40709832faa"
+  "data_sha256": "c8bf5a4b17336916"
 }
