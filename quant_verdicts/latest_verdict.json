@@ -1,191 +1,152 @@
 {
-  "trace_id": "t20261228080200-2eb0ca1bd6",
-  "issued_at_utc": "2026-12-28T08:10:00+00:00",
-  "asof_collected_at_sgt": "2026-12-28 16:04:37 SGT",
-  "data_sha256": "dcb9ef1940ede59d",
-  "overall_bias": "【地缘黑天鹅+强美元共振杀跌】已一手核实美军对古巴发动精确空袭，引爆避险美元冲高至106.392、铜价翻绿(-0.174%)，全市场8个标的在4H同步放量实体穿下轨。云信用虽维持绿灯(11分)，但叠加特朗普放行对华AI芯片法案自动生效与QQQ偏空防护，美盘开盘前严禁盲目抄底接飞刀！优先顺势等反抽做空XAUUSDT、CXMTUSDT、TEMUSDT，仅对全场唯一逆势抗跌的UNITREEUSDT保留低吸观察，并立刻处置已深破止损的ZHONGJIUSDT旧多单。",
-  "cloud_market_assessment": "云算力信用维持绿灯(11分)：HY OAS 5日收窄34bps至3.55%，BBB/IG利差收窄7-8bps，私募信贷BIZD站稳MA20上方。但需警惕该指标基于美股假日前收盘数据，尚未反映刚刚爆发的美军空袭古巴地缘冲击与美元指数飙升至106.392的即时流动性收紧，且美债10Y仍锁在5.028%高位、铜价已转跌(-0.174%)，当前切忌拿滞后的信用绿灯去逆势接飞刀。",
-  "news_sector_summary": {
-    "bullish": [
-      "人形机器人产业景气度独立：国内人形机器人出货占全球九成以上、上半年交付4万台且全年冲刺10万台，灵童机器人获新一轮融资，推动UNITREEUSDT成为本批唯一逆势微涨标的。",
-      "生物医药同行临床进展：Moderna(MRNA)与Recordati公布丙酸血症疗法积极关键数据，为医药板块提供情绪缓冲（但暂未扭转TEMUSDT自身空头破位）。",
-      "光通信资金与机构背书：上周中际旭创获75.02亿元融资净买入、群益证券维持增持与500元目标价（但均属已priced-in滞后消息，无法阻挡合约端多头爆仓出清）。"
-    ],
-    "bearish": [
-      "美军空袭古巴（一手核实突发黑天鹅）：CNN/CBS/卫报证实美军于美东周一凌晨2点对古巴哈瓦那军事设施与导弹/无人机仓库发动精确空袭，触发美元指数飙至106.392、全球风险资产与大宗商品同步放量下杀。",
-      "美国对华AI芯片出口管制法案将自动生效（一手核实）：特朗普不签字但放行法案生效，中方誓言坚决反制，叠加美股开盘临近，持续压制NVDAUSDT与CXMTUSDT。",
-      "Anthropic 1月5日大规模解禁压顶（一手核实）：ANT将于2027年1月5日迎来第二批最高3.03亿股滚动解禁（1月19日与2月2日各再解禁最高3.53亿股），高位筹码松动风险骤增。"
-    ],
-    "takeaway": "美军空袭古巴+美债5.028%+强美元106.392+芯片法案自动生效形成四重宏观点杀，引发全市场4H级别同步放量破位；操作核心切换为『不接飞刀、顺势等反抽试空』，只留极轻仓盯抗跌的UNITREEUSDT。"
+  "schema_version": "1.0",
+  "trace_id": "t20261228090200-6e97fbf796",
+  "asof_collected_at_sgt": "2026-12-28 17:04:40 SGT",
+  "data_sha256": "c8bf5a4b17336916",
+  "generated_by": "gemini",
+  "macro_regime": {
+    "stance": "防御偏空（逢反弹做空为主，严控杠杆 <= 2x）",
+    "cloud_credit": "GREEN (11分, HY OAS 3.55%)",
+    "key_drivers": [
+      "美元指数升至 106.452 (+0.37% 1d) 创日内新高，美债10Y收益率维持 5.028% 高位，市场押注美联储2027年1月起加息且静待12月30日会议纪要",
+      "铜价反弹至 5.481 (+0.477% 1d) 带动多数合约出现4H下轨外弱技术反抽，但整体1H空头结构未改",
+      "美国对古巴精确打击（12月28日）与特朗普放行对华AI芯片出口管制法案不签字自动生效持续压制半导体及成长风险偏好",
+      "金价回落引发印度千亿美元黄金抵押贷款追保潮，压制黄金多头弹性；存储2027年需求裂痕拖累三星/海力士情绪"
+    ]
   },
-  "prev_day_review": "数据包维持DATA_DEGRADED，但盘面发生剧烈突变：高危变化从4项飙升至12项，除UNITREEUSDT逆势微涨至103.82外，其余9个标的全面重挫，SPCX/NVDA/GOOGL/ANT/TEM/ZHONGJI/CXMT/SNDK全部在4H放出1.97x-6.79x大阴线实体穿下轨。其中ZHONGJIUSDT跌至53.37（OI暴降-5.20%，费率骤降至+0.003%，多头正在集中出清，触发日线偏离MA20达-15.5%超跌警示）；XAUUSDT虽遇地缘空袭仍跌至3601.02并收出4H严格长上影倒锤子；风控端解封了GOOGLUSDT(0.35x)与TEMUSDT(0.5x)，仅SNDKUSDT维持禁开。",
-  "divergence_analysis": "本批出现三处极强信号：1) 地缘空袭却压垮黄金：美军空袭古巴本应刺激避险，但XAUUSDT却在4H放出6.54x巨量收出严格长上影倒锤子、OI逆势增加+0.48%，证明强美元(106.392)+美联储加息预期+印度黄金借贷强平的空头力量已彻底压倒地缘避险买盘；2) UNITREEUSDT全盘唯一抗跌：在8大标的集体放量破位时逆势微涨至103.82、1H由DOWN切SIDE、负费率从-0.0329%收窄至-0.0022%，显示空头主动回补；3) GOOGL与NVDA向痛点加速回归：如前批预警，GOOGL从290.50急跌至287.20直逼285最大痛点，NVDA从138.64跌至137.41逼近135最大痛点，期权过热回吐正在兑现。",
-  "symbols": {
-    "XAUUSDT": {
-      "rank": 1,
-      "direction": "偏空",
-      "entry_zone": "3612.0 - 3635.0 反抽 4h 下轨(3609.45)至 MA20(3640.55) 下方分批试空（严禁在 3601 轨外追空）",
-      "stop_loss": "3665.0（距反抽中枢 3623.5 约 41.5 点 / 3.54x ATR14，高于 4h MA20 且预留 >0.2% 滑点缓冲）",
-      "target": "第一目标 3576.0（1d 布林下轨），第二目标 3540.0",
-      "rationale": "风控满额50 USDT(1.0x)。美军空袭古巴这种级数的地缘冲击都未能把黄金拉回4H布林下轨内，反而收出6.54x放量严格长上影倒锤子且OI增仓+0.48%，说明强美元(106.392)+美债5.028%+加息预期+印度黄金追保已形成绝对空头主导。坚持轨外不追，等反抽3612-3635顺势做空，胜率与赔率稳居第一。",
-      "second_order_check": {
-        "expectation_gap": "GEOPOLITICAL_BULL_TRAP_FAILED",
-        "liquidity_sweep": "UPPER_WICK_INVERTED_HAMMER_REJECTION",
-        "trap_hypothesis": [
-          "若古巴方面宣布实质性军事反击导致局势二次升级，可能引发黄金短线避险急抽测试 4h MA20(3640.55)",
-          "4h 已连续运行在布林下轨外，3601 直接追空易遭技术性反抽打损"
-        ],
-        "rebuttal": "严禁在 3601 地板追空，利用可能的避险反抽在 3612-3635 更好位置分批进空，止损 3665 留足 3.54x ATR14 空间扛住常规地缘插针。"
-      }
+  "manual_position_review": [
+    {
+      "position_id": "manual_zhongji_001",
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "current_price": 53.37,
+      "stop_loss": 54.8,
+      "action": "执行止损/离场，严禁逆势补仓",
+      "reason": "1H趋势已由SIDE正式切换为DOWN，现价53.37远低于原止损54.8且4H放量实体跌穿下轨53.74；即便有63家公募调研与2997万元回购消息，仍属逆势博弈，不建议扛单。"
     },
-    "CXMTUSDT": {
-      "rank": 2,
-      "direction": "偏空",
-      "entry_zone": "5.44 - 5.51 反抽 4h 下轨(5.441)至 MA20(5.510) 受阻分批试空（严禁在 5.377 破位地板追空）",
-      "stop_loss": "5.60（距反抽中枢 5.475 约 0.125 / 3.29x ATR14，高于 4h 上轨 5.579 并预留 >0.2% 滑点缓冲）",
-      "target": "第一目标 5.28，第二目标 5.15",
-      "rationale": "风控灯GREEN(满额50 USDT)。1H/4H/1D/周线全线空头排列，现价5.377已在4H放出3.29x大阴线实体穿下轨，彻底跌破1D下轨(5.416)与4周低点(5.453)；叠加美国对华AI芯片法案自动生效与全球风险资产杀跌，顺势等反抽5.44-5.51试空结构极清晰。",
-      "second_order_check": {
-        "expectation_gap": "UNPRICED_POLICY_AND_MACRO_SHOCK",
-        "liquidity_sweep": "DOWNSIDE_BREAKDOWN_CONTINUATION",
-        "trap_hypothesis": [
-          "4h 实体穿下轨叠加 OI 下降 -0.89%，短线存在空头获利回补引发的反抽",
-          "SK 海力士 HBM4E 量产传闻可能短暂提振存储板块情绪"
-        ],
-        "rebuttal": "不在 5.377 追空，耐心等反抽 5.44-5.51 阻力区再介入，止损 5.60 置于 4h 上轨外侧（3.29x ATR14），防守扎实。"
-      }
-    },
-    "TEMUSDT": {
-      "rank": 3,
-      "direction": "偏空",
-      "entry_zone": "65.10 - 65.90 反抽 4h 下轨(65.21)至 MA20(66.13) 下方轻仓试空（严禁在 64.21 轨外追空）",
-      "stop_loss": "67.15（距反抽中枢 65.50 约 1.65 / 5.78x ATR14，高于 4h 上轨 67.05 并预留 >0.2% 滑点缓冲）",
-      "target": "第一目标 62.80（1d MA20），第二目标 60.50（逼近 60.0 期权最大痛点）",
-      "rationale": "本批风控刚从禁开解封为ALLOW(0.5x/25 USDT预算)。现价64.21在4H连续放量破下轨轨外，1H为DOWN，5D阳阴比仅0.02且期权vol_pcr高达1.173、最大痛点远在60.0。虽然生物医药同行Moderna公布积极临床数据，但TEM自身弱势明显且叠加古巴空袭引发的美股risk-off，等反抽65.1-65.9轻仓顺势试空赔率佳。",
-      "second_order_check": {
-        "expectation_gap": "BEARISH_PRESSURE_ALIGNED",
-        "liquidity_sweep": "CONSECUTIVE_LOWER_BAND_BREAKDOWN",
-        "trap_hypothesis": [
-          "4h 已连续两根处于下轨外侧，且医药同行 Moderna 利好可能带动美盘开盘出现短线反抽",
-          "现价 64.21 距 1d MA20(62.79) 仅约 2.2%，直接追空盈亏比不佳"
-        ],
-        "rebuttal": "坚决不追轨外地板空，等反抽 65.10-65.90 再以 0.5x(25 USDT) 轻仓顺势做空，把止损放至 4h 上轨外的 67.15。"
-      }
-    },
-    "UNITREEUSDT": {
-      "rank": 4,
-      "direction": "谨慎偏多",
-      "entry_zone": "102.80 - 103.60 轻仓分批低吸（严禁追高；存量多单不建议在 103.30 紧止损被插针扫掉，应控仓改看 101.30 结构位）",
-      "stop_loss": "101.30（距低吸中枢 103.20 约 1.90 / 2.18x ATR14，位于 4h 下轨 103.22 与周线 EMA10 101.13 附近并预留 >0.2% 滑点缓冲）",
-      "target": "第一目标 107.80（1d MA20），第二目标 111.50",
-      "rationale": "风控满额50 USDT(1.0x)。在美军空袭古巴导致全场9个标的暴跌的背景下，UNITREEUSDT成为唯一逆势微涨(103.64→103.82)且1H由DOWN切SIDE的标的，叠加国内人形机器人出货占全球九成、全年冲刺10万台与融资催化，筹码韧性最强。但因4H刚下穿MA20(104.01)且负费率大幅收窄(-0.0022%)，只做回踩102.8-103.6轻仓分批低吸，严防大盘拖累补跌。",
-      "second_order_check": {
-        "expectation_gap": "RELATIVE_STRENGTH_IN_RISK_OFF",
-        "liquidity_sweep": "BOTH_SIDES_WHIPSAW_NEAR_MA20",
-        "trap_hypothesis": [
-          "4h 新出现下穿 MA20 且大盘受古巴空袭全面 risk-off，独立强势标的极易在后半程补跌",
-          "负费率从 -0.0329% 骤缩至 -0.0022%、OI 下降 -1.01%，说明空头回补推力减弱"
-        ],
-        "rebuttal": "因此下调其排名至第 4 并严禁现价追多，仅在回踩 102.80-103.60 时分批轻仓博弈，以 101.30（2.18x ATR14）作为硬止损。"
-      }
-    },
-    "SPCXUSDT": {
-      "rank": 5,
-      "direction": "仅观察",
-      "entry_zone": "仅观察（已急跌至 151.58，先等美盘消化古巴空袭冲击，观察回踩 1d MA20 149.00 - 150.20 能否止跌再按 0.5x 评估）",
-      "stop_loss": "仅观察（若后续企稳低吸，参考结构止损 146.80，>3.5x ATR14 + 0.2% 缓冲）",
-      "target": "仅观察（企稳后反抽参考 154.90 / 159.00）",
-      "rationale": "现价从153.86急挫至151.58，4H放量3.93x实体穿下轨(153.16)且OI下降-1.30%。虽然摩根士丹利看多SpaceX 2027年企业支出，且价格正逼近1D MA20(149.24)强支撑，但在古巴空袭黑天鹅刚爆发、1H仍为DOWN的当下绝不提前接飞刀，等美盘开盘测试149.0-150.2企稳后再看。",
-      "second_order_check": {
-        "expectation_gap": "MACRO_SHOCK_OVERRIDES_T3_HYPE",
-        "liquidity_sweep": "LOWER_BAND_BREAKDOWN_IN_PROGRESS",
-        "trap_hypothesis": [
-          "4h 放量 3.93x 实体穿下轨说明抛压正在释放，151.58 半途接多极易被美盘开盘惯性砸穿 150",
-          "1d 极度缩量(0.104x)且收严格长上影，下方承接盘深度不足"
-        ],
-        "rebuttal": "主动把前批的条件单降级为仅观察，等美盘实际测试 1d MA20(149.24) 确认止跌再动手。"
-      }
-    },
-    "ZHONGJIUSDT": {
-      "rank": 6,
-      "direction": "仅观察",
-      "entry_zone": "仅观察（严禁补仓/新开！手动 55.97 多单已深破 54.80 止损，现价 53.37 浮亏 4.65%，先执行旧单止损或趁反抽 54.00 - 54.60 减仓）",
-      "stop_loss": "54.80（已破位；若未自动止损，绝对硬底线 1d 下轨 52.50，严禁继续扛单）",
-      "target": "旧单反抽减仓参考 54.00 - 54.60；新单需等 4h 止跌收回 53.80 上方且 1h 转强再议",
-      "rationale": "现价进一步下挫至53.37，4H放量5.34x实体穿下轨(53.74)，OI暴降-5.20%且资金费率从+0.020%骤降至+0.003%，说明多头杠杆正在集中止损出清，同时触发风控『日线偏离MA20达-15.5%』超跌警告。虽然筹码出清接近尾声，但在4H大阴线刚砸穿下轨时严禁左侧抄底补仓，首要原则是处理旧单风险。",
-      "second_order_check": {
-        "expectation_gap": "CAPITULATION_IN_PROGRESS",
-        "liquidity_sweep": "LONG_LIQUIDATION_FLUSH",
-        "trap_hypothesis": [
-          "看到日线超跌 -15.5% 与 75 亿融资买入旧闻就急于补仓拉低均价，极易撞上向 1d 下轨 52.51 的最后一杀",
-          "5D 阳阴比仅 0.033，买盘承接力尚未恢复"
-        ],
-        "rebuttal": "严禁左侧摊平，旧单守住 52.50 最后防线并借反抽减仓，新仓必须等右侧止跌确认。"
-      }
-    },
-    "NVDAUSDT": {
-      "rank": 7,
-      "direction": "仅观察",
-      "entry_zone": "仅观察（正加速向期权最大痛点 135.0 与 1d MA20 134.23 滑落，等美盘消化芯片法案+古巴空袭后在 134.20 - 135.50 评估）",
-      "stop_loss": "仅观察（若后续企稳低吸，参考止损 132.00，>2.5x ATR14 + 0.2% 缓冲）",
-      "target": "仅观察（企稳后反抽参考 140.50 - 142.50）",
-      "rationale": "风控仅给0.35x(17.5 USDT)且日周线逆势冲突。现价从138.64跌至137.41，4H放量4.21x实体穿下轨(138.62)。在美军空袭古巴+特朗普放行对华AI芯片法案自动生效+QQQ Put占比62.12%三重利空下，美盘开盘仍有向135.0最大痛点惯性下探风险，继续观望。",
-      "second_order_check": {
-        "expectation_gap": "DOUBLE_HEADWIND_CHIP_BILL_AND_CUBA_STRIKE",
-        "liquidity_sweep": "LOWER_BAND_BREAKDOWN_TOWARD_MAX_PAIN",
-        "trap_hypothesis": [
-          "137.41 处于破位中继位置，既未到 135.0 最大痛点也未到 134.23 日线 MA20，提前抄底风险极大"
-        ],
-        "rebuttal": "维持仅观察，等美盘开盘释放完政策与地缘恐慌后再在 134.2-135.5 关键共振区决策。"
-      }
-    },
-    "GOOGLUSDT": {
-      "rank": 8,
-      "direction": "仅观察",
-      "entry_zone": "仅观察（风控虽解封至 0.35x/17.5 USDT，但 4h 刚放量 3.87x 下穿 MA20 并实体穿下轨，等回撤至 281.00 - 285.00 痛点与 1d MA20 区再看）",
-      "stop_loss": "仅观察（参考下方失效位 279.00，>2.5x ATR14 + 0.2% 缓冲）",
-      "target": "仅观察（期权最大痛点 285.00 已近在咫尺）",
-      "rationale": "前批预警的『期权Call 71.11%过热回吐』正在兑现：现价从290.50跳水至287.20，4H放量3.87x下穿MA20(290.67)并实体穿下轨(288.83)，OI下降-1.29%。虽风控解封为ALLOW(0.35x)，但日周线仍逆势冲突且上方套牢盘刚形成，等回踩285.0最大痛点至281.0(1D MA20)再评估。",
-      "second_order_check": {
-        "expectation_gap": "OPTIONS_OVERHEATED_UNWIND_UNDERWAY",
-        "liquidity_sweep": "MA20_AND_LOWER_BAND_BREAKDOWN",
-        "trap_hypothesis": [
-          "期权过热多头刚启动踩踏，叠加古巴空袭与 QQQ 偏空，287.20 接多极易被砸向 285 甚至 281"
-        ],
-        "rebuttal": "不因风控解封就急于抄底，等回吐至 281-285 支撑带企稳后再看。"
-      }
-    },
-    "ANTUSDT": {
-      "rank": 9,
-      "direction": "仅观察",
-      "entry_zone": "仅观察（降级为观望！4h 放量 6.45x 实体穿下轨且已核实 2027 年 1 月 5 日将迎来最高 3.03 亿股解禁，高位不接飞刀）",
-      "stop_loss": "仅观察（参考深度回踩失效位 144.50，>3x ATR14 + 0.2% 缓冲）",
-      "target": "仅观察（等回踩 146.00 - 149.00 且消化解禁恐慌后再评估）",
-      "rationale": "虽然风控灯为GREEN(0.5x/25 USDT)且负费率(-0.0226%)、5D阳阴比21.89，但本批出现两项重大恶化：一是4H放出6.45x天量实体穿下轨跌至153.65；二是一手核实Anthropic将于1月5日迎来最高3.03亿股滚动解禁（1月19日/2月2日还将续解禁），叠加周线仍处90.45%高位顶部(RANGE_TOP)，主动降级为仅观察，严防解禁前抢跑砸盘。",
-      "second_order_check": {
-        "expectation_gap": "LOCKUP_EXPIRATION_OVERHANG_AT_RANGE_TOP",
-        "liquidity_sweep": "HIGH_VOLUME_LOWER_BAND_BREAKDOWN",
-        "trap_hypothesis": [
-          "1 月 5 日 3.03 亿股解禁仅剩 8 天，参考 12 月 15 日首批解禁前夕的抢跑抛压，叠加 4h 6.45x 破位大阴线，153.65 接盘风险极高"
-        ],
-        "rebuttal": "主动放弃前批的 150-152.5 低吸计划，降级为仅观察，至少等回落至 146-149 区间且 1h 止跌后再重新评估。"
-      }
-    },
-    "SNDKUSDT": {
-      "rank": 10,
-      "direction": "仅观察",
-      "entry_zone": "仅观察（风控硬性拦截 BLOCK_NEW_ENTRIES + 周线历史价格断层待核，严禁交易）",
-      "stop_loss": "仅观察（数据异常修复前不设交易计划）",
-      "target": "仅观察（数据异常修复前不设交易计划）",
-      "rationale": "风控继续硬性拦截BLOCK_NEW_ENTRIES(有效预算0 USDT)，周线历史价格/面值断层尚未修复；现价在4H放量6.79x连续下轨外跌至83.52，叠加估值下调与大盘risk-off，坚决不碰。",
-      "second_order_check": {
-        "expectation_gap": "DATA_ANOMALY_AND_RISK_OFF_FLUSH",
-        "liquidity_sweep": "CONSECUTIVE_LOWER_BAND_BREAKDOWN",
-        "trap_hypothesis": [
-          "周线断层导致大级别锚点失真，4h 6.79x 巨量连破下轨，接飞刀风险极高"
-        ],
-        "rebuttal": "完全遵守风控硬禁令，绝不在失真数据上押注。"
-      }
+    {
+      "position_id": "system_unitree_watch",
+      "symbol": "UNITREEUSDT",
+      "side": "LONG",
+      "current_price": 103.98,
+      "stop_loss": 103.3,
+      "action": "保留止损单观察，不主动市价恐慌平仓",
+      "reason": "现价103.98距103.3止损仅0.65%，但本小时OI逆势大增+2.718%、资金费率由负转0.0%且紧贴4H下轨103.22与周线区间底部，交由硬止损103.3自然风控即可，跌破则果断离场。"
     }
-  }
+  ],
+  "ranked_opportunities": [
+    {
+      "rank": 1,
+      "symbol": "XAUUSDT",
+      "action": "逢反弹做空",
+      "direction": "SHORT",
+      "current_price": 3606.45,
+      "entry_zone": "3612.0 - 3635.0",
+      "stop_loss": 3665.0,
+      "take_profit_1": 3576.0,
+      "take_profit_2": 3530.0,
+      "leverage_cap": "2x",
+      "position_size_usdt": 50.0,
+      "risk_level": "YELLOW",
+      "atr14_1h": 11.623,
+      "sl_buffer_check": "止损距入场上沿30.0点 > 1.5*ATR14(17.43)+0.2%(7.27)=24.70点，满足风控要求",
+      "rationale": "DXY冲高至106.452叠加美债10Y高企5.028%及印度千亿美元黄金贷款追保压制，4H处于下轨3609.45外长上影弱反抽，反弹至3612-3635区间（4H MA20 3640.55下方）做空盈亏比最优。"
+    },
+    {
+      "rank": 2,
+      "symbol": "CXMTUSDT",
+      "action": "逢反弹做空",
+      "direction": "SHORT",
+      "current_price": 5.404,
+      "entry_zone": "5.440 - 5.510",
+      "stop_loss": 5.600,
+      "take_profit_1": 5.320,
+      "take_profit_2": 5.200,
+      "leverage_cap": "2x",
+      "position_size_usdt": 50.0,
+      "risk_level": "GREEN",
+      "atr14_1h": 0.0377,
+      "sl_buffer_check": "止损距入场上沿0.090 > 1.5*ATR14(0.0566)+0.2%(0.0110)=0.0676，满足风控要求",
+      "rationale": "日线与周线全周期空头排列，叠加美国对华AI芯片法案生效及2027年存储需求裂痕利空；现价5.404反抽至4H下轨5.441至MA20 5.510区间顺势沽空，风控绿灯满预算50 USDT。"
+    },
+    {
+      "rank": 3,
+      "symbol": "TEMUSDT",
+      "action": "逢反弹做空",
+      "direction": "SHORT",
+      "current_price": 64.54,
+      "entry_zone": "65.10 - 65.90",
+      "stop_loss": 67.15,
+      "take_profit_1": 63.20,
+      "take_profit_2": 61.50,
+      "leverage_cap": "2x",
+      "position_size_usdt": 25.0,
+      "risk_level": "YELLOW",
+      "atr14_1h": 0.3023,
+      "sl_buffer_check": "止损距入场上沿1.25 > 1.5*ATR14(0.4535)+0.2%(0.1318)=0.5853，满足风控要求",
+      "rationale": "期权成交量PCR高达1.173且Max Pain位于60.0，5日上涨/下跌量比仅0.02买盘极弱；现价反抽至4H下轨65.21-MA20 66.13压力带轻仓(0.5x/25 USDT)逢高做空。"
+    },
+    {
+      "rank": 4,
+      "symbol": "UNITREEUSDT",
+      "action": "轻仓回踩低多",
+      "direction": "LONG",
+      "current_price": 103.98,
+      "entry_zone": "102.80 - 103.60",
+      "stop_loss": 101.10,
+      "take_profit_1": 106.20,
+      "take_profit_2": 108.20,
+      "leverage_cap": "2x",
+      "position_size_usdt": 25.0,
+      "risk_level": "YELLOW",
+      "atr14_1h": 0.8593,
+      "sl_buffer_check": "止损距入场下沿1.70 > 1.5*ATR14(1.2890)+0.2%(0.2072)=1.4962，满足风控要求",
+      "rationale": "1H震荡企稳、本小时OI大增+2.718%且资金费率回归0.0%，处于周线区间底部(w_ema10 101.13上方)；但受宏观逆风与川崎重工CEO质疑人形机器人实用性影响，仅限回踩102.8-103.6轻仓25 USDT博弈。"
+    }
+  ],
+  "watchlist_symbols": [
+    {
+      "symbol": "ZHONGJIUSDT",
+      "action": "仅观察",
+      "current_price": 53.37,
+      "risk_level": "YELLOW",
+      "reason": "1H已翻空(SIDE->DOWN)且日线偏离MA20达-15.5%严重超卖，追空盈亏比差、抄底属接飞刀，仅处理旧多单止损，不开新仓。"
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "action": "仅观察",
+      "current_price": 152.79,
+      "risk_level": "YELLOW",
+      "reason": "1H下跌趋势中技术反抽至4H下轨153.16附近，但日线仍在MA20(149.24)上方，多空周期冲突且仅0.5x预算，观望为主。"
+    },
+    {
+      "symbol": "ANTUSDT",
+      "action": "仅观察",
+      "current_price": 154.85,
+      "risk_level": "GREEN",
+      "reason": "1H空头且1月5日面临最多3.03亿股解禁压力，但当前资金费率深度为负(-0.0251%)且空头拥挤度高，防轧空反抽，暂不追空。"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "action": "仅观察",
+      "current_price": 138.31,
+      "risk_level": "YELLOW",
+      "reason": "1H横盘震荡，1D与1W趋势冲突，叠加上周芯片出口法案不签字自动生效的政策不确定性，且预算系数仅0.35x(17.5 USDT)，暂观望。"
+    },
+    {
+      "symbol": "GOOGLUSDT",
+      "action": "仅观察",
+      "current_price": 288.53,
+      "risk_level": "YELLOW",
+      "reason": "期权Call占比71.11%过热但1W/1D周期背离，1H横盘且预算系数仅0.35x(17.5 USDT)，缺乏高确定性方向。"
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "action": "仅观察",
+      "current_price": 84.1,
+      "risk_level": "YELLOW",
+      "reason": "风控明确触发 BLOCK_NEW_ENTRIES（周线价格缺口异常，预算 0.0x / 0 USDT），严格禁止开新仓。"
+    }
+  ]
 }
