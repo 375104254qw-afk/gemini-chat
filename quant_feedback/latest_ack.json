@@ -1,11 +1,11 @@
 {
-  "trace_id": "t20261228150200-559fd67e0c",
+  "trace_id": "t20261228160200-4fbce35c56",
   "status": "APPLIED",
   "signoff_status": "GEMINI_DIRECT",
   "normalized_by_qwen": false,
-  "alignment": "trace_id_exact_match:t20261228150200-559fd67e0c",
-  "applied_at_sgt": "2026-12-29 00:08:07 SGT",
+  "alignment": "trace_id_exact_match:t20261228160200-4fbce35c56",
+  "applied_at_sgt": "2026-12-29 00:10:33 SGT",
   "source_file": "latest_verdict.json",
   "symbol_count": 10,
-  "verdict_sha256": "d67d91046d40648e"
+  "verdict_sha256": "9dbb98b18e26a022"
 }
