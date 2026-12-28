@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "trace_id": "t20261228090200-6e97fbf796",
-  "asof_collected_at_sgt": "2026-12-28 17:04:40 SGT",
-  "data_sha256": "c8bf5a4b17336916",
+  "trace_id": "t20261228100200-d4d81e1b4e",
+  "asof_collected_at_sgt": "2026-12-28 18:05:34 SGT",
+  "data_sha256": "2034a40709832faa",
   "generated_by": "gemini",
   "macro_regime": {
     "stance": "防御偏空（逢反弹做空为主，严控杠杆 <= 2x）",
     "cloud_credit": "GREEN (11分, HY OAS 3.55%)",
     "key_drivers": [
-      "美元指数升至 106.452 (+0.37% 1d) 创日内新高，美债10Y收益率维持 5.028% 高位，市场押注美联储2027年1月起加息且静待12月30日会议纪要",
-      "铜价反弹至 5.481 (+0.477% 1d) 带动多数合约出现4H下轨外弱技术反抽，但整体1H空头结构未改",
-      "美国对古巴精确打击（12月28日）与特朗普放行对华AI芯片出口管制法案不签字自动生效持续压制半导体及成长风险偏好",
-      "金价回落引发印度千亿美元黄金抵押贷款追保潮，压制黄金多头弹性；存储2027年需求裂痕拖累三星/海力士情绪"
+      "美元指数维持 106.377 (+0.299% 1d) 高位，美债10Y收益率 5.028%，铜价微回至 5.4745 (+0.357% 1d)，整体压制无息资产与高估值成长股",
+      "新加坡刑事指控 Megaspeed 涉嫌非法转移 576 台英伟达 H800 服务器（约 1.62 亿美元），叠加特朗普放行对华 AI 芯片出口管制法案不签字自动生效，NVDAUSDT 1H 已由 SIDE 翻空为 DOWN",
+      "SK海力士官宣提前量产 8 层 HBM4E（>16Gbps/pin，能效提升>20%），扩大对二线存储厂商的技术代差，压制 CXMTUSDT 情绪",
+      "中际旭创 12月28日完成 2177.21 万元大宗交易（机构席位按收盘价 369.02 元承接），但合约端 ZHONGJIUSDT 1H 仍处空头且日线偏离 MA20 达 -15.2%"
     ]
   },
   "manual_position_review": [
@@ -20,19 +20,19 @@
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 53.37,
+      "current_price": 53.54,
       "stop_loss": 54.8,
       "action": "执行止损/离场，严禁逆势补仓",
-      "reason": "1H趋势已由SIDE正式切换为DOWN，现价53.37远低于原止损54.8且4H放量实体跌穿下轨53.74；即便有63家公募调研与2997万元回购消息，仍属逆势博弈，不建议扛单。"
+      "reason": "虽有 2177.21 万元机构大宗买入托底情绪，但合约端现价 53.54 仍低于原止损 54.8 且 1H/4H 空头破位形态未修复，不建议扛单博弈反弹。"
     },
     {
       "position_id": "system_unitree_watch",
       "symbol": "UNITREEUSDT",
       "side": "LONG",
-      "current_price": 103.98,
+      "current_price": 103.95,
       "stop_loss": 103.3,
-      "action": "保留止损单观察，不主动市价恐慌平仓",
-      "reason": "现价103.98距103.3止损仅0.65%，但本小时OI逆势大增+2.718%、资金费率由负转0.0%且紧贴4H下轨103.22与周线区间底部，交由硬止损103.3自然风控即可，跌破则果断离场。"
+      "action": "保留 103.3 硬止损观察，警惕 OI 转负回吐",
+      "reason": "现价 103.95 距止损 103.3 仅 0.63%，且本小时 OI 由 +2.72% 逆转为 -0.951%，多头资金承接转弱；交由 103.3 硬止损风控，若跌破果断离场。"
     }
   ],
   "ranked_opportunities": [
@@ -41,7 +41,7 @@
       "symbol": "XAUUSDT",
       "action": "逢反弹做空",
       "direction": "SHORT",
-      "current_price": 3606.45,
+      "current_price": 3609.99,
       "entry_zone": "3612.0 - 3635.0",
       "stop_loss": 3665.0,
       "take_profit_1": 3576.0,
@@ -49,104 +49,104 @@
       "leverage_cap": "2x",
       "position_size_usdt": 50.0,
       "risk_level": "YELLOW",
-      "atr14_1h": 11.623,
-      "sl_buffer_check": "止损距入场上沿30.0点 > 1.5*ATR14(17.43)+0.2%(7.27)=24.70点，满足风控要求",
-      "rationale": "DXY冲高至106.452叠加美债10Y高企5.028%及印度千亿美元黄金贷款追保压制，4H处于下轨3609.45外长上影弱反抽，反弹至3612-3635区间（4H MA20 3640.55下方）做空盈亏比最优。"
+      "atr14_1h": 11.2355,
+      "sl_buffer_check": "止损距入场上沿30.0点 > 1.5*ATR14(16.85)+0.2%(7.27)=24.12点，满足风控要求",
+      "rationale": "DXY 106.377 与美债10Y 5.028% 高位压制未变，叠加印度黄金贷款追保风险；资金费率小幅走高至 +0.003463% 且 4H 仍受制于 MA20(3640.55)，反弹至 3612-3635 区间沽空盈亏比最优。"
     },
     {
       "rank": 2,
       "symbol": "CXMTUSDT",
       "action": "逢反弹做空",
       "direction": "SHORT",
-      "current_price": 5.404,
+      "current_price": 5.394,
       "entry_zone": "5.440 - 5.510",
-      "stop_loss": 5.600,
-      "take_profit_1": 5.320,
-      "take_profit_2": 5.200,
+      "stop_loss": 5.6,
+      "take_profit_1": 5.32,
+      "take_profit_2": 5.2,
       "leverage_cap": "2x",
       "position_size_usdt": 50.0,
       "risk_level": "GREEN",
-      "atr14_1h": 0.0377,
-      "sl_buffer_check": "止损距入场上沿0.090 > 1.5*ATR14(0.0566)+0.2%(0.0110)=0.0676，满足风控要求",
-      "rationale": "日线与周线全周期空头排列，叠加美国对华AI芯片法案生效及2027年存储需求裂痕利空；现价5.404反抽至4H下轨5.441至MA20 5.510区间顺势沽空，风控绿灯满预算50 USDT。"
+      "atr14_1h": 0.0369,
+      "sl_buffer_check": "止损距入场上沿0.090 > 1.5*ATR14(0.0554)+0.2%(0.0110)=0.0664，满足风控要求",
+      "rationale": "全周期空头排列叠加 SK 海力士官宣提前量产 8 层 HBM4E 拉大技术代差；风控绿灯满额 50 USDT，反弹至 4H 下轨(5.441)-MA20(5.510)顺势做空。"
     },
     {
       "rank": 3,
       "symbol": "TEMUSDT",
       "action": "逢反弹做空",
       "direction": "SHORT",
-      "current_price": 64.54,
+      "current_price": 64.38,
       "entry_zone": "65.10 - 65.90",
       "stop_loss": 67.15,
-      "take_profit_1": 63.20,
-      "take_profit_2": 61.50,
+      "take_profit_1": 63.2,
+      "take_profit_2": 61.5,
       "leverage_cap": "2x",
       "position_size_usdt": 25.0,
       "risk_level": "YELLOW",
-      "atr14_1h": 0.3023,
-      "sl_buffer_check": "止损距入场上沿1.25 > 1.5*ATR14(0.4535)+0.2%(0.1318)=0.5853，满足风控要求",
-      "rationale": "期权成交量PCR高达1.173且Max Pain位于60.0，5日上涨/下跌量比仅0.02买盘极弱；现价反抽至4H下轨65.21-MA20 66.13压力带轻仓(0.5x/25 USDT)逢高做空。"
+      "atr14_1h": 0.3176,
+      "sl_buffer_check": "止损距入场上沿1.25 > 1.5*ATR14(0.4764)+0.2%(0.1318)=0.6082，满足风控要求",
+      "rationale": "期权 vol_pcr 维持 1.173、Max Pain 位于 60.0，5日上涨/下跌量比仅 0.02；现价小幅回落至 64.38，反抽至 65.10-65.90 压力带轻仓 0.5x(25 USDT)逢高做空。"
     },
     {
       "rank": 4,
       "symbol": "UNITREEUSDT",
-      "action": "轻仓回踩低多",
+      "action": "轻仓回踩低多（降仓防守）",
       "direction": "LONG",
-      "current_price": 103.98,
-      "entry_zone": "102.80 - 103.60",
-      "stop_loss": 101.10,
-      "take_profit_1": 106.20,
-      "take_profit_2": 108.20,
+      "current_price": 103.95,
+      "entry_zone": "102.60 - 103.40",
+      "stop_loss": 101.0,
+      "take_profit_1": 106.2,
+      "take_profit_2": 108.2,
       "leverage_cap": "2x",
-      "position_size_usdt": 25.0,
+      "position_size_usdt": 20.0,
       "risk_level": "YELLOW",
-      "atr14_1h": 0.8593,
-      "sl_buffer_check": "止损距入场下沿1.70 > 1.5*ATR14(1.2890)+0.2%(0.2072)=1.4962，满足风控要求",
-      "rationale": "1H震荡企稳、本小时OI大增+2.718%且资金费率回归0.0%，处于周线区间底部(w_ema10 101.13上方)；但受宏观逆风与川崎重工CEO质疑人形机器人实用性影响，仅限回踩102.8-103.6轻仓25 USDT博弈。"
+      "atr14_1h": 0.8185,
+      "sl_buffer_check": "止损距入场下沿1.60 > 1.5*ATR14(1.2278)+0.2%(0.2052)=1.4330，满足风控要求",
+      "rationale": "1H 仍处震荡区间底部，但本小时 OI 转为净流出 -0.951% 且行业观点分化，故下调新开仓仓位至 20 USDT，仅在回踩 102.60-103.40 企稳时小仓试错。"
     }
   ],
   "watchlist_symbols": [
     {
-      "symbol": "ZHONGJIUSDT",
+      "symbol": "NVDAUSDT",
       "action": "仅观察",
-      "current_price": 53.37,
+      "current_price": 137.97,
       "risk_level": "YELLOW",
-      "reason": "1H已翻空(SIDE->DOWN)且日线偏离MA20达-15.5%严重超卖，追空盈亏比差、抄底属接飞刀，仅处理旧多单止损，不开新仓。"
+      "reason": "1H 已由 SIDE 翻空为 DOWN，叠加上周芯片出口管制法案与新加坡指控 Megaspeed 涉嫌非法转移 1.62 亿美元英伟达 H800 服务器利空；但因 1D/1W 趋势冲突且预算系数仅 0.35x(17.5 USDT)，暂观望不强行开单。"
     },
     {
-      "symbol": "SPCXUSDT",
+      "symbol": "ZHONGJIUSDT",
       "action": "仅观察",
-      "current_price": 152.79,
+      "current_price": 53.54,
       "risk_level": "YELLOW",
-      "reason": "1H下跌趋势中技术反抽至4H下轨153.16附近，但日线仍在MA20(149.24)上方，多空周期冲突且仅0.5x预算，观望为主。"
+      "reason": "1H 空头趋势未改，日线偏离 MA20 仍达 -15.2%，叠加 2177 万元机构大宗买入消息易引发超跌反抽，追空与抄底盈亏比均不佳。"
     },
     {
       "symbol": "ANTUSDT",
       "action": "仅观察",
-      "current_price": 154.85,
+      "current_price": 152.94,
       "risk_level": "GREEN",
-      "reason": "1H空头且1月5日面临最多3.03亿股解禁压力，但当前资金费率深度为负(-0.0251%)且空头拥挤度高，防轧空反抽，暂不追空。"
+      "reason": "现价较上小时跌 1.23%，但资金费率进一步深跌至 -0.027512%，空头极度拥挤，谨防 1月5日解禁前出现轧空反抽。"
     },
     {
-      "symbol": "NVDAUSDT",
+      "symbol": "SPCXUSDT",
       "action": "仅观察",
-      "current_price": 138.31,
+      "current_price": 153.22,
       "risk_level": "YELLOW",
-      "reason": "1H横盘震荡，1D与1W趋势冲突，叠加上周芯片出口法案不签字自动生效的政策不确定性，且预算系数仅0.35x(17.5 USDT)，暂观望。"
+      "reason": "1H 下跌趋势中 OI 升至 +1.24%，但星舰双回收消息（12月21-22日）早已计价，且日线在 MA20 上方与 1H 空头冲突，仅 0.5x 预算，观望为主。"
     },
     {
       "symbol": "GOOGLUSDT",
       "action": "仅观察",
-      "current_price": 288.53,
+      "current_price": 288.54,
       "risk_level": "YELLOW",
-      "reason": "期权Call占比71.11%过热但1W/1D周期背离，1H横盘且预算系数仅0.35x(17.5 USDT)，缺乏高确定性方向。"
+      "reason": "1H 横盘、期权 Call 占比 71.11% 偏过热，1D/1W 周期背离且预算系数仅 0.35x，暂观望。"
     },
     {
       "symbol": "SNDKUSDT",
       "action": "仅观察",
-      "current_price": 84.1,
+      "current_price": 83.64,
       "risk_level": "YELLOW",
-      "reason": "风控明确触发 BLOCK_NEW_ENTRIES（周线价格缺口异常，预算 0.0x / 0 USDT），严格禁止开新仓。"
+      "reason": "风控触发 BLOCK_NEW_ENTRIES（周线价格缺口异常，预算 0.0x / 0 USDT），严格禁止开新仓。"
     }
   ]
 }
