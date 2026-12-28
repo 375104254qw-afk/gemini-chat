@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "trace_id": "t20261228110200-73f937eace",
-  "asof_collected_at_sgt": "2026-12-28 19:04:16 SGT",
-  "data_sha256": "aff17f4701c0db24",
+  "trace_id": "t20261228120200-85c4ae18b9",
+  "asof_collected_at_sgt": "2026-12-28 20:04:49 SGT",
+  "data_sha256": "2f62f283a4933480",
   "generated_by": "gemini",
   "macro_regime": {
-    "stance": "防御偏空（逢反弹做空为主，严控杠杆 <= 2x）",
+    "stance": "防御偏空（全市场10标的均转黄灯，禁止下轨外追空，仅限逢反弹轻仓挂空，严控杠杆 <= 2x）",
     "cloud_credit": "GREEN (11分, HY OAS 3.55%)",
     "key_drivers": [
-      "美元指数高位小幅回落至 106.312 (+0.238% 1d)，美债10Y收益率维持 5.028%，铜价报 5.475 (+0.367% 1d)，高利率与强美元继续压制无息资产与高估值科技股",
-      "《金融时报》报道 OpenAI 未达 Q4 目标引发美股盘前 AI 算力云板块承压（CoreWeave 盘前跌超 5%，Nebius、Oracle 跟跌），叠加芯片出口管制立法与新加坡指控 Megaspeed，GOOGLUSDT 1H 亦由 SIDE 翻空为 DOWN，NVDAUSDT 维持 1H 空头",
-      "SK海力士官宣提前量产 8 层 HBM4E 叠加股价回落 3.7%，继续压制二线存储情绪（CXMTUSDT）",
-      "宇树科技正式官宣全开源 Unitree Dex5-S 灵巧手转笔与普通单目 RGB 相机 30fps 视觉遥操新技能，为 UNITREEUSDT 提供实质基本面催化"
+      "地缘黑天鹅核实：12月28日凌晨美军出动F-35对古巴哈瓦那港军事设施与船厂实施精准打击（特朗普、赫格塞思及古巴官媒均已确认，特朗普随后称暂无立即追加打击计划），美股期货走弱、原油微涨，但美元指数走强至 106.389 (+0.31%) 叠加美债10Y 5.028%，导致避险黄金反跌约 0.9%",
+      "结构全面转黄：CXMTUSDT 与 ANTUSDT 由 GREEN 降级为 YELLOW，全市场 10 标的均处黄灯，6 个标的 4H 新现『倒锤子/长上影』反证信号，SPCXUSDT 4H 现 4.48x 放量破下轨收回，短线严禁追空",
+      "科技传闻核查辟谣与证真：马斯克晒出的 Grok 4.8 (1.8T循环架构) Artificial Analysis 预发布评分为 56.8（排名第6，仍落后 Gemini 4 Neon 59.4，并非快讯所称 60 分）；Business Insider 证实英伟达重组 AI 芯片测试团队；美光车规级 LPDDR6 系 12月10日旧闻已计价",
+      "A股硬科技分化：12月28日国证机器人指数收跌 2.1%，但机器人ETF易方达(159530)逆势获 9100 万份净申购；凌云光 OCS 光模块自动化测试小规模应用系重申11月进展，对中际旭创短线拉动有限"
     ]
   },
   "manual_position_review": [
@@ -20,10 +20,10 @@
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 53.78,
+      "current_price": 53.7,
       "stop_loss": 54.8,
-      "action": "执行止损/借反抽离场，严禁逆势补仓",
-      "reason": "受A股光模块CPO修复与2177万元机构大宗消息带动，现价微幅反抽至 53.78（刚刚收复 4H 下轨 53.74），但仍低于原止损 54.8 且 1H 空头结构未改，借反抽减仓/离场优先，不建议扛单。"
+      "action": "执行止损/离场，严禁逆势补仓",
+      "reason": "现价回落至 53.70（再度失守 4H 下轨 53.733 且 4H 极度缩量 0.36x），远低于原止损 54.8；凌云光 OCS 应用属重申旧闻，不足以扭转 1H/4H 空头破位，果断止损离场。"
     },
     {
       "position_id": "system_unitree_watch",
@@ -31,8 +31,8 @@
       "side": "LONG",
       "current_price": 103.88,
       "stop_loss": 103.3,
-      "action": "保留 103.3 硬止损持有观察，不恐慌平仓",
-      "reason": "现价 103.88 距止损 103.3 仅 0.56%，但本小时 OI 流出大幅收窄至 -0.130% 且宇树官宣全开源 Dex5-S 灵巧手新技能形成实锤催化，交由 103.3 硬止损自然风控即可。"
+      "action": "严守 103.3 硬止损持有观察，警惕 4H 倒锤子压制",
+      "reason": "现价 103.88 距止损 103.3 仅 0.56%，虽 4H 新现倒锤子且今日A股机器人指数回调 2.1%，但本小时 OI 流出收窄至 -0.091% 且机器人ETF(159530)逆势获 9100 万份净申购，交由 103.3 硬止损自然风控，严禁下移止损。"
     }
   ],
   "ranked_opportunities": [
@@ -41,7 +41,7 @@
       "symbol": "XAUUSDT",
       "action": "逢反弹做空",
       "direction": "SHORT",
-      "current_price": 3606.72,
+      "current_price": 3602.25,
       "entry_zone": "3612.0 - 3635.0",
       "stop_loss": 3665.0,
       "take_profit_1": 3576.0,
@@ -49,104 +49,104 @@
       "leverage_cap": "2x",
       "position_size_usdt": 50.0,
       "risk_level": "YELLOW",
-      "atr14_1h": 11.0722,
-      "sl_buffer_check": "止损距入场上沿30.0点 > 1.5*ATR14(16.61)+0.2%(7.27)=23.88点，满足风控要求",
-      "rationale": "资金费率进一步升至 +0.004615% 显示短线多头拥挤，而美债10Y 5.028% 与 DXY 106.312 压制未变，4H 受制于 MA20(3640.55)下方，逢反抽 3612-3635 做空盈亏比最优。"
+      "atr14_1h": 10.8021,
+      "sl_buffer_check": "止损距入场上沿30.0点 > 1.5*ATR14(16.20)+0.2%(7.27)=23.47点，满足风控要求",
+      "rationale": "美军空袭古巴地缘冲击下黄金反跌近 0.9%，印证强美元(106.389)与 5.028% 美债利率压制极强；XAUUSDT 本小时 OI 逆势增仓 +0.501% 且费率升至 +0.005121%，抄底多头拥挤，逢反抽 3612-3635 做空盈亏比最优。"
     },
     {
       "rank": 2,
       "symbol": "CXMTUSDT",
       "action": "逢反弹做空",
       "direction": "SHORT",
-      "current_price": 5.416,
-      "entry_zone": "5.440 - 5.510",
-      "stop_loss": 5.6,
+      "current_price": 5.4,
+      "entry_zone": "5.425 - 5.500",
+      "stop_loss": 5.595,
       "take_profit_1": 5.32,
       "take_profit_2": 5.2,
       "leverage_cap": "2x",
       "position_size_usdt": 50.0,
-      "risk_level": "GREEN",
-      "atr14_1h": 0.0362,
-      "sl_buffer_check": "止损距入场上沿0.090 > 1.5*ATR14(0.0543)+0.2%(0.0110)=0.0653，满足风控要求",
-      "rationale": "现价微抽至 5.416 临近 4H 下轨(5.441)压力带，全周期空头排列且 SK 海力士 HBM4E 量产拉大代差、自身股价亦回落 3.7%，风控绿灯 50 USDT 顺势挂空。"
+      "risk_level": "YELLOW",
+      "atr14_1h": 0.0359,
+      "sl_buffer_check": "止损距入场上沿0.095 > 1.5*ATR14(0.0539)+0.2%(0.0110)=0.0649，满足风控要求",
+      "rationale": "1H/4H/1D/周线全周期空头排列未改，SK 海力士 HBM4E 量产持续压制二线存储，美光 LPDDR6 属 12月10日旧闻不构成新支撑；因 4H 出现宽上影转黄灯，严禁现价追空，仅在反抽 5.425-5.500 压力带挂空。"
     },
     {
       "rank": 3,
       "symbol": "TEMUSDT",
       "action": "逢反弹做空",
       "direction": "SHORT",
-      "current_price": 64.25,
-      "entry_zone": "65.10 - 65.90",
-      "stop_loss": 67.15,
+      "current_price": 64.14,
+      "entry_zone": "64.80 - 65.80",
+      "stop_loss": 67.3,
       "take_profit_1": 63.2,
       "take_profit_2": 61.5,
       "leverage_cap": "2x",
       "position_size_usdt": 25.0,
       "risk_level": "YELLOW",
-      "atr14_1h": 0.3121,
-      "sl_buffer_check": "止损距入场上沿1.25 > 1.5*ATR14(0.4682)+0.2%(0.1318)=0.6000，满足风控要求",
-      "rationale": "现价进一步阴跌至 64.25，期权 vol_pcr 1.173 与 Max Pain 60.0 持续压制，5日上涨/下跌量比仅 0.02，维持反弹至 65.10-65.90 轻仓 0.5x(25 USDT)做空。"
+      "atr14_1h": 0.3177,
+      "sl_buffer_check": "止损距入场上沿1.50 > 1.5*ATR14(0.4766)+0.2%(0.1316)=0.6082，满足风控要求",
+      "rationale": "现价进一步阴跌至 64.14 且本小时 OI 大幅减仓 -2.817%，叠加期权 vol_pcr 1.173、Max Pain 60.0 与 5日阳阴比 0.02；因 4H 新现倒锤子，耐心等待反抽 64.80-65.80 轻仓 0.5x(25 USDT)做空。"
     },
     {
       "rank": 4,
       "symbol": "UNITREEUSDT",
-      "action": "轻仓回踩低多",
+      "action": "轻仓回踩低多（降仓防守）",
       "direction": "LONG",
       "current_price": 103.88,
-      "entry_zone": "102.60 - 103.50",
+      "entry_zone": "102.60 - 103.30",
       "stop_loss": 101.0,
       "take_profit_1": 106.2,
       "take_profit_2": 108.2,
       "leverage_cap": "2x",
-      "position_size_usdt": 25.0,
+      "position_size_usdt": 20.0,
       "risk_level": "YELLOW",
-      "atr14_1h": 0.7842,
-      "sl_buffer_check": "止损距入场下沿1.60 > 1.5*ATR14(1.1763)+0.2%(0.2070)=1.3833，满足风控要求",
-      "rationale": "宇树科技实锤全开源 Dex5-S 灵巧手转笔与单目视觉遥操技能，叠加本小时 OI 流出收窄至 -0.13% 且处于周线区间底部，回调至 102.60-103.50 可轻仓 25 USDT 博弈反弹。"
+      "atr14_1h": 0.737,
+      "sl_buffer_check": "止损距入场下沿1.60 > 1.5*ATR14(1.1055)+0.2%(0.2052)=1.3107，满足风控要求",
+      "rationale": "全场唯一维持 1H 横盘的标的，OI 流出收窄至 -0.091% 且获 ETF 逆势申购支撑；但受今日A股机器人指数跌 2.1% 及 4H 倒锤子压制，下调新单预算至 20 USDT，仅在回踩 102.60-103.30 企稳时小仓试错。"
     }
   ],
   "watchlist_symbols": [
     {
-      "symbol": "GOOGLUSDT",
+      "symbol": "ANTUSDT",
       "action": "仅观察",
-      "current_price": 288.36,
+      "current_price": 153.18,
       "risk_level": "YELLOW",
-      "reason": "1H 趋势由 SIDE 正式翻空为 DOWN（OI -0.608%），叠加期权 Call 占比 71.11% 过热与 AI 算力盘前承压；但因 1D/1W 周期冲突且预算系数仅 0.35x(17.5 USDT)，暂观望不强开。"
-    },
-    {
-      "symbol": "NVDAUSDT",
-      "action": "仅观察",
-      "current_price": 138.06,
-      "risk_level": "YELLOW",
-      "reason": "1H 空头叠加 OpenAI Q4 未达标引发 CoreWeave 盘前跌超 5% 及新加坡指控 Megaspeed 利空，但 1D/1W 逆势冲突且仅 0.35x(17.5 USDT)预算，观望为主。"
-    },
-    {
-      "symbol": "ZHONGJIUSDT",
-      "action": "仅观察",
-      "current_price": 53.78,
-      "risk_level": "YELLOW",
-      "reason": "微幅反抽至 4H 下轨附近且超跌预警刚解除，但 1H 仍处空头，仅处理旧多单止损，不开新仓。"
+      "reason": "由绿转黄（4H 放量倒锤子反证）且资金费率深负至 -0.0303%，叠加美股现货空头占流通盘 19.45%，1月5日解禁前轧空风险极高，绝不追空（若反抽 155.0-157.0 滞涨且费率收敛方可轻仓 25 USDT 挂空，止损 160.2）。"
     },
     {
       "symbol": "SPCXUSDT",
       "action": "仅观察",
-      "current_price": 154.11,
+      "current_price": 154.05,
       "risk_level": "YELLOW",
-      "reason": "反抽逼近 4H MA20(154.90)，但日线仍在 MA20(149.24)上方形成多空周期冲突，预算 0.5x，暂观望。"
+      "reason": "4H 新现 4.48x 放量『破下轨收回』反抽信号，且 Grok 4.8 预发布评分实为 56.8（未超越 Gemini 4 Neon），1H 空头与 1D MA20(149.24)上方多空冲突，0.5x 预算暂观望。"
     },
     {
-      "symbol": "ANTUSDT",
+      "symbol": "NVDAUSDT",
       "action": "仅观察",
-      "current_price": 153.69,
-      "risk_level": "GREEN",
-      "reason": "1H 空头但资金费率仍深负(-0.0257%)，1月5日解禁前防空头拥挤引发轧空反抽，暂不追空。"
+      "current_price": 137.97,
+      "risk_level": "YELLOW",
+      "reason": "1H 空头叠加 Business Insider 证实重组芯片测试团队，但 4H 现宽上影、1D/1W 逆势冲突且预算系数仅 0.35x(17.5 USDT)，暂观望不强开。"
+    },
+    {
+      "symbol": "GOOGLUSDT",
+      "action": "仅观察",
+      "current_price": 287.67,
+      "risk_level": "YELLOW",
+      "reason": "1H 空头且期权 Call 占比 71.11% 偏过热，但 4H 新现倒锤子、1D/1W 周期背离且预算仅 0.35x(17.5 USDT)，暂观望。"
+    },
+    {
+      "symbol": "ZHONGJIUSDT",
+      "action": "仅观察",
+      "current_price": 53.7,
+      "risk_level": "YELLOW",
+      "reason": "极度缩量跌回 4H 下轨下方，1H/4H 空头未修复，仅执行旧多单止损，不开新仓。"
     },
     {
       "symbol": "SNDKUSDT",
       "action": "仅观察",
-      "current_price": 83.7,
+      "current_price": 83.55,
       "risk_level": "YELLOW",
-      "reason": "风控触发 BLOCK_NEW_ENTRIES（周线价格缺口异常，预算 0.0x / 0 USDT），严格禁止开新仓。"
+      "reason": "风控触发 BLOCK_NEW_ENTRIES（周线价格断层异常，预算 0.0x / 0 USDT），严格禁止开新仓。"
     }
   ]
 }
