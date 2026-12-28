@@ -1,274 +1,219 @@
 {
-  "schema_version": "1.0",
-  "trace_id": "t20261228150200-559fd67e0c",
-  "asof_collected_at_sgt": "2026-12-28 23:04:14 SGT",
-  "data_sha256": "dd7667f3f5e50f0b",
-  "verdict_generated_at_sgt": "2026-12-28 23:09:30 SGT",
-  "data_status": "DATA_DEGRADED",
-  "macro_regime": {
-    "cloud_credit_status": "GREEN",
-    "cloud_credit_score": 11,
-    "hy_oas_pct": 3.55,
-    "hy_oas_change_bps": -34.0,
-    "bbb_oas_pct": 1.21,
-    "ig_oas_pct": 0.96,
-    "obs_date": "2026-12-23",
-    "copper_1d_pct": -0.119,
-    "us10y_pct": 5.019,
-    "dxy": 106.426,
-    "dxy_1d_pct": 0.345,
-    "options_regime": "DIVERGENT (QQQ effective_pcr 1.12 偏空防护, max_pain 669; SPY effective_pcr 0.625 偏多, max_pain 725)"
+  "trace_id": "t20261228160200-4fbce35c56",
+  "issued_at_utc": "2026-12-28T16:05:35.885777+00:00",
+  "asof_collected_at_sgt": "2026-12-29 00:05:35 SGT",
+  "data_sha256": "7fd1bf65b16e0a4e",
+  "overall_bias": "偏谨慎反弹做空（古巴打击提振短线避险但宏观高利率压制，QQQ期权偏空极端防反抽；TEM空单浮盈续持、UNITREE多单守101.20宽止损、ZHONGJI破位止损）",
+  "cloud_market_assessment": "云算力信用维持 GREEN (11分)，HY OAS 3.55% (-34 bps)、BIZD 近5日 +2.99%，债市温度友好，无系统性信用挤压；但 OpenAI 高现金消耗背景与特朗普允许对华 AI 芯片法案自动生效（禁售 Blackwell）压制算力股风险偏好。",
+  "news_sector_summary": {
+    "us_cuba_strike": "已核实：美军 F-35 打击哈瓦那港军事设施与船厂，特朗普称为精准打击且暂时有限，FAA 临时禁飞古巴空域；短线避险支撑金价自 3594.66 回弹至 3601.81，但高利率与强美元 (DXY 106.388) 仍限制上方空间。",
+    "trump_ai_chip_bill": "已核实：特朗普宣布拒签国会全票通过的对华 AI 芯片出口控制法案，但允许其于 2027-01-01 自动成为法律，禁止英伟达 Blackwell 芯片对华销售并强化云端/位置核查；NVDAUSDT OI 骤降 -3.63%。",
+    "cxmt_1260h": "已核实：联邦公报确认五角大楼遵照法院裁决将长鑫存储移出 1260H 清单，但 2027-12-23 独立联邦采购限制仍在且不授权美资投资。CXMTUSDT 费率仍高达 +0.1091%，严禁追多。",
+    "anthropic_identity": "ANTUSDT 锚定 Anthropic 而非蚂蚁集团；近期 Claude 研究限制引发行业抵制属 12 月下旬旧闻背景。ANTUSDT 1H 翻空但负费率加深至 -0.0347%，防空头挤压。",
+    "spacex_airspace": "已核实：SpaceX 范登堡发射在航空器侵入空域三天后已完成，属已定价运营噪音。"
   },
-  "verified_catalysts": [
-    {
-      "topic": "CXMT Pentagon Section 1260H Removal",
-      "status": "VERIFIED",
-      "summary": "2026-12-28 Federal Register notice confirms DoD removing ChangXin Memory (CXMT) from Section 1260H list to comply with Aug 18 DC Circuit ruling. Relieves DoD procurement/June 2027 defense supply-chain bars, but a separate law restricting federal purchases from Dec 23, 2027 remains and notice does not authorize US investment.",
-      "source_url": "https://www.thestandard.com.hk/innovation/article/352521/US-removes-ChangXin-Memory-from-Pentagons-list-of-Chinese-military-companies-notice-shows"
+  "manual_position_reviews": {
+    "manual_zhongji_001": {
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "current_price": 54.41,
+      "stop_loss": 54.8,
+      "action": "EXIT_MANUAL_STOP",
+      "rationale": "现价已跌回原止损位 54.80 下方 (54.41)，OI 续降 -1.29%。尽管上周获融资买入 75.02 亿元属实，但已部分定价且量价弱势，建议严格执行止损/趁反抽 54.60-54.80 离场。"
     },
-    {
-      "topic": "OpenAI Cash Burn ($45B 2026 Estimate)",
-      "status": "VERIFIED_STALE_CONTEXT",
-      "summary": "Background AI capex concern: OpenAI on track to burn ~$45B in 2026 (~80% above $25B plan), weighing earlier in December on AI neoclouds CoreWeave, Nebius, and IREN. Not a new breaking Dec 28 shock.",
-      "source_url": "https://dealroom.co/news/177750-openai-s-2026-cash-burn-hits-45b-80-above-plan/"
+    "user_live_tem_short": {
+      "symbol": "TEMUSDT",
+      "side": "SHORT",
+      "entry_zone": "64.80-65.80",
+      "current_price": 64.66,
+      "stop_loss": 67.3,
+      "tp1": 63.2,
+      "tp2": 61.5,
+      "action": "HOLD_SHORT",
+      "rationale": "现价 64.66 已脱离成本区浮盈运行，1H 维持 DOWN，风险预算升至 50 USDT。硬止损 67.30 满足 1.5xATR14+0.2% (1.50 > 0.78)，继续持有但不在 4H 下轨 (64.56) 追空加仓。"
     },
-    {
-      "topic": "Dan Ives SpaceX $250 PT vs Short-Term Pullback",
-      "status": "VERIFIED",
-      "summary": "Dan Ives lifted SpaceX PT from $225 to $250 (Dec 24 note reiterated Dec 28 alongside Musk stock giveaway). However, SPCX slipped to 153.67 (1H flipped DOWN, OI +1.47%); anchor tenant Anthropic's $1.25B/mo GPU deal retains a 90-day exit clause.",
-      "source_url": "https://coincodex.com/article/97597/spacex-stock-update-musk-expands-share-giveaway-as-dan-ives-raises-spcx-price-target-to-250/"
-    },
-    {
-      "topic": "Michael Burry Broadcom vs Nvidia",
-      "status": "VERIFIED",
-      "summary": "Burry disclosed Dec 23 buying Broadcom (AVGO) shares and LEAPS while exiting Nvidia, citing custom AI processors (notably Google TPU demand). Medium-term supportive for GOOGL relative to NVDA.",
-      "source_url": "https://www.tradingview.com/news/gurufocus:28cb14745094b:0-michael-burry-sees-broadcom-winning-from-a-weaker-nvidia/"
+    "user_live_unitree_long": {
+      "symbol": "UNITREEUSDT",
+      "side": "LONG",
+      "entry_zone": "102.80-103.60",
+      "current_price": 104.09,
+      "stop_loss": 101.2,
+      "packet_alert_stop": 103.3,
+      "tp1": 106.2,
+      "tp2": 108.2,
+      "action": "HOLD_LONG_USE_WIDE_STOP",
+      "rationale": "系统提示逼近 103.3 止损 (差 0.76%)，但 103.3 仅留 0.79 缓冲，小于 1.5xATR14+0.2% (1.26) 易被洗盘；现价已放量站上 4H MA20 (103.99) 且 OI 流出收窄至 -0.20%，继续守硬止损 101.20 (缓冲 1.60 > 1.26)。"
     }
-  ],
+  },
   "risk_constraints": {
     "max_leverage": 2.0,
     "stop_loss_rule": "minimum 1.5 * ATR14 + 0.2% * entry_boundary",
     "blocked_symbols": [
       "SNDKUSDT"
     ],
-    "note": "ANTUSDT anchors Anthropic, NOT Ant Group."
+    "data_status": "DATA_DEGRADED"
   },
-  "manual_position_reviews": [
-    {
-      "position_id": "manual_zhongji_001",
-      "symbol": "ZHONGJIUSDT",
-      "side": "LONG",
-      "entry_price": 55.97,
-      "current_price": 54.82,
-      "original_stop_loss": 54.8,
-      "recommendation": "EXIT_ON_BOUNCE",
-      "rationale": "Price bounced back to 54.82 right at original SL 54.80 as 1H flipped SIDE. However, OI fell -1.34% and funding jumped to +0.012851%, indicating weak spot conviction. Honor the stop/exit cleanly around 54.80+ instead of hoping for 55.97."
-    },
-    {
-      "position_id": "user_live_tem_short",
-      "symbol": "TEMUSDT",
-      "side": "SHORT",
-      "entry_zone": "64.80-65.80",
-      "current_price": 65.15,
-      "stop_loss": 67.3,
-      "tp1": 63.2,
-      "tp2": 61.5,
-      "recommendation": "HOLD",
-      "rationale": "1H trend remains DOWN, price is cleanly inside entry zone (65.15), funding neutral (0.0%), SL 67.30 satisfies 1.5x ATR14 + 0.2% buffer (1.50 > 0.71). Keep holding with hard SL 67.30."
-    },
-    {
-      "position_id": "user_live_unitree_long",
-      "symbol": "UNITREEUSDT",
-      "side": "LONG",
-      "entry_zone": "102.80-103.60",
-      "current_price": 104.14,
-      "stop_loss": 101.2,
-      "tp1": 106.2,
-      "tp2": 108.2,
-      "recommendation": "HOLD_WITH_CAUTION",
-      "rationale": "In profit above entry zone (104.14) and above 4H MA20 (103.98). Caution: OI flipped to -1.08% (outflow) while 1H stays SIDE. Hold with hard SL 101.20 (buffer 1.60 > 1.30); consider trimming/protecting breakeven if rally stalls below 105.0."
-    }
-  ],
-  "strategies": [
-    {
-      "symbol": "XAUUSDT",
+  "symbols": {
+    "XAUUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 1.0,
-      "risk_budget_usdt": 50.0,
-      "max_leverage": 2.0,
       "action": "SHORT_ON_REBOUND",
-      "entry_low": 3615.0,
-      "entry_high": 3630.0,
-      "stop_loss": 3658.0,
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 50.0,
+      "entry_low": 3620.0,
+      "entry_high": 3636.0,
+      "stop_loss": 3665.0,
       "tp1": 3585.0,
       "tp2": 3555.0,
-      "atr14": 11.5953,
-      "min_sl_buffer": 24.65,
-      "actual_sl_buffer": 28.0,
+      "atr14": 11.4168,
+      "min_sl_buffer": 24.4,
+      "actual_sl_buffer": 29.0,
       "sl_buffer_pass": true,
-      "rationale": "Strongest bearish setup: new intraday low 3594.66, DXY up +0.345% to 106.426, OI +1.57%, and funding rose for a 5th consecutive hour to +0.008311% (crowded dip-buying longs)."
+      "rationale": "古巴打击避险令金价从 3594.66 回弹至 3601.81，但 1H 仍 DOWN、DXY 稳居 106.39、费率仍正 (+0.006114%)；趁反弹至 4H MA20 (3636.6) 下方做空。"
     },
-    {
-      "symbol": "TEMUSDT",
+    "TEMUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 0.5,
-      "risk_budget_usdt": 25.0,
-      "max_leverage": 2.0,
       "action": "HOLD_SHORT",
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 50.0,
       "entry_low": 64.8,
       "entry_high": 65.8,
       "stop_loss": 67.3,
       "tp1": 63.2,
       "tp2": 61.5,
-      "atr14": 0.3846,
-      "min_sl_buffer": 0.71,
+      "atr14": 0.4308,
+      "min_sl_buffer": 0.78,
       "actual_sl_buffer": 1.5,
       "sl_buffer_pass": true,
-      "rationale": "1H DOWN, close 65.15, options vol_pcr 1.173 with max pain at 60.0. Clean hold for existing short."
+      "rationale": "1H DOWN，现价 64.66，预算升至 1.0x (50 USDT)。现有空单续持，留意期权 vol_pcr 回落至 0.665 (偏多)，不追低加仓。"
     },
-    {
-      "symbol": "SPCXUSDT",
+    "SPCXUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 1.0,
-      "risk_budget_usdt": 50.0,
-      "max_leverage": 2.0,
       "action": "SHORT_ON_REBOUND",
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 50.0,
       "entry_low": 154.5,
-      "entry_high": 155.8,
-      "stop_loss": 158.0,
+      "entry_high": 156.0,
+      "stop_loss": 158.3,
       "tp1": 151.5,
       "tp2": 149.3,
-      "atr14": 1.0812,
-      "min_sl_buffer": 1.93,
-      "actual_sl_buffer": 2.2,
+      "atr14": 1.1028,
+      "min_sl_buffer": 1.97,
+      "actual_sl_buffer": 2.3,
       "sl_buffer_pass": true,
-      "rationale": "1H flipped DOWN from SIDE; close dropped to 153.67 with OI +1.474% (new short buildup), budget upgraded to 1.0x (50 USDT). Short rebound into 4H MA20 (154.85)."
+      "rationale": "1H DOWN，4H 放量 14.13x 刺穿上下轨并收于 MA20 (154.83) 下方，OI -0.87%。反弹至 154.5-156.0 试空。"
     },
-    {
-      "symbol": "UNITREEUSDT",
+    "UNITREEUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 1.0,
-      "risk_budget_usdt": 50.0,
-      "max_leverage": 2.0,
       "action": "HOLD_LONG_CAUTIOUS",
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 50.0,
       "entry_low": 102.8,
       "entry_high": 103.6,
       "stop_loss": 101.2,
       "tp1": 106.2,
       "tp2": 108.2,
-      "atr14": 0.7291,
-      "min_sl_buffer": 1.3,
+      "atr14": 0.703,
+      "min_sl_buffer": 1.26,
       "actual_sl_buffer": 1.6,
       "sl_buffer_pass": true,
-      "rationale": "Close 104.14 holding above 4H MA20 (103.98), but OI flipped negative (-1.08%). Hold existing long with strict SL 101.20; avoid adding new size until OI recovers."
+      "rationale": "现价 104.09 上穿 4H MA20 (103.99)，OI 流出收窄至 -0.20%。不采用过紧的 103.3 警戒位，守硬止损 101.20，暂不加仓。"
     },
-    {
-      "symbol": "NVDAUSDT",
+    "NVDAUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 0.7,
-      "risk_budget_usdt": 35.0,
-      "max_leverage": 2.0,
       "action": "SHORT_ON_REBOUND",
-      "entry_low": 140.4,
-      "entry_high": 141.5,
-      "stop_loss": 143.5,
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 35.0,
+      "entry_low": 140.5,
+      "entry_high": 141.8,
+      "stop_loss": 143.9,
       "tp1": 137.0,
       "tp2": 134.5,
-      "atr14": 0.9895,
-      "min_sl_buffer": 1.77,
-      "actual_sl_buffer": 2.0,
+      "atr14": 1.0112,
+      "min_sl_buffer": 1.8,
+      "actual_sl_buffer": 2.1,
       "sl_buffer_pass": true,
-      "rationale": "1H DOWN, close 139.42, budget raised to 0.7x (35 USDT), OI -1.76% (long liquidation). Fade rebound near 4H MA20 (140.62)."
+      "rationale": "对华 AI 芯片法案拟于元旦自动生效禁售 Blackwell，OI 骤降 -3.63%。1H 暂转 SIDE，反弹至 4H MA20 (140.59) 上方逢高做空，目标看期权 max_pain 137.0。"
     },
-    {
-      "symbol": "GOOGLUSDT",
+    "GOOGLUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 0.7,
-      "risk_budget_usdt": 35.0,
-      "max_leverage": 2.0,
       "action": "WAIT",
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 35.0,
       "entry_low": null,
       "entry_high": null,
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.137,
-      "min_sl_buffer": 2.28,
+      "atr14": 1.1631,
+      "min_sl_buffer": 2.32,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "1H DOWN (288.94), but high call ratio (71.11%), max pain 285.0, and Burry's AVGO/TPU thesis cushion downside. Wait rather than chasing shorts."
+      "rationale": "1H DOWN (288.57)，但期权 call_ratio 67.13% 且 max_pain 287.5 临近，叠加 Burry TPU 逻辑支撑，暂不追空。"
     },
-    {
-      "symbol": "ANTUSDT",
+    "ANTUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 1.0,
+      "action": "WAIT",
+      "max_leverage": 2.0,
       "risk_budget_usdt": 50.0,
-      "max_leverage": 2.0,
-      "action": "WAIT",
       "entry_low": null,
       "entry_high": null,
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.8061,
-      "min_sl_buffer": 3.02,
+      "atr14": 1.8925,
+      "min_sl_buffer": 3.15,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "Anchors Anthropic (NOT Ant Group). Close 156.65, 1H SIDE, OI +1.13%, funding deepened to -0.027753% (crowded shorts / squeeze risk). Avoid blind shorting."
+      "rationale": "锚定 Anthropic（非蚂蚁集团）。现价 154.89、1H 翻空但负费率进一步加深至 -0.034692%，4H 放量 17.15x 破下轨收回，防空头挤压暂观望。"
     },
-    {
-      "symbol": "CXMTUSDT",
+    "CXMTUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 0.7,
-      "risk_budget_usdt": 35.0,
-      "max_leverage": 2.0,
       "action": "WAIT",
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 35.0,
       "entry_low": null,
       "entry_high": null,
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.0717,
+      "atr14": 0.0741,
       "min_sl_buffer": 0.12,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "DoD removing CXMT from Section 1260H list is verified, but Dec 2027 separate restriction remains. Extreme positive funding (+0.173078%) and OI +13.06% warn of severe long crowding; do not chase."
+      "rationale": "虽获移出 1260H 清单利好并 25.02x 放量上穿 4H MA20，但正费率仍高达 +0.109119%、OI 续增 +4.78%，且 2027-12-23 独立采购限制仍在，切忌追多。"
     },
-    {
-      "symbol": "ZHONGJIUSDT",
+    "ZHONGJIUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 1.0,
-      "risk_budget_usdt": 50.0,
+      "action": "EXIT_MANUAL_STOP",
       "max_leverage": 2.0,
-      "action": "EXIT_MANUAL_ON_BOUNCE",
+      "risk_budget_usdt": 50.0,
       "entry_low": null,
       "entry_high": null,
       "stop_loss": 54.8,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.6082,
-      "min_sl_buffer": 1.02,
+      "atr14": 0.6143,
+      "min_sl_buffer": 1.03,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "Bounced to 54.82 near manual SL 54.80 with OI -1.34% and funding jumping to +0.012851%. Exit existing manual long cleanly; no new entries."
+      "rationale": "现价 54.41 跌破手动止损位 54.80 且 OI -1.29%，建议严格止损或反抽 54.60-54.80 离场，暂不开新仓。"
     },
-    {
-      "symbol": "SNDKUSDT",
+    "SNDKUSDT": {
       "risk_light": "YELLOW",
-      "position_multiplier": 0.0,
-      "risk_budget_usdt": 0.0,
-      "max_leverage": 0.0,
       "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
       "entry_low": null,
       "entry_high": null,
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.9639,
-      "min_sl_buffer": 1.62,
+      "atr14": 1.1076,
+      "min_sl_buffer": 1.83,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "Hard risk gate BLOCK_NEW_ENTRIES (0 USDT budget). No new positions allowed."
+      "rationale": "存在历史价格/面值断层待核，硬风控拦截 BLOCK_NEW_ENTRIES，预算 0 USDT。"
     }
-  ]
+  }
 }
