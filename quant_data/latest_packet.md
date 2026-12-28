@@ -1,6 +1,6 @@
 # 观澜量化实采数据包 · `t20261228070200-d66f3f23e0`
 - **采集时间**：`2026-12-28 15:04:23 SGT` (`2026-12-28T07:04:23.546038+00:00`)
-- **数据指纹**：`255ba35417af70be`｜状态：`DATA_DEGRADED`
+- **数据指纹**：`fbcf27ac2e961d43`｜状态：`DATA_DEGRADED`
 - **云算力信用**：`GREEN (11分)`
 - **宏观三剑客**：copper=5.497 / us10y=5.028 / dxy=106.248
 
@@ -41,7 +41,7 @@
   "trace_id": "t20261228070200-d66f3f23e0",
   "issued_at_utc": "2026-12-28T07:04:23.546038+00:00",
   "asof_collected_at_sgt": "2026-12-28 15:04:23 SGT",
-  "data_sha256": "255ba35417af70be",
+  "data_sha256": "fbcf27ac2e961d43",
   "overall_bias": "一句话大白话总研判",
   "cloud_market_assessment": "云算力信用点评",
   "news_sector_summary": {
