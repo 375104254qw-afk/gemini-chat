@@ -1,16 +1,16 @@
 {
-  "trace_id": "t20261229070200-0bb48c8823",
-  "issued_at_utc": "2026-12-29T07:03:59.359430+00:00",
-  "asof_collected_at_sgt": "2026-12-29 15:03:59 SGT",
-  "data_sha256": "2f534d0f4bb9fb13",
+  "trace_id": "t20261229080200-1d05c01156",
+  "issued_at_utc": "2026-12-29T08:04:32.698409+00:00",
+  "asof_collected_at_sgt": "2026-12-29 16:04:32 SGT",
+  "data_sha256": "23367c4335c5e8b6",
   "overall_bias": "DEFENSIVE_BLOCK_NEW_ENTRIES",
-  "cloud_market_assessment": "【连续第3小时行情断流告警】15:03 SGT 批次仍为 DATA_DEGRADED，10个合约标的行情（symbols={}）自13:03 SGT起已连续3小时失联，且本小时 sector_pulse 亦为空，全线强制维持 GRAY / BLOCK_NEW_ENTRIES（0x 杠杆、0 USDT 预算）。宏观与信用端保持稳定：COMEX铜 5.4785（+1.55%）、US10Y 5.036%（高位横盘）、DXY 106.465（小幅走强）；云信用维持 GREEN（11分，HY OAS 3.53% 5日收窄18bp）。期权端结构未变：QQQ PCR 1.414 看跌极端（Max Pain 677，防美盘空头回补反抽），SPY PCR 0.924 中性均衡（Max Pain 733），个股期权（NVDA/GOOGL/TEM/SNDK/XAU）Call占比偏多。在本地行情采集恢复前严禁盲目开新仓，存量持仓严格按既定周/日/4H结构位防守。",
+  "cloud_market_assessment": "【连续第4小时行情断流告警】16:04 SGT 批次状态仍为 DATA_DEGRADED，10个合约标的实时行情（symbols={}）自13:03 SGT起已连续4小时缺失，sector_pulse 亦为空，全线继续强制 GRAY / BLOCK_NEW_ENTRIES（0x 杠杆、0 USDT 风险预算）。宏观端 COMEX铜进一步走强至 5.4975（+1.90%），US10Y 5.036% 与 DXY 106.459 维持高位平稳；云信用 GREEN（11分，HY OAS 3.53%）。期权端 QQQ PCR 1.414 维持看跌极端（Max Pain 677，防美盘反抽），SPY PCR 0.924 中性均衡（Max Pain 733）。在本地行情恢复并重新拿到有效周/日/4H结构前，严禁开新仓。",
   "news_sector_summary": {
-    "anthropic_privacy_overhang": "【纠偏】本地摘要将 Claude 移动端设备检测代码误判为“常规性能优化”；一手信源（Business Insider / Notebookcheck）核实，系 Anthropic 12月15–27日反欺诈测试代码采集范围过宽引发隐私与“间谍软件”争议，官方已全面关停 Desktop/iOS/Android 相关测试、推送更新移除代码并删除数据，短期对 ANTUSDT 构成舆情扰动而非利好。",
-    "coreweave_and_us_semis": "【纠偏】本地摘要所称“CoreWeave收购案致2026年跌20%”实为误读，Nasdaq 原文仅复盘 CoreWeave（CRWV）2026年年内已累计下跌超20%（约25%）的年终估值讨论；半导体同行方面，FinanceFeeds 证实 AMD 12月28日尾盘收复3%跌幅收报484.13美元（+0.63%），对 NVDA 美盘情绪有边际托底。",
-    "humanoid_robotics_ccid": "央视新闻/赛迪研究院（CCID）《2027年我国具身智能产业发展形势展望》核实，2026年我国人形机器人出货量占全球九成以上、全年产量预计突破10万台，2027年将进入“算经济账”量产盈利阶段，配合早盘光洋股份涨停对 UNITREEUSDT 形成中长期产业支撑，但短线须待行情恢复与4H止跌确认。",
-    "optical_modules_zhongji": "800G/1.6T光模块现货加急单提价逻辑持续发酵，但12月28日中际旭创融券净卖出2.1万股、且12:04最后有效价已显著偏离4H_MA20（54.68），谨防利好兑现后震荡消化，严禁追高。",
-    "cxmt_policy_clarification": "再次重申：长鑫存储仅被美国国防部移出 Section 1260H 涉军清单（非商务部实体清单，且保留重列权利），且用户平台不支持 CXMTUSDT 交易，保持观察。"
+    "zhongji_a_share_close": "交易所与东方财富/搜狐数据核实，A股中际旭创（300308.SZ）12月29日高开高走收报382.32元（+3.60%，成交145.56亿），主力资金单日净流入16.35亿元高居全市场第一（近2日累计净流入22.02亿），新易盛、天孚通信同步居前，光模块资金面强势确认；但断流期间不追高，存量多单继续保护止损。",
+    "musk_nvidia_starmind": "India Today 与 Longbridge 核实，马斯克在X公开否认 SpaceX 拿到英伟达特殊芯片折扣（称“英伟达定价一致”），同时确认双方正基于 Vera Rubin 平台合作开发 Starmind 项目。此澄清打消了市场对英伟达给大客户让利压毛利的担忧，对 NVDA 定价权与 SPCX 算力合作均偏正面。",
+    "robotics_ant_lingbo": "新浪科技核实，蚂蚁集团旗下灵波科技完成60亿元（约9亿美元）A轮融资，投入具身原生基础模型研发与商业化，叠加赛迪研究院90%出货占比与早盘板块走强，人形机器人一级与二级情绪共振升温，但 UNITREEUSDT 短线4H仍待行情恢复后确认止跌。",
+    "anthropic_privacy_overhang": "Anthropic 已在用户反馈后全面关停并撤回 Claude Desktop/iOS/Android 的争议性反欺诈设备检测代码并删除数据，美盘开盘需观察 ANTUSDT 对隐私舆情与解禁供给的承接表现。",
+    "cxmt_policy_clarification": "长鑫存储仅被美国国防部移出 Section 1260H 涉军清单（非商务部实体清单），且用户平台不支持 CXMTUSDT 交易，维持观望。"
   },
   "manual_position_reviews": {
     "manual_zhongji_001": {
@@ -21,7 +21,7 @@
       "recommended_stop_loss": 56.2,
       "recommended_tp1": 58.5,
       "recommended_tp2": 63.0,
-      "note": "行情已连续3小时断流，继续沿用12:04最后有效价57.69及4H结构：维持移动保护止损56.20（锁定净利并贴近4H上轨56.27），58.50附近分批止盈，严禁在无实时报价时加仓。"
+      "note": "A股中际旭创今日放量收涨3.60%、主力净流入16.35亿居首，基本面与资金面验证多头逻辑。因合约端已连续4小时断流，继续沿用4H结构维持56.20移动保护止损，58.50附近分批止盈，切勿盲目加仓。"
     },
     "user_live_tem_short": {
       "symbol": "TEMUSDT",
@@ -31,7 +31,7 @@
       "recommended_stop_loss": 67.3,
       "recommended_tp1": 63.2,
       "recommended_tp2": 61.5,
-      "note": "维持周/日/4H结构框架，坚守4H上轨上方硬止损67.30（4H上轨67.27）；尽管个股期权Call占比偏多（62.28%），但Max Pain在60.0，等待数据恢复及美盘开盘后再由4H结构决定去留。"
+      "note": "坚守4H上轨上方硬止损67.30（4H上轨67.27），不因断流或亚欧盘噪音提前平仓，等待美盘放量与数据恢复后复核。"
     },
     "user_live_unitree_long": {
       "symbol": "UNITREEUSDT",
@@ -41,7 +41,7 @@
       "recommended_stop_loss": 101.2,
       "recommended_tp1": 106.5,
       "recommended_tp2": 108.0,
-      "note": "赛迪研究院90%出货占比属产业中长期利好，但12:04最后有效数据4H已跌破下轨103.05。已平仓者保持空仓；仍有底仓者严格以周线EMA10下方101.20防守，绝不摊平。"
+      "note": "蚂蚁灵波60亿元融资进一步提振赛道热度，但合约端12:04最后有效结构4H已破下轨103.05。空仓者继续观望，若有底仓严守周线EMA10下方101.20，绝不摊平。"
     }
   },
   "risk_constraints": {
@@ -76,7 +76,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），强制禁开新仓。Jefferies 210美元目标价与星舰双回收中期逻辑未变，待采集恢复及美盘确认4H支撑后再用1H择时。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），强制禁开新仓。马斯克确认与英伟达推进 Vera Rubin 版 Starmind 合作，叠加 Jefferies 210美元目标价，待采集恢复及美盘回踩4H支撑后再用1H择时。"
     },
     "TEMUSDT": {
       "risk_light": "GRAY",
@@ -92,7 +92,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），禁止新开仓或加仓。存量空单按4H结构硬止损67.30防守，等待采集恢复与美盘验证。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），禁止新开仓或加仓。存量空单按4H结构硬止损67.30持有观察。"
     },
     "NVDAUSDT": {
       "risk_light": "GRAY",
@@ -108,7 +108,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），强制禁开新仓。AMD尾盘深V反弹与个股期权Call占比66.66%带来边际情绪托底，但对华限制仍存，待行情恢复后观察美盘4H_MA20（前值140.90）表现。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），强制禁开新仓。马斯克澄清英伟达未给特殊折扣有助于稳住毛利预期，配合个股期权Call占比66.66%，待采集恢复后观察美盘4H_MA20（前值140.90）承接。"
     },
     "XAUUSDT": {
       "risk_light": "GRAY",
@@ -124,7 +124,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），强制禁开新仓。US10Y 5.036% 与 DXY 106.465 仍构成上行压制，市场静待美联储纪要，待行情恢复后再评估。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），强制禁开新仓。US10Y 5.036% 与 DXY 106.459 仍在高位压制，待行情恢复后再评估。"
     },
     "ZHONGJIUSDT": {
       "risk_light": "GRAY",
@@ -140,7 +140,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），禁止新开仓追高。存量多单（55.97）维持56.20移动保护止损，58.50附近分批止盈。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），禁止新开仓。A股收盘+3.60%且主力净流入16.35亿居首，存量多单（55.97）维持56.20移动保护止损，58.50附近分批止盈。"
     },
     "CXMTUSDT": {
       "risk_light": "GRAY",
@@ -156,7 +156,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED）且用户平台不可交易此标的，强制禁开新仓。维持1260H移出与实体清单区分的核查结论。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED）且用户平台不可交易此标的，强制禁开新仓。"
     },
     "ANTUSDT": {
       "risk_light": "GRAY",
@@ -172,7 +172,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），强制禁开新仓。核实 Claude 桌面/移动端反欺诈测试引发隐私争议并被迫撤回，叠加解禁供给压力，待行情恢复及美盘消化舆情后再观察。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），强制禁开新仓。Claude 反欺诈隐私测试已撤回，等待行情恢复与美盘消化舆情及解禁供给。"
     },
     "GOOGLUSDT": {
       "risk_light": "GRAY",
@@ -188,7 +188,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），强制禁开新仓。个股期权Call占比67.13%偏多且前批日线/4H结构稳健，待行情恢复及美盘放量再寻回踩低吸机会。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），强制禁开新仓。个股期权Call占比67.13%偏多，待采集恢复及美盘放量再寻4H支撑低吸。"
     },
     "SNDKUSDT": {
       "risk_light": "GRAY",
@@ -204,7 +204,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），且断流前已触发风控禁开新仓，继续严格观望。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），且断流前已触发风控禁开新仓，继续严格观望。"
     },
     "UNITREEUSDT": {
       "risk_light": "GRAY",
@@ -220,7 +220,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第3小时行情断流（DATA_DEGRADED），强制禁开新仓。赛迪研究院出货占比数据属产业中长期支撑，但短线4H已破位，底仓严守101.20周线防守，空仓继续观望。"
+      "rationale": "连续第4小时行情断流（DATA_DEGRADED），强制禁开新仓。蚂蚁灵波60亿融资提振板块情绪，但合约4H结构未修复，底仓严守101.20，空仓继续观望。"
     }
   }
 }
