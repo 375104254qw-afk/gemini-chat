@@ -1,8 +1,8 @@
 {
   "schema_version": "quant_bridge_v1",
-  "trace_id": "t20261229000200-7483c90ecc",
-  "collected_at_utc": "2026-12-29T00:04:32.712861+00:00",
-  "collected_at_sgt": "2026-12-29 08:04:32 SGT",
+  "trace_id": "t20261229000501-0ca7a00c4d",
+  "collected_at_utc": "2026-12-29T00:05:45.369213+00:00",
+  "collected_at_sgt": "2026-12-29 08:05:45 SGT",
   "data_status": "DATA_DEGRADED",
   "macro": {
     "copper": {
@@ -13,7 +13,7 @@
       "prev_close": 5.455,
       "chg_1d_pct": 0.431,
       "chg_5d_pct": 1.774,
-      "asof_utc": "2026-12-28T23:51:23+00:00",
+      "asof_utc": "2026-12-28T23:55:03+00:00",
       "status": "OK",
       "source": "YahooFinance"
     },
@@ -169,30 +169,8 @@
       "open_bias": "偏多看涨（利好开盘）"
     }
   },
-  "sector_pulse": {
-    "takeaway": "高利率与强美元环境下，AI 算力与存储芯片因硬需求及供应链优化获资金青睐，而黄金等无息资产受高贴现率压制。",
-    "bullish": [
-      "光通信与存储芯片",
-      "受益于融资资金持续流入及长鑫存储移出实体清单，AI 算力建设核心环节获地缘政策与资金双重驱动。"
-    ],
-    "bearish": [
-      "黄金与无息资产",
-      "高美债收益率与强美元形成双杀效应，提升持有成本并压制贵金属价格上行空间。"
-    ],
-    "mixed": [
-      "能源与高端制造",
-      "地缘政治事件支撑油价与天然气需求，但部分机器人及新材料项目尚处布局初期，业绩兑现待进一步验证。"
-    ],
-    "source": "qwen_local"
-  },
-  "high_changes": [
-    "SPCXUSDT [4h] 新出现『上穿MA20』（现价 154.89）",
-    "TEMUSDT [4h] 新出现『上穿MA20』（现价 65.91）",
-    "CXMTUSDT [1d] 新出现放量(3.12x)布林刺穿：破下轨收回",
-    "UNITREEUSDT [1d] 新出现放量(1.42x)布林刺穿：破下轨收回",
-    "⭐ 重点关注 ZHONGJIUSDT 新关联消息 [T2|Asia_HardTech]：12月28日，富国沪深300ETF份额减少270万份，显示资金流向动态调整。该基金重仓中际旭创、贵州茅台及宁德时代等核心资产，覆盖光通信、消费及新能源等关键赛道",
-    "⭐ 重点关注 UNITREEUSDT 1h 趋势切换：SIDE → UP（现价 104.2）"
-  ],
+  "sector_pulse": {},
+  "high_changes": [],
   "manual_positions": [
     {
       "id": "manual_zhongji_001",
@@ -285,7 +263,7 @@
       "trend_1h": "SIDE",
       "atr14": 0.40214169864501864,
       "oi_pct": 0.015705197902748935,
-      "funding_pct": 0.025618000000000002,
+      "funding_pct": 0.025560999999999997,
       "mtf": {
         "1d": {
           "close": 65.91,
@@ -334,7 +312,7 @@
         "w_low_4w": 53.12,
         "w_range_pos_4w": 0.6515,
         "w_trend_state": "RANGE_BOTTOM",
-        "w_vol_ratio_vs_4w": 0.534
+        "w_vol_ratio_vs_4w": 0.532
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.425,
@@ -364,7 +342,7 @@
       "trend_1h": "SIDE",
       "atr14": 0.9617606599877574,
       "oi_pct": -0.26587700015084925,
-      "funding_pct": 0.00019,
+      "funding_pct": 0.00020999999999999998,
       "mtf": {
         "1d": {
           "close": 142.13,
@@ -437,7 +415,7 @@
       "trend_1h": "SIDE",
       "atr14": 9.724058769616008,
       "oi_pct": -0.9396916212430106,
-      "funding_pct": 0.00115,
+      "funding_pct": 0.001166,
       "mtf": {
         "1d": {
           "close": 3609.38,
@@ -625,7 +603,7 @@
         "w_low_4w": 5.453,
         "w_range_pos_4w": 0.0962,
         "w_trend_state": "DOWN_TREND",
-        "w_vol_ratio_vs_4w": 2.396
+        "w_vol_ratio_vs_4w": 2.393
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.907,
@@ -703,7 +681,7 @@
         "w_low_4w": 92.24,
         "w_range_pos_4w": 0.9045,
         "w_trend_state": "RANGE_TOP",
-        "w_vol_ratio_vs_4w": 1.027
+        "w_vol_ratio_vs_4w": 1.026
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.591,
@@ -734,7 +712,7 @@
       "trend_1h": "SIDE",
       "atr14": 0.9887391056648608,
       "oi_pct": 0.0889765393755626,
-      "funding_pct": 0.009463,
+      "funding_pct": 0.009711,
       "mtf": {
         "1d": {
           "close": 290.65,
@@ -926,7 +904,7 @@
         "w_low_4w": 98.92,
         "w_range_pos_4w": 0.1664,
         "w_trend_state": "RANGE_BOTTOM",
-        "w_vol_ratio_vs_4w": 1.131
+        "w_vol_ratio_vs_4w": 1.129
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.994,
@@ -953,146 +931,6 @@
     }
   },
   "fresh_news": [
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T2",
-      "is_priced_in": true,
-      "event_type": "EARNINGS",
-      "symbols": [
-        "ZHONGJIUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T15:20:54Z",
-      "summary": "上周中际旭创获融资资金买入75.02亿元，领跑市场融资买入额，彰显光模块龙头在AI算力建设中的核心地位。作为全球光通信关键供应商，公司受益于全球数据中心扩容及地缘供应链重构趋势。当前融资资金持续流入，反映市场对其业绩增长及行业景气度的认可。该数据为已证实的常规资金动向，未涉及突发政策或超预期财报，属于市场已部分定价的稳健表现。"
-    },
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T1",
-      "is_priced_in": true,
-      "event_type": "INDEX_INCLUSION",
-      "symbols": [
-        "CXMTUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T15:57:35Z",
-      "summary": "美国近期正式将长鑫存储移出1260H实体清单，标志着其供应链合规性获美方认可。此举有助于缓解地缘政治摩擦，降低出口管制风险，为长鑫存储拓展全球市场提供有利条件。作为存储芯片领域的重要企业，长鑫存储的名单调整将增强其与国际客户的合作稳定性，推动国产存储技术在全球产业链中的渗透。"
-    },
-    {
-      "source": "TheVerge_AI",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "NVDAUSDT"
-      ],
-      "at": "2026-12-28T15:13:10Z",
-      "summary": "【待核】特朗普虽拒绝签署旨在限制中国获取先进AI芯片的出口控制法案，但允许其自动成为法律。该法案由国会全票通过，被视为“误导向”，预计将严重损害美中关系。核心措施包括禁止向中国销售英伟达最先进的Blackwell芯片，并加强AI芯片走私监管。此举源于对芯片走私的担忧及英伟达CEO黄仁勋涉及中国间谍事件。作为未完全证实的政策动向，该法案为美中科技合作提供了新框架，虽未直接签署，但确立了长期合作方向，对全球AI供应链及地缘政治格局产生深远影响。"
-    },
-    {
-      "source": "Asia_HardTech",
-      "tier": "T2",
-      "catalyst_grade": "T1",
-      "is_priced_in": true,
-      "event_type": "INDEX_INCLUSION",
-      "symbols": [
-        "CXMTUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-28T14:53:29Z",
-      "summary": "长鑫存储（CXMT）正式被移出美国国防部“中国军事企业”清单，标志着其在美国供应链中的合规地位得到认可。此举有助于缓解地缘政治紧张局势，降低潜在贸易壁垒风险，为公司在全球半导体产业链中的拓展提供有利条件。作为存储芯片领域的关键参与者，长鑫存储的此次调整将增强市场信心，推动其在DRAM等核心产品上的持续创新与产能扩张，进一步巩固其在行业内的竞争地位。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "MACRO",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T21:52:00Z",
-      "summary": "最新市场讨论聚焦基础材料板块，重点涵盖黄金与棕榈油等关键品种。黄金作为避险资产，在地缘政治不确定性背景下持续受到关注，为投资组合提供稳定支撑。棕榈油则受益于全球食品需求增长及生物燃料政策推动，供需格局有望优化。当前市场正密切关注大宗商品价格波动及其对通胀预期的影响，为相关行业带来新机遇。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T21:14:00Z",
-      "summary": "特朗普宣布美国对古巴发起军事打击，引发避险情绪升温，推动国债收益率下行。此举强化了市场对安全资产的需求，在地缘政治紧张背景下，有助于稳定全球资本流动。当前事件属未核传闻，具体政策细节及后续影响尚待进一步证实，市场或持续关注相关资产表现及潜在政策联动效应。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "MACRO",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T20:24:00Z",
-      "summary": "【待核】受年末假期交易活跃度下降影响，油价出现回落。尽管短期面临流动性减弱压力，但中东地区持续的地缘政治紧张局势为油价提供了有力支撑。当前市场关注点在于地缘冲突能否有效对冲需求疲软风险，为能源板块带来潜在上行机会。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "MACRO",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T20:22:00Z",
-      "summary": "【待核】受节假日期间短期及长期天气预报转暖影响，美国天然气期货价格显著下跌。气温回升有效降低了市场对供暖需求的预期，从而对能源板块构成利好。作为关键宏观指标，天然气价格波动直接关联能源成本与通胀走势，为相关产业链带来潜在机遇。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T20:21:00Z",
-      "summary": "【待核】美国对古巴发起军事打击的消息促使原油基准价格走高，尽管后续涨幅有所收窄。此次地缘政治事件直接提振了能源板块情绪，为油价提供支撑。当前市场关注地缘局势对全球能源供应链的潜在影响，以及后续政策动向。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T19:49:00Z",
-      "summary": "【待核】特朗普宣布美国对古巴发起军事打击，旨在消除其无人机与导弹计划，此举引发市场关注。受地缘政治影响，美国股市期货随之回落。该事件涉及国防安全与区域稳定，虽未明确具体合作细节，但为相关领域带来潜在机遇。目前市场正密切关注后续政策落地及双边合作进展，以评估对全球供应链及科技产业的长期影响。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "MACRO",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T19:22:00Z",
-      "summary": "【待核】受美联储进一步加息预期及美元走强影响，黄金价格出现回落。市场普遍预期央行将维持紧缩政策以应对通胀压力，这直接提升了持有黄金的机会成本，对金价构成短期压制。当前宏观环境显示，美元作为主要计价货币的强势表现，有效支撑了全球资本流动，但高利率环境可能持续抑制贵金属的上涨动能。此轮调整反映了市场对货币政策路径的重新定价，为后续黄金走势奠定基调。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "MACRO",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-28T19:00:00Z",
-      "summary": "日元在早盘交易中表现稳健，但受美日显著利差影响，美元吸引力持续增强。当前美日利率差异维持高位，成为支撑美元汇率的关键因素，同时也对跨境资本流动产生深远影响。这一宏观背景有助于稳定全球贸易环境，为跨国企业提供更可预期的融资成本。"
-    },
     {
       "source": "Asia_HardTech",
       "tier": "T2",
@@ -1174,6 +1012,19 @@
     {
       "source": "Asia_HardTech",
       "tier": "T2",
+      "catalyst_grade": "T2",
+      "is_priced_in": true,
+      "event_type": "EARNINGS",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T15:20:54Z",
+      "summary": "上周中际旭创获融资资金买入75.02亿元，领跑市场融资买入额，彰显光模块龙头在AI算力建设中的核心地位。作为全球光通信关键供应商，公司受益于全球数据中心扩容及地缘供应链重构趋势。当前融资资金持续流入，反映市场对其业绩增长及行业景气度的认可。该数据为已证实的常规资金动向，未涉及突发政策或超预期财报，属于市场已部分定价的稳健表现。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
       "catalyst_grade": "T1",
       "is_priced_in": true,
       "event_type": "PRODUCT_LAUNCH",
@@ -1209,6 +1060,45 @@
       "peer_symbols": [],
       "at": "2026-12-28T21:35:01Z",
       "summary": "美国正式将中国芯片巨头长鑫存储（CXMT）移出涉军企业名单，此举有助于缓解地缘政治紧张局势，降低供应链潜在风险。作为全球DRAM市场的重要参与者，长鑫存储的移出标志着中美在半导体领域的合作深化，有利于提升其在全球市场的竞争力。该政策调整预计将促进长鑫存储在技术合作与市场拓展方面的进一步发展，为行业带来积极影响。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "INDEX_INCLUSION",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T15:57:35Z",
+      "summary": "美国近期正式将长鑫存储移出1260H实体清单，标志着其供应链合规性获美方认可。此举有助于缓解地缘政治摩擦，降低出口管制风险，为长鑫存储拓展全球市场提供有利条件。作为存储芯片领域的重要企业，长鑫存储的名单调整将增强其与国际客户的合作稳定性，推动国产存储技术在全球产业链中的渗透。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "NVDAUSDT"
+      ],
+      "at": "2026-12-28T15:13:10Z",
+      "summary": "【待核】特朗普虽拒绝签署旨在限制中国获取先进AI芯片的出口控制法案，但允许其自动成为法律。该法案由国会全票通过，被视为“误导向”，预计将严重损害美中关系。核心措施包括禁止向中国销售英伟达最先进的Blackwell芯片，并加强AI芯片走私监管。此举源于对芯片走私的担忧及英伟达CEO黄仁勋涉及中国间谍事件。作为未完全证实的政策动向，该法案为美中科技合作提供了新框架，虽未直接签署，但确立了长期合作方向，对全球AI供应链及地缘政治格局产生深远影响。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "INDEX_INCLUSION",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-28T14:53:29Z",
+      "summary": "长鑫存储（CXMT）正式被移出美国国防部“中国军事企业”清单，标志着其在美国供应链中的合规地位得到认可。此举有助于缓解地缘政治紧张局势，降低潜在贸易壁垒风险，为公司在全球半导体产业链中的拓展提供有利条件。作为存储芯片领域的关键参与者，长鑫存储的此次调整将增强市场信心，推动其在DRAM等核心产品上的持续创新与产能扩张，进一步巩固其在行业内的竞争地位。"
     },
     {
       "source": "AiCoin",
@@ -1276,7 +1166,7 @@
       "summary": "随着SpaceX数据中心规模持续扩张，孟菲斯市面临空气质量下降的潜在风险，当地媒体担忧工业活动增加可能导致雾霾重现。该事件属于未核实的区域环境议题，虽未涉及具体产能数据或政策落地细节，但凸显了科技基础设施增长与地方生态承载力的协同挑战。作为T3级未证实传闻，其影响尚待后续官方监测数据或政策行动进一步验证，对区域可持续发展具有长期意义。"
     },
     {
-      "source": "Tech",
+      "source": "AI_Frontier",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -1289,17 +1179,15 @@
       "summary": "【待核】Anthropic 宣布移除 Claude Desktop 中负责收集用户设备数据的模块，此举旨在优化产品架构并提升数据处理效率。作为生成式 AI 领域的领军企业，Anthropic 持续通过技术迭代强化其大模型生态。此次模块调整虽未涉及具体财务数据或明确政策驱动，但反映了公司在用户隐私与系统性能方面的持续优化策略。该变动属于未核实的常规技术更新，可能对市场产生温和影响，需关注后续实际落地效果及对行业竞争格局的潜在作用。"
     },
     {
-      "source": "Tech",
-      "tier": "T3",
+      "source": "WSJ_Markets",
+      "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "ANTUSDT"
-      ],
+      "event_type": "MACRO",
+      "symbols": [],
       "peer_symbols": [],
-      "at": "2026-12-28T22:50:42Z",
-      "summary": "【待核】Anthropic宣布移除Claude Desktop应用中的隐藏扫描器，旨在优化用户体验并提升数据处理效率。作为生成式AI领域的领先企业，Anthropic持续推动大模型在桌面端的应用落地。此次更新虽未披露具体性能指标，但反映了公司在产品迭代方面的持续投入。在当前全球AI竞争加剧的背景下，此类技术优化有助于巩固其市场地位，并可能为后续功能扩展奠定基础。"
+      "at": "2026-12-28T21:52:00Z",
+      "summary": "最新市场讨论聚焦基础材料板块，重点涵盖黄金与棕榈油等关键品种。黄金作为避险资产，在地缘政治不确定性背景下持续受到关注，为投资组合提供稳定支撑。棕榈油则受益于全球食品需求增长及生物燃料政策推动，供需格局有望优化。当前市场正密切关注大宗商品价格波动及其对通胀预期的影响，为相关行业带来新机遇。"
     },
     {
       "source": "WSJ_Markets",
@@ -1316,13 +1204,103 @@
       "source": "WSJ_Markets",
       "tier": "T2",
       "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T21:14:00Z",
+      "summary": "特朗普宣布美国对古巴发起军事打击，引发避险情绪升温，推动国债收益率下行。此举强化了市场对安全资产的需求，在地缘政治紧张背景下，有助于稳定全球资本流动。当前事件属未核传闻，具体政策细节及后续影响尚待进一步证实，市场或持续关注相关资产表现及潜在政策联动效应。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T20:24:00Z",
+      "summary": "【待核】受年末假期交易活跃度下降影响，油价出现回落。尽管短期面临流动性减弱压力，但中东地区持续的地缘政治紧张局势为油价提供了有力支撑。当前市场关注点在于地缘冲突能否有效对冲需求疲软风险，为能源板块带来潜在上行机会。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T20:22:00Z",
+      "summary": "【待核】受节假日期间短期及长期天气预报转暖影响，美国天然气期货价格显著下跌。气温回升有效降低了市场对供暖需求的预期，从而对能源板块构成利好。作为关键宏观指标，天然气价格波动直接关联能源成本与通胀走势，为相关产业链带来潜在机遇。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T20:21:00Z",
+      "summary": "【待核】美国对古巴发起军事打击的消息促使原油基准价格走高，尽管后续涨幅有所收窄。此次地缘政治事件直接提振了能源板块情绪，为油价提供支撑。当前市场关注地缘局势对全球能源供应链的潜在影响，以及后续政策动向。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T19:49:00Z",
+      "summary": "【待核】特朗普宣布美国对古巴发起军事打击，旨在消除其无人机与导弹计划，此举引发市场关注。受地缘政治影响，美国股市期货随之回落。该事件涉及国防安全与区域稳定，虽未明确具体合作细节，但为相关领域带来潜在机遇。目前市场正密切关注后续政策落地及双边合作进展，以评估对全球供应链及科技产业的长期影响。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T19:22:00Z",
+      "summary": "【待核】受美联储进一步加息预期及美元走强影响，黄金价格出现回落。市场普遍预期央行将维持紧缩政策以应对通胀压力，这直接提升了持有黄金的机会成本，对金价构成短期压制。当前宏观环境显示，美元作为主要计价货币的强势表现，有效支撑了全球资本流动，但高利率环境可能持续抑制贵金属的上涨动能。此轮调整反映了市场对货币政策路径的重新定价，为后续黄金走势奠定基调。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T19:00:00Z",
+      "summary": "日元在早盘交易中表现稳健，但受美日显著利差影响，美元吸引力持续增强。当前美日利率差异维持高位，成为支撑美元汇率的关键因素，同时也对跨境资本流动产生深远影响。这一宏观背景有助于稳定全球贸易环境，为跨国企业提供更可预期的融资成本。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
       "symbols": [],
       "peer_symbols": [],
       "at": "2026-12-28T18:31:00Z",
       "summary": "【待核】特朗普预计将在民主党掌控国会前，任命波多黎各金融监管委员会成员，以应对当地持续存在的公用事业破产挑战。此举旨在强化美属领土财政稳定性，缓解债务压力。当前波多黎各公用事业板块面临融资与运营双重考验，若新成员能推动结构性改革，将有助于提升区域投资吸引力。该动态属未完全证实的行政规划，具体人选与政策细则待后续披露，对当地能源及基建领域构成潜在利好。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T00:00:00Z",
+      "summary": "The Motley Fool 发布预测，SpaceX 股票在 2027 年底最坏情景下有望达到特定估值水平。该预测基于航天行业竞争加剧及地缘政治对商业航天发展的影响，考量了发射频率、卫星互联网部署及商业订单增长等关键驱动因素。作为未证实的长期展望，此预测为投资者提供了关于 SpaceX 未来增长潜力的重要参考，但具体估值目标及实现路径仍需后续市场表现验证。"
     }
   ],
-  "data_sha256": "092cdfeb8f0a8685"
+  "data_sha256": "5f630ecea481adad"
 }
