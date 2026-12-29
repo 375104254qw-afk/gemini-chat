@@ -1,69 +1,60 @@
 {
-  "trace_id": "t20261229090200-9e64983dee",
-  "issued_at_utc": "2026-12-29T09:04:36.210419+00:00",
-  "asof_collected_at_sgt": "2026-12-29 17:04:36 SGT",
-  "data_sha256": "83f5597555f7fe0e",
-  "overall_bias": "DEFENSIVE_BLOCK_NEW_ENTRIES",
-  "cloud_market_assessment": "【连续第5小时行情断流告警】17:04 SGT 批次仍为 DATA_DEGRADED，10个合约标的实时行情（symbols={}）自13:03 SGT起已连续5小时缺失（本地 sector_pulse 已恢复输出但仍混淆长鑫清单属性），全线继续强制 GRAY / BLOCK_NEW_ENTRIES（0x 杠杆、0 USDT 风险预算）。宏观端出现边际改善信号：COMEX铜突破5.50关口报 5.5025（+1.99%），美元指数 DXY 回落至 106.345（-0.05%），US10Y 维持 5.036%；云信用保持 GREEN（11分，HY OAS 3.53%）。期权端 QQQ PCR 1.414 看跌极端（Max Pain 677，防美盘反抽），SPY PCR 0.924 中性均衡（Max Pain 733）。临近美盘开盘前务必排查本地行情采集与代理通道，恢复并重新核验周/日/4H结构前严禁开新仓。",
+  "trace_id": "t20261229100200-14bf9a74c3",
+  "issued_at_utc": "2026-12-29T10:26:30+00:00",
+  "asof_collected_at_sgt": "2026-12-29 18:03:30 SGT",
+  "data_sha256": "9c76dbabb15eb155",
+  "overall_bias": "CAUTIOUS_SELECTIVE_SWING",
+  "cloud_market_assessment": "【10标的实时行情全面恢复｜风险官红队联审通过(带警示)】18:03 SGT 批次结束连续5小时断流，全部10个合约标的均已恢复 OK 状态（顶层 data_status 仍标 DATA_DEGRADED 系部分辅助字段缺失）。云算力信用维持 GREEN（11分，HY OAS 3.53% 宽松），COMEX铜报 5.484（+1.65%）偏强，但 US10Y 5.036% 与 DXY 106.434 仍在高位压制无息资产；QQQ PCR 1.414 看跌极端（Max Pain 677，防美盘反抽），SPY PCR 0.924 中性均衡（Max Pain 733）。经独立风险官红队复核：SPCXUSDT 因5日阳阴比 0.127 极弱、周线极度缩量与美盘前低流动性陷阱降级观望；仅保留周/日/4H三周期共振偏空的 XAUUSDT 反弹高空挂单（警示地缘避险与美联储纪要插针风险），其余9标的严格观望。",
   "news_sector_summary": {
-    "optical_6g_and_zhongji": "中国电信官网12月29日证实联合中兴通讯完成全球首次面向6G前传的50Gb/s光模块40公里实时传输试验，叠加A股中际旭创今日放量收涨3.60%、主力净流入16.35亿居首，强化光通信板块情绪；但6G前传属电信侧中长期技术演进，对数据中心800G/1.6T短期业绩无直接增量，存量多单继续移动保护止损、不追高。",
-    "biotech_moderna_tem": "TipRanks 与 Trefis 核实，生物医药龙头 Moderna（MRNA）2026年内暴涨超750%后，华尔街共识维持 Hold 且平均目标价160.07美元显著低于现价（William Blair 维持 Market Perform），高位生物医药面临估值消化与获利回吐压力，对 TEMUSDT 构成板块映射压制，有利于存量空单坚守4H结构防守。",
-    "musk_nvidia_starmind": "马斯克在X澄清 SpaceX 与英伟达合作开发 Vera Rubin 版 Starmind 期间按标准费率付费、无特殊折扣，打消市场对英伟达给大客户让利压毛利的担忧，对 NVDA 与 SPCX 均属中性偏多。",
-    "anthropic_privacy_overhang": "本地17:04摘要仍重复旧帖称 Claude Desktop 正在静默扫描硬件；此前一手信源（Business Insider / Notebookcheck）已证实 Anthropic 已全面关停并撤回桌面及移动端争议性反欺诈设备检测代码并删除数据，美盘需观察 ANTUSDT 对舆情余波及解禁供给的消化。",
-    "cxmt_policy_clarification": "本地 sector_pulse 与快讯仍反复将长鑫存储移出国防部 Section 1260H 涉军清单误写作“移出实体清单”；维持原核查结论且用户平台不支持 CXMTUSDT 交易。"
+    "broadcom_xpu_vs_nvda": "Motley Fool 12月29日原文核实，本地快讯将博通 CEO 误译为“黄仁勋”，实为 Hock Tan 称博通定制 XPU 在五大前沿模型客户中加速抢占通用 GPU 份额（Q4 AI 半导体收入同比增 245% 至 223 亿美元；摩根大通资管统计已公布算力协议中英伟达 GPU 占 28%、博通 XPU 占 23%、谷歌 TPU 占 16%）。属中长期竞争格局叙事而非突发单日利空，对 GOOGL 偏正面、对 NVDA 构成估值情绪扰动。",
+    "spacex_starmind_orbital": "GlobeNewswire 与 Motley Fool 核实，FCC 已于 11月25日有条件批准 SpaceX 最多 100 万颗 Starmind 轨道 AI 数据中心卫星（搭载与英伟达联合设计的 72-GPU 服务器），近期有 3 家机构申请复议且前高管质疑日均 200 颗的发射落地难度，属中长期争议性题材，不构成日内突发冲击。",
+    "geopolitics_cuba_iran": "Nasdaq 与 Global Banking & Finance Review 核实，美军空袭古巴军事设施后表态暂无后续打击计划，亚欧股市与纳指期货企稳反弹；但伊朗明确拒绝美方（万斯/贝森特）在未解除制裁与海上封锁前提下的直接谈判，霍尔木兹海峡风险令油价企稳高位（布伦特 ~90.6 美元），通胀与高利率（US10Y 5.036%）粘性延续。",
+    "zhongji_optical_flow": "A股中际旭创（300308.SZ）12月29日收涨 3.60%、主力净流入 16.35 亿元居全市场第一，叠加中国电信 6G 前传 50Gb/s 试验及 800G 涨价预期，推动 ZHONGJIUSDT 4H 放量 2.23x 突破上轨（56.65），存量多单（55.97）浮盈扩大，但 1D/1W 仍在 MA20 下方，宜上移保护止损、不追高。",
+    "tem_valuation_and_cxmt": "Trefis 12月28日指出 Tempus AI 市销率约 8x（标普约 3x）且仍处 GAAP 亏损期，叠加 Moderna 高位回调压制精准医疗板块；TEMUSDT 1H 爆量 2.01x 冲高至 66.23 但在 4H 留下严格长上影且 OI 零增长，支持存量空单坚守 4H 硬止损。另长鑫存储仍系移出国防部 1260H 清单且用户平台不可交易 CXMTUSDT。"
   },
   "manual_position_reviews": {
     "manual_zhongji_001": {
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "decision": "HOLD_WITH_TRAILING_STOP",
-      "recommended_stop_loss": 56.2,
+      "current_action": "HOLD_WITH_TRAILING_STOP",
+      "recommended_stop_loss": 55.6,
       "recommended_tp1": 58.5,
       "recommended_tp2": 63.0,
-      "note": "A股中际旭创放量收涨3.60%且获6G前传试验情绪加持，但合约端已连续5小时断流。继续沿用12:04最后有效4H结构维持56.20移动保护止损，58.50附近分批止盈，严禁在无实时报价时追高加仓。"
+      "note": "现价 56.49 已脱离成本区，4H 放量 2.23x 站上上轨 56.65 强势拉升，但 1D/1W 仍受 MA20（62.72）压制且 1D 留有长上影。建议将止损从 54.80 上移至 55.60（兼顾保本微利与 1.3x ATR14 正常回踩空间），58.50 附近分批止盈，切勿在轨外追高加仓。"
     },
     "user_live_tem_short": {
       "symbol": "TEMUSDT",
       "side": "SHORT",
-      "entry_zone": "64.80-65.80",
-      "decision": "HOLD_STRUCTURAL_STOP",
-      "recommended_stop_loss": 67.3,
+      "entry_price": 65.8,
+      "current_action": "HOLD_WITH_HARD_STOP",
+      "recommended_stop_loss": 67.6,
       "recommended_tp1": 63.2,
       "recommended_tp2": 61.5,
-      "note": "同行 Moderna 高位估值承压对精准医疗板块构成偏空映射；继续坚守4H上轨上方硬止损67.30（4H上轨67.27），等待数据恢复及美盘放量验证66.3–67.0阻力。"
+      "note": "【决策官×风险官复核：不提前平仓，硬止损微扩至 67.60】1H 爆量 2.01x 至 66.23 后未能突破 4H 上轨（67.28），反而在 4H 形成严格长上影且 4H 总量极度缩量（0.173x）、OI 零增长，亦无公司突发利好。遵循周/日/4H 结构纪律不因 1H 杂波提前平仓；依风险官建议将硬止损从 67.35 外扩至 67.60（高出 4H 上轨约 0.32 防插针扫损）。"
     },
     "user_live_unitree_long": {
       "symbol": "UNITREEUSDT",
       "side": "LONG",
-      "entry_zone": "102.80-103.60",
-      "decision": "STAY_FLAT_OR_STRICT_STOP",
-      "recommended_stop_loss": 101.2,
+      "entry_price": 104.0,
+      "current_action": "STRICT_STOP_OR_REDUCE",
+      "recommended_stop_loss": 100.8,
       "recommended_tp1": 106.5,
       "recommended_tp2": 108.0,
-      "note": "光洋股份、华新精科涨停强化A股机器人热度，但合约端12:04前4H已破下轨103.05且已连续5小时无报价。空仓继续观望，若有底仓严守周线EMA10下方101.20，绝不摊平。"
+      "note": "4H 放量 2.25x 实体穿下轨（102.65）并连续收于轨外，短线结构走弱明显，与 A 股机器人板块情绪背离。空仓严禁左侧抄底；若仍有底仓，严守周线 EMA10（101.13）及 1D 下轨（100.33）一线止损 100.80，绝不摊平。"
     }
   },
   "risk_constraints": {
-    "max_leverage_cap": 2.0,
-    "min_sl_rule": "distance >= 1.5 * ATR14 + 0.2% slippage",
-    "blocked_symbols": [
-      "SPCXUSDT",
-      "TEMUSDT",
-      "NVDAUSDT",
-      "XAUUSDT",
-      "ZHONGJIUSDT",
-      "CXMTUSDT",
-      "ANTUSDT",
-      "GOOGLUSDT",
-      "SNDKUSDT",
-      "UNITREEUSDT"
-    ],
-    "data_status": "DATA_DEGRADED"
+    "max_leverage_global": 2.0,
+    "min_sl_atr_mult": 1.5,
+    "slippage_buffer_pct": 0.2,
+    "max_concurrent_symbols": 3,
+    "max_bucket_same_dir": 2,
+    "max_bucket_budget_usdt": 80.0
   },
   "symbols": {
     "SPCXUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -72,14 +63,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.6851,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），强制禁开新仓。Starmind 合作确认与 Jefferies 210美元目标价支撑中期逻辑，待采集恢复及美盘确认4H支撑后再用1H择时。"
+      "rationale": "【风险官红队降级观望】虽周/日/4H均在 MA20 上方，但5日阳阴比仅 0.127 极弱、周线量比 0.176 极度缩量、4H缩量收出严格长上影且 OI -0.42%，叠加美盘开盘前4小时低流动性陷阱与 FCC 复议扰动，易出现诱多扫损，撤单观望等待美盘放量确认。"
     },
     "TEMUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -88,14 +79,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.3447,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），禁止新开仓或加仓。同行 Moderna 估值承压，存量空单按4H结构硬止损67.30持有观察。"
+      "rationale": "1H 虽现 2.01x 爆量但 24h 滚动量比仅 0.493x（<0.5x 流动性偏薄）且 4H 极度缩量（0.173x）并留有严格长上影。存量空单按 67.60 硬止损持有复核，严禁新开或加仓。"
     },
     "NVDAUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -104,30 +95,30 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.8121,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），强制禁开新仓。马斯克澄清无特殊折扣稳住毛利预期且铜强美元回落偏友好，待美盘与采集恢复后观察4H_MA20（前值140.90）。"
+      "rationale": "日线站上 MA20（134.84）但周线仍处 MA20（191.96）下方构成日周冲突，4H 出现严格长上影（142.67）且 24h 量比仅 0.52x 偏清淡，叠加密集 XPU 竞争叙事。静待美盘开盘放量回踩 4H MA20（141.02）后再用 1H 择时。"
     },
     "XAUUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
-      "actual_sl_buffer": null,
+      "risk_light": "YELLOW",
+      "action": "SHORT_ON_REBOUND",
+      "max_leverage": 1.5,
+      "risk_budget_usdt": 35.0,
+      "entry_low": 3632.0,
+      "entry_high": 3652.0,
+      "stop_loss": 3680.0,
+      "tp1": 3575.0,
+      "tp2": 3520.0,
+      "atr14": 11.0502,
+      "min_sl_buffer": 23.8393,
+      "actual_sl_buffer": 28.0,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），强制禁开新仓。DXY 小幅回落至106.345但 US10Y 仍处5.036%高位，静待行情恢复与美盘利率动向。"
+      "rationale": "【风险官联审通过·带警示】周/日/4H 三周期全面受压于 MA20 下方（1W 4072 / 1D 3674 / 4H 3630），4H 显著放量 1.86x 冲高回落收出严格长上影且 OI 增仓 +0.66%、费率 0.0% 无逼空风险，叠加 US10Y 5.036% 与 DXY 106.434 宏观双压。严守反抽 3632–3652 挂单高空不追空，止损 3680（缓冲 28.0 > 23.84），TP1 3575 / TP2 3520；警示伊朗/古巴地缘避险及美联储纪要前急拉风险。"
     },
     "ZHONGJIUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -136,11 +127,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.6744,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），禁止新开仓。中国电信6G前传光模块试验验证叠加A股放量收涨3.60%，存量多单（55.97）维持56.20移动保护止损，58.50附近分批止盈。"
+      "rationale": "4H 放量 2.23x 越过上轨（56.65）短线偏离均线且 1D/1W 仍在 MA20（62.72）下方、1D 留长上影。已有 55.97 多单盈利持有并上移保护止损至 55.60，禁止追高新开仓。"
     },
     "CXMTUSDT": {
       "risk_light": "GRAY",
@@ -152,14 +143,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.0575,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED）且用户平台不可交易此标的，强制禁开新仓。"
+      "rationale": "用户平台不支持 CXMTUSDT 合约交易，尽管本地风控为 GREEN 且 1D 放量破下轨收回，按纪律永久禁开新仓。"
     },
     "ANTUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -168,14 +159,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 1.1434,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），强制禁开新仓。Claude 反欺诈检测代码已撤回，等待行情恢复与美盘消化舆情及解禁供给。"
+      "rationale": "周线处近4周区间顶部（90.5%分位），4H 跌破 MA20（156.36）并收出倒锤子与严格长上影，同时资金费率 -0.037% 偏空拥挤不宜追空、高位亦不宜追多，暂观望等待回踩 150–153 支撑确认。"
     },
     "GOOGLUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -184,14 +175,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.7706,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），强制禁开新仓。个股期权Call占比67.13%偏多且铜强美元回落，待采集恢复及美盘放量再寻4H支撑低吸。"
+      "rationale": "1D 站上 MA20 但 1W 仍在 MA20（316.60）下方构成日周冲突，4H 出现倒锤子与严格长上影，且 24h 量比仅 0.483x（<0.5x，有效预算压缩至 17.5 USDT）。静待美盘流动性回升后再寻低吸机会。"
     },
     "SNDKUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -200,14 +191,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.8304,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），且断流前已触发风控禁开新仓，继续严格观望。"
+      "rationale": "本地风控明确触发 BLOCK_NEW_ENTRIES（存在历史价格/面值断层，周线 MA20/BOLL 已屏蔽待核），严格遵守零绕过红线，禁开新仓。"
     },
     "UNITREEUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "GREEN",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -216,11 +207,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
+      "atr14": 0.7949,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "连续第5小时行情断流（DATA_DEGRADED），强制禁开新仓。光洋股份与华新精科涨停带动板块热度，但合约4H结构未修复，底仓严守101.20，空仓继续观望。"
+      "rationale": "4H 放量 2.25x 实体跌穿下轨（102.65）并连续收于轨外，空头动能仍在释放，严禁左侧接飞刀；同时临近 1D 下轨（100.33）与周线 4 周底部区间（16.6%分位）亦不适合追空，观望等待 4H 止跌收回 103.85。"
     }
   }
 }
