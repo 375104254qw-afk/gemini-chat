@@ -1,25 +1,25 @@
 {
-  "trace_id": "t20261229000501-0ca7a00c4d",
-  "issued_at_utc": "2026-12-29T00:05:45.369213+00:00",
-  "asof_collected_at_sgt": "2026-12-29 08:05:45 SGT",
-  "data_sha256": "5f630ecea481adad",
-  "overall_bias": "震荡修复偏结构性做多（5标的风控升GREEN，CXMT/UNITREE翻UP且拥挤费率清零；TEM空单浮亏可控但获正费率补贴；SNDK维持禁开）",
-  "cloud_market_assessment": "云算力信用维持 GREEN (11分)，最新 FRED (2026-12-24) HY OAS 降至 3.53% (-18 bps)，BIZD 5日 +3.28%，债市环境友好；宏观端美债10Y升至 5.036%、DXY 106.422，铜价逆势走高至 5.4785 (+0.431%)。",
+  "trace_id": "t20261229010200-05c5197d3c",
+  "issued_at_utc": "2026-12-29T01:03:44.614012+00:00",
+  "asof_collected_at_sgt": "2026-12-29 09:03:44 SGT",
+  "data_sha256": "9cb817531a813614",
+  "overall_bias": "早盘震荡修复延续（5标的维持GREEN，UNITREE与CXMT保持1H UP；TEM空单OI突增+2.92%需紧盯67.30硬止损；SNDK维持禁开）",
+  "cloud_market_assessment": "云算力信用维持 GREEN (11分)，HY OAS 3.53% (-18 bps)、BIZD 近5日 +3.28%，债市温度友好；宏观端铜价走强至 5.488 (+0.605%)，美债10Y 5.036%、DXY 106.365 仍压制无息资产。",
   "news_sector_summary": {
-    "lg_innotek_ces2027": "已核实：PR Newswire 与 Korea Herald 确认 LG Innotek 将于 CES 2027 展出约 40 款物理 AI 产品（含人形机器人掌心镜头与机械手），构成机器人板块情绪利好。",
-    "cxmt_1260h_followup": "已核实：移出 1260H 清单发酵，叠加 CXMTUSDT 资金费率从极端 +0.173% 彻底归零至 0.0%，1H 翻 UP；但 2027-12-23 独立联邦采购限制仍在。",
-    "cftc_rumor_check": "未核实/存疑：本地快讯称 CFTC 不再起诉区块链开发者缺乏一手信源佐证，近期真实报道为 CFTC 与多州围绕 Kalshi 预测市场监管权诉讼，不作为交易依据。",
-    "anthropic_identity": "ANTUSDT 锚定 Anthropic（非蚂蚁集团）。此前 -0.0347% 极端负费率已归零，1H 转 SIDE，暂观望。"
+    "china_robot_export_control": "已核实：商务部与海关总署2026年第63号公告于2026-12-29正式生效，但早在11月30日公布时已定价；属出口许可证制度而非全面禁运，主要覆盖高性能四足/轮足（如B2系列）、高扭矩关节及控制软件，多数双足人形整机豁免。",
+    "waymo_pennsylvania_permit": "已核实：宾州交通部(PennDOT)于12月28日批准Waymo在费城及周边四县开展首批75辆全无人驾驶运营（不含高速）；商业收费载客仍需费城停车管理局(PPA)牌照，对GOOGLUSDT构成温和情绪利好。",
+    "cxmt_1260h_followup": "已核实：移出1260H清单利好持续发酵，CXMTUSDT 1H 维持 UP 且费率保持 0.0% 无拥挤，但 2027-12-23 独立联邦采购限制仍在。",
+    "anthropic_identity": "ANTUSDT 锚定 Anthropic（非蚂蚁集团）。费率维持 0.0%，1H SIDE，暂观望。"
   },
   "manual_position_reviews": {
     "manual_zhongji_001": {
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 54.95,
+      "current_price": 55.04,
       "stop_loss": 54.8,
       "action": "HOLD_MANUAL_CAUTIOUS",
-      "rationale": "现价回升至 54.95 重新站回 54.80 止损上方，1D 放量 2.004x 且 OI 转正 (+0.175%)。但 54.80 距离现价仅 0.15（远低于 1.5xATR+0.2%=0.85），防震荡扫损；若再次失守 54.80 严格离场。"
+      "rationale": "现价续升至 55.04，OI 单小时增 +1.06%，叠加中证A500ETF国泰增份 1.56 亿份提供边际承接；但 54.80 距现价仍偏紧 (0.24 < 0.84)，若再次有效失守 54.80 严格离场。"
     },
     "user_live_tem_short": {
       "symbol": "TEMUSDT",
@@ -30,19 +30,19 @@
       "tp1": 63.2,
       "tp2": 61.5,
       "action": "HOLD_SHORT",
-      "rationale": "风控升 GREEN，现价反抽至 65.91 略高于成本区上沿但仍低于 4H 上轨 (67.26) 及硬止损 67.30 (缓冲 1.50 > 0.74)。资金费率升至 +0.02556% 补贴空头，继续守止损持有、不加仓。"
+      "rationale": "现价 65.91，资金费率 +0.02128% 仍补贴空头，但 OI 突增 +2.92% 显示 4H MA20 (65.87) 多空博弈加剧。不加仓，严守硬止损 67.30 (缓冲 1.50 > 0.70)。"
     },
     "user_live_unitree_long": {
       "symbol": "UNITREEUSDT",
       "side": "LONG",
       "entry_zone": "102.80-103.60",
-      "current_price": 104.2,
+      "current_price": 104.29,
       "stop_loss": 101.2,
       "suggested_trail_sl": 102.8,
       "tp1": 106.2,
       "tp2": 108.2,
-      "action": "HOLD_LONG",
-      "rationale": "风控升 GREEN、1H 翻 UP、OI 转正 (+0.087%)、1D 温和放量 1.42x；LG Innotek CES 2027 物理 AI 预告提供催化。止损 101.20 安全，保守者可将止损上移至保本 102.80 (缓冲 1.40 > 0.89)。"
+      "action": "HOLD_LONG_TRAIL_BREAKEVEN",
+      "rationale": "维持 GREEN 与 1H UP，现价 104.29 浮盈；今日生效的中国机器人出口管制早在11月底已定价且双足人形整机大多豁免。建议上移止损至保本 102.80 (缓冲 1.49 > 0.89)，或于 104.70-105.00 先减半仓。"
     }
   },
   "risk_constraints": {
@@ -54,6 +54,23 @@
     "data_status": "DATA_DEGRADED"
   },
   "symbols": {
+    "UNITREEUSDT": {
+      "risk_light": "GREEN",
+      "action": "HOLD_LONG",
+      "max_leverage": 2.0,
+      "risk_budget_usdt": 50.0,
+      "entry_low": 102.8,
+      "entry_high": 103.6,
+      "stop_loss": 101.2,
+      "suggested_trail_sl": 102.8,
+      "tp1": 106.2,
+      "tp2": 108.2,
+      "atr14": 0.4531,
+      "min_sl_buffer": 0.89,
+      "actual_sl_buffer": 1.6,
+      "sl_buffer_pass": true,
+      "rationale": "维持 GREEN 与 1H UP，现价 104.29 稳站 4H MA20 (104.02) 上方；建议上移止损至保本 102.80 锁风险，关注 4H 上轨 104.78 阻力。"
+    },
     "CXMTUSDT": {
       "risk_light": "GREEN",
       "action": "LONG_ON_PULLBACK",
@@ -64,27 +81,11 @@
       "stop_loss": 5.42,
       "tp1": 5.9,
       "tp2": 6.2,
-      "atr14": 0.0575,
-      "min_sl_buffer": 0.1,
+      "atr14": 0.0599,
+      "min_sl_buffer": 0.11,
       "actual_sl_buffer": 0.13,
       "sl_buffer_pass": true,
-      "rationale": "风控升 GREEN、1H 翻 UP、OI +1.71%、1D 放量 3.12x；最关键变化为极端正费率归零 (0.0%)，拥挤风险释放。不追 4H 上轨 (5.70) 外，等回踩 5.55-5.65 接多。"
-    },
-    "UNITREEUSDT": {
-      "risk_light": "GREEN",
-      "action": "HOLD_LONG",
-      "max_leverage": 2.0,
-      "risk_budget_usdt": 50.0,
-      "entry_low": 102.8,
-      "entry_high": 103.6,
-      "stop_loss": 101.2,
-      "tp1": 106.2,
-      "tp2": 108.2,
-      "atr14": 0.4582,
-      "min_sl_buffer": 0.89,
-      "actual_sl_buffer": 1.6,
-      "sl_buffer_pass": true,
-      "rationale": "风控升 GREEN、1H 翻 UP、OI 转正 (+0.087%)，持有多单优势增强；可考虑上移止损至保本 102.80 锁风险。"
+      "rationale": "现价回落至 5.677 贴近理想回踩区，维持 GREEN、1H UP、OI +0.21% 且费率 0.0% 无拥挤。可继续挂 5.55-5.65 回踩低吸（如平台暂不可交易则跳过）。"
     },
     "TEMUSDT": {
       "risk_light": "GREEN",
@@ -96,11 +97,11 @@
       "stop_loss": 67.3,
       "tp1": 63.2,
       "tp2": 61.5,
-      "atr14": 0.4021,
-      "min_sl_buffer": 0.74,
+      "atr14": 0.3756,
+      "min_sl_buffer": 0.7,
       "actual_sl_buffer": 1.5,
       "sl_buffer_pass": true,
-      "rationale": "风控升 GREEN、现价 65.91 转 SIDE 但费率升至 +0.02556% 利于空头持有。严格守硬止损 67.30，不加仓。"
+      "rationale": "OI 单小时突增 +2.92%、费率 +0.02128%，多空在 65.91 博弈加剧；维持现有空单不加仓，严格守 67.30 硬止损。"
     },
     "XAUUSDT": {
       "risk_light": "GREEN",
@@ -112,11 +113,11 @@
       "stop_loss": 3666.0,
       "tp1": 3585.0,
       "tp2": 3555.0,
-      "atr14": 9.7241,
-      "min_sl_buffer": 21.87,
+      "atr14": 9.6856,
+      "min_sl_buffer": 21.81,
       "actual_sl_buffer": 26.0,
       "sl_buffer_pass": true,
-      "rationale": "风控升 GREEN、1H 转 SIDE，OI -0.94%，费率回落至 +0.001166%；仍处日线与 4H MA20 下方，反弹至 3625-3640 试空。"
+      "rationale": "现价 3610.13 仍受日线与 4H MA20 (3632.45) 压制，费率回升至 +0.002974%，反弹至 3625-3640 试空。"
     },
     "NVDAUSDT": {
       "risk_light": "YELLOW",
@@ -128,11 +129,11 @@
       "stop_loss": 146.2,
       "tp1": 139.0,
       "tp2": 137.0,
-      "atr14": 0.9618,
-      "min_sl_buffer": 1.73,
+      "atr14": 0.937,
+      "min_sl_buffer": 1.7,
       "actual_sl_buffer": 2.0,
       "sl_buffer_pass": true,
-      "rationale": "反抽至 142.13 但 OI 仍微降 (-0.27%)，叠加元旦生效的 Blackwell 对华出口禁令预期，靠近 4H 上轨 (143.36) 逢高试空。"
+      "rationale": "现价 142.05，OI 微增 +0.27%，叠加元旦生效的 Blackwell 对华出口禁令，靠近 4H 上轨 (143.36) 逢高试空。"
     },
     "SPCXUSDT": {
       "risk_light": "GREEN",
@@ -144,11 +145,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.8741,
-      "min_sl_buffer": 1.62,
+      "atr14": 0.8367,
+      "min_sl_buffer": 1.56,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "风控升 GREEN，1H 转 SIDE 并站上 4H MA20 (154.84)，空头节奏暂缓，观望方向明朗。"
+      "rationale": "现价 154.80 贴近 4H MA20 (154.84)，1H SIDE、费率 0.0%，暂观望。"
     },
     "GOOGLUSDT": {
       "risk_light": "YELLOW",
@@ -160,11 +161,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.9887,
-      "min_sl_buffer": 2.07,
+      "atr14": 0.958,
+      "min_sl_buffer": 2.02,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "1H 转 SIDE、站上 4H MA20 (290.45)，费率小幅升至 +0.009711%，暂观望。"
+      "rationale": "Waymo 获宾州无安全员测试许可属温和利好，但商业收费仍待 PPA 批复；现价 290.60、1H SIDE、费率 +0.0111%，暂观望。"
     },
     "ANTUSDT": {
       "risk_light": "YELLOW",
@@ -176,11 +177,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.4779,
-      "min_sl_buffer": 2.53,
+      "atr14": 1.4383,
+      "min_sl_buffer": 2.47,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "锚定 Anthropic（非蚂蚁集团）。极端负费率 (-0.0347%) 已归零，1H 转 SIDE，暂观望等待突破确认。"
+      "rationale": "锚定 Anthropic（非蚂蚁集团）。现价 154.75、1H SIDE、费率 0.0%，暂观望。"
     },
     "ZHONGJIUSDT": {
       "risk_light": "YELLOW",
@@ -192,11 +193,11 @@
       "stop_loss": 54.8,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.4963,
-      "min_sl_buffer": 0.85,
+      "atr14": 0.4862,
+      "min_sl_buffer": 0.84,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "现价 54.95 重返 54.80 上方且 1D 放量 2.004x，但止损贴近现价，谨防扫损；暂不新开仓。"
+      "rationale": "现价 55.04 且 OI +1.06%，手动多单暂续持但 54.80 止损偏紧，失守即离场；不新开仓。"
     },
     "SNDKUSDT": {
       "risk_light": "YELLOW",
@@ -208,8 +209,8 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.0278,
-      "min_sl_buffer": 1.72,
+      "atr14": 0.9973,
+      "min_sl_buffer": 1.67,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
       "rationale": "存在历史价格/面值断层待核，硬风控拦截 BLOCK_NEW_ENTRIES，预算 0 USDT。"
