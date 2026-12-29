@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "trace_id": "t20261229030200-9e90089b14",
-  "issued_at_utc": "2026-12-29T03:04:42.062872+00:00",
-  "asof_collected_at_sgt": "2026-12-29 11:04:42 SGT",
-  "data_sha256": "2a9913353febe103",
+  "trace_id": "t20261229040200-ab99226774",
+  "issued_at_utc": "2026-12-29T04:04:14.226938+00:00",
+  "asof_collected_at_sgt": "2026-12-29 12:04:14 SGT",
+  "data_sha256": "b1ce4379b37b546d",
   "data_status": "DATA_DEGRADED",
   "global_risk_regime": {
     "cloud_credit_status": "GREEN",
@@ -13,7 +13,7 @@
     "blocked_new_entry_symbols": [
       "SNDKUSDT"
     ],
-    "macro_summary": "美债10Y稳于5.036%、DXY走强至106.395、铜价升至5.4855(+1.68% 1d)；云信用GREEN(11分，HY OAS 3.53%)稳定；QQQ有效PCR 1.414看跌极端需防反抽，SPY 0.924中性。独立核查纠正两条本地摘要偏差：(1)TrendForce原文为腾讯因英伟达芯片受限而加码采购国产燧原(Enflame)AI芯片至2028年，对NVDA属国产替代利空而非利好；(2)美国国防部联邦公报(DOD-2026-OS-2740)将CXMT移出1260H涉军名单（非商务部实体清单）且保留补充依据重新列入权。本批次TEMUSDT恢复GREEN解禁，ZHONGJIUSDT缩仓拉升至58.01逼近TP1，UNITREEUSDT反抽103.79提供绝佳离场窗口。"
+    "macro_summary": "美债10Y稳于5.036%、DXY续涨至106.459、铜价5.488(+1.72% 1d)；云信用GREEN(11分)无信用紧缩；QQQ有效PCR 1.414看跌极端。12:00 SGT 4h K线收线触发关键技术信号：UNITREEUSDT 4h放量7.51x实体跌破下轨103.05与MA20(103.96)报102.88；ZHONGJIUSDT 4h放量10.73x实体越上轨报57.69；CXMTUSDT 4h放量9.89x冲高回落且1h OI暴降-7.52%显现利好兑现派发；ANTUSDT解除4h长上影恢复GREEN。维持高空占优、绝不追高、严控2x杠杆上限。"
   },
   "manual_positions_review": [
     {
@@ -21,14 +21,14 @@
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 58.01,
-      "decision": "TAKE_PARTIAL_PROFIT_AND_TRAIL",
+      "current_price": 57.69,
+      "decision": "HOLD_REMAINING_TRAIL_SL",
       "recommended_stop_loss": 56.2,
       "take_profit_targets": [
         58.5,
         63.0
       ],
-      "rationale": "CPO板块早盘再度拉升（中际旭创、天孚通信涨超5%），驱动合约1h切入UP、现价58.01（浮盈+3.64%），已逼近TP1(58.50)。但关键背离在于1h OI骤降-6.67%，表明拉升主要由空头回补与多头获利了结驱动，且日线仍带长上影压制。建议在58.0-58.5先兑现50%仓位，剩余仓位将止损上移至56.20（锁定净盈利，距现价缓冲1.81>=1.24最低要求），严禁追高加仓。"
+      "rationale": "4h放量10.73x实体站上上轨56.27（现价57.69，较55.97成本浮盈+3.07%），但1h OI续降-0.85%且偏离4h MA20(54.68)较大、日线留有长上影。维持上轮分批止盈策略：58.0-58.5减半仓兑现后，余仓紧盯56.20移动止损（紧贴4h上轨56.27，距现价缓冲1.49>=1.25最低要求并锁定盈利），严禁追高开新多。"
     },
     {
       "position_id": "user_live_unitree_long",
@@ -38,13 +38,13 @@
         102.8,
         103.6
       ],
-      "current_price": 103.79,
-      "decision": "EXIT_ON_REBOUND_NOW",
-      "recommended_stop_loss": 102.3,
+      "current_price": 102.88,
+      "decision": "EXIT_OR_REDUCE_NO_BUY",
+      "recommended_stop_loss": 101.2,
       "take_profit_targets": [
-        104.2
+        103.5
       ],
-      "rationale": "上轮急跌102.23后1h暴力反抽+2.10xATR至103.79，正好回到4h MA20(104.02)下方与你的开仓成本区上方，构成极佳离场窗口。反抽伴随OI降-0.55%（空头平仓反弹）且资金费率飙升至+0.0427%（多头极度拥挤付息），叠加工信/商务部63号出口管制今日生效压制。若此前未被保本扫出、仍持有多单，建议借当前103.79-104.20直接平仓或大幅减仓落袋；若留底仓则硬止损提至102.30（缓冲1.49>=1.33）。"
+      "rationale": "11:04反抽103.79未能站稳，12:00 4h收线放量7.51x实体跌破下轨103.05及MA20(103.96)至102.88，1h OI续降-1.16%而资金费率仍高达+0.0240%（多头继续付息）。若上轮未在103.8离场，现价附近应借反抽103.1-103.5果断减仓/清仓，绝对底线硬止损101.20（贴近周线EMA10 101.13，距现价缓冲1.68>=1.40），严禁抄底补仓。"
     },
     {
       "position_id": "user_live_tem_short",
@@ -54,14 +54,14 @@
         64.8,
         65.8
       ],
-      "current_price": 65.95,
+      "current_price": 66.28,
       "decision": "HOLD_SHORT",
       "recommended_stop_loss": 67.3,
       "take_profit_targets": [
         63.2,
         61.5
       ],
-      "rationale": "1h OI数据恢复（-0.375%），独立风险官已将TEMUSDT由GRAY恢复为GREEN（ALLOW，预算50 USDT），资金费率回落至0%。已有空单继续持有，严守67.30硬止损（略高于4h上轨67.26，距现价缓冲1.35>=0.68），目标维持63.2/61.5。"
+      "rationale": "现价缩量(0.75x)缓涨至66.28但1h OI降-0.895%、费率0%，属空头回补而非放量突破；风控维持GREEN。存量空单继续持有并严守67.30硬止损（略高于4h上轨67.27，距现价缓冲1.02>=0.70），目标63.2/61.5。"
     }
   ],
   "symbols": {
@@ -72,9 +72,9 @@
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 155.22,
-      "atr14": 0.8007,
-      "min_sl_buffer": 1.52,
+      "current_price": 155.75,
+      "atr14": 0.7937,
+      "min_sl_buffer": 1.5,
       "entry_zone": null,
       "stop_loss": null,
       "take_profit_1": null,
@@ -82,7 +82,7 @@
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "1h维持SIDE贴近4h MA20(154.84)，OI微降-0.03%、费率0%，缺乏明确催化与盈亏比，保持观望。"
+      "rationale": "德州博卡奇卡州立公园售地仍处尽调公示阶段且遭当选州长反对，Starlink 2028移动服务属旧远期规划；4h缩量(0.69x)接近上轨156.75，缺乏新催化，维持观望。"
     },
     "TEMUSDT": {
       "action": "SHORT_ON_REBOUND",
@@ -91,12 +91,12 @@
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 65.95,
-      "atr14": 0.3641,
-      "min_sl_buffer": 0.68,
+      "current_price": 66.28,
+      "atr14": 0.3716,
+      "min_sl_buffer": 0.7,
       "entry_zone": [
-        65.8,
-        66.4
+        66.0,
+        66.5
       ],
       "stop_loss": 67.3,
       "take_profit_1": 63.2,
@@ -104,7 +104,7 @@
       "max_leverage": 1.5,
       "risk_budget_usdt": 50.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "1h OI恢复(-0.375%)，评级由GRAY恢复GREEN，周线长上影压制叠加密集4h上轨67.26压力；存量空单持有，新仓可于65.8-66.4轻仓逢高空，止损67.30（距66.40缓冲0.90>=0.68）。"
+      "rationale": "缩量缓涨至66.28伴随1h OI降-0.895%、费率0%，受4h上轨67.27及周线严格长上影压制；存量空单持有，新仓可于66.0-66.5轻仓高空，止损67.30（距66.50缓冲0.80>=0.70）。"
     },
     "NVDAUSDT": {
       "action": "SHORT_ON_REBOUND",
@@ -113,9 +113,9 @@
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 142.47,
-      "atr14": 0.9228,
-      "min_sl_buffer": 1.68,
+      "current_price": 142.64,
+      "atr14": 0.8996,
+      "min_sl_buffer": 1.64,
       "entry_zone": [
         143.0,
         144.2
@@ -126,7 +126,7 @@
       "max_leverage": 1.5,
       "risk_budget_usdt": 35.0,
       "effective_risk_budget_cap_usdt": 35.0,
-      "rationale": "一手核查TrendForce确认腾讯因英伟达渠道收窄而加码采购国产燧原(Enflame)AI芯片至2028年，叠加美对华AI芯片管制法案将于2027年1月1日自动生效及5.036%美债压制；4h上轨143.36阻力明显，反弹143.0-144.2逢高空，止损146.2（距144.2缓冲2.00>=1.68），严守日周冲突35 USDT预算。"
+      "rationale": "美对华AI芯片法案自动生效在即、TrendForce确认腾讯转向国产燧原替代，叠加美债5.036%压制与4h上轨143.59阻力；反弹143.0-144.2逢高空，止损146.2（距144.2缓冲2.00>=1.64），严守35 USDT预算。"
     },
     "XAUUSDT": {
       "action": "SHORT_ON_REBOUND",
@@ -135,9 +135,9 @@
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 3617.93,
-      "atr14": 10.4946,
-      "min_sl_buffer": 23.03,
+      "current_price": 3615.8,
+      "atr14": 10.7934,
+      "min_sl_buffer": 23.48,
       "entry_zone": [
         3625.0,
         3640.0
@@ -148,18 +148,18 @@
       "max_leverage": 1.5,
       "risk_budget_usdt": 50.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "美债10Y稳于5.036%且DXY升至106.395持续压制无息黄金，价格承压于4h MA20(3632.45)与1d MA20(3673.89)下方且1h OI降-0.33%；反弹至3625-3640逢高试空，止损3666（距3640缓冲26.0>=23.03）。"
+      "rationale": "DXY续强至106.46与美债5.036%双杀压制黄金，4h显著放量(2.65x)留双影仍承压于4h MA20(3630.90)下方且OI降-0.41%；反弹3625-3640逢高试空，止损3666（距3640缓冲26.0>=23.48）。"
     },
     "ZHONGJIUSDT": {
-      "action": "TAKE_PARTIAL_PROFIT_AND_TRAIL",
-      "direction": "LONG_EXISTING_REDUCE",
+      "action": "HOLD_REMAINING_TRAIL_SL",
+      "direction": "LONG_EXISTING_ONLY",
       "risk_level": "YELLOW",
       "symbol_status": "OK",
       "entry_action": "ALLOW",
-      "exit_action": "TAKE_PARTIAL_PROFIT",
-      "current_price": 58.01,
-      "atr14": 0.745,
-      "min_sl_buffer": 1.24,
+      "exit_action": "TRAIL_STOP",
+      "current_price": 57.69,
+      "atr14": 0.751,
+      "min_sl_buffer": 1.25,
       "entry_zone": null,
       "stop_loss": 56.2,
       "take_profit_1": 58.5,
@@ -167,7 +167,7 @@
       "max_leverage": 1.5,
       "risk_budget_usdt": 0.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "CPO板块走强推升合约1h转UP至58.01，但1h OI暴降-6.67%显现空头回补与获利了结背离；存量多单(55.97)在58.0-58.5分批止盈半仓、余仓止损上移至56.20（距现价缓冲1.81>=1.24且锁定盈利），严禁追高开新多。"
+      "rationale": "4h放量10.73x站上上轨56.27但偏离MA20(54.68)过远且1h OI续降-0.85%、日线长上影压制；存量多单分批止盈后余仓紧守56.20移动止损（缓冲1.49>=1.25），严禁追高新多。"
     },
     "CXMTUSDT": {
       "action": "WAIT",
@@ -176,9 +176,9 @@
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 5.533,
-      "atr14": 0.0716,
-      "min_sl_buffer": 0.12,
+      "current_price": 5.558,
+      "atr14": 0.0687,
+      "min_sl_buffer": 0.11,
       "entry_zone": null,
       "stop_loss": null,
       "take_profit_1": null,
@@ -186,18 +186,18 @@
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "美国防部联邦公报正式将CXMT移出1260H涉军名单（保留补充依据重新列入权），但盘面利好兑现后1h OI反降-3.21%且资金费率飙升至+0.0307%，叠加平台不可交易约束，保持观望。"
+      "rationale": "核实子公司长鑫芯聚入股云栖极耀属实，叠加上轮1260H移除发酵，但4h放量9.89x冲高回落(越上轨收回)且1h OI暴降-7.52%、费率+0.0277%呈典型利好兑现派发，且平台不可交易，保持观望。"
     },
     "ANTUSDT": {
       "action": "WAIT",
       "direction": "NONE",
-      "risk_level": "YELLOW",
+      "risk_level": "GREEN",
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 154.97,
-      "atr14": 1.3896,
-      "min_sl_buffer": 2.4,
+      "current_price": 155.41,
+      "atr14": 1.3469,
+      "min_sl_buffer": 2.33,
       "entry_zone": null,
       "stop_loss": null,
       "take_profit_1": null,
@@ -205,7 +205,7 @@
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "锚定Anthropic（非蚂蚁集团）。4h宽上影压制且现价位于4h MA20(156.60)下方，OI微降-0.18%、费率微负，继续观望。"
+      "rationale": "锚定Anthropic（非蚂蚁集团）。4h长上影解除后评级恢复GREEN，但现价155.41仍处4h MA20(156.48)下方且OI微降-0.23%、费率微负，维持观望。"
     },
     "GOOGLUSDT": {
       "action": "WAIT",
@@ -214,9 +214,9 @@
       "symbol_status": "OK",
       "entry_action": "ALLOW",
       "exit_action": "HOLD",
-      "current_price": 290.66,
-      "atr14": 0.9128,
-      "min_sl_buffer": 1.96,
+      "current_price": 290.75,
+      "atr14": 0.8829,
+      "min_sl_buffer": 1.91,
       "entry_zone": null,
       "stop_loss": null,
       "take_profit_1": null,
@@ -224,7 +224,7 @@
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "effective_risk_budget_cap_usdt": 35.0,
-      "rationale": "1h SIDE贴合4h MA20(290.45)，资金费率+0.0106%偏高且日周冲突降预算，暂观望。"
+      "rationale": "1h SIDE贴合4h MA20(290.46)，资金费率升至+0.0120%偏拥挤且日周冲突降预算，保持观望。"
     },
     "SNDKUSDT": {
       "action": "BLOCK_NEW_ENTRIES",
@@ -233,9 +233,9 @@
       "symbol_status": "OK",
       "entry_action": "BLOCK_NEW_ENTRIES",
       "exit_action": "HOLD",
-      "current_price": 88.41,
-      "atr14": 0.9807,
-      "min_sl_buffer": 1.65,
+      "current_price": 88.67,
+      "atr14": 0.9536,
+      "min_sl_buffer": 1.61,
       "entry_zone": null,
       "stop_loss": null,
       "take_profit_1": null,
@@ -246,23 +246,23 @@
       "rationale": "历史价格/面值断层待核实，严格维持BLOCK_NEW_ENTRIES，预算0 USDT、杠杆0x。"
     },
     "UNITREEUSDT": {
-      "action": "EXIT_ON_REBOUND_NOW",
+      "action": "EXIT_OR_REDUCE_NO_BUY",
       "direction": "LONG_EXISTING_EXIT",
       "risk_level": "GREEN",
       "symbol_status": "OK",
       "entry_action": "ALLOW",
-      "exit_action": "EXIT_ON_REBOUND",
-      "current_price": 103.79,
-      "atr14": 0.7439,
-      "min_sl_buffer": 1.33,
+      "exit_action": "EXIT_OR_REDUCE",
+      "current_price": 102.88,
+      "atr14": 0.7922,
+      "min_sl_buffer": 1.4,
       "entry_zone": null,
-      "stop_loss": 102.3,
-      "take_profit_1": 104.2,
+      "stop_loss": 101.2,
+      "take_profit_1": 103.5,
       "take_profit_2": null,
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "effective_risk_budget_cap_usdt": 50.0,
-      "rationale": "1h反抽+2.10xATR至103.79回到成本区上方，但OI降-0.55%且资金费率飙升至+0.0427%显示多头拥挤，叠加63号出口管制今日生效；建议存量多单借103.79-104.20直接离场落袋，不新开多单，若留仓硬止损提至102.30（缓冲1.49>=1.33）。"
+      "rationale": "4h收线放量7.51x实体跌破下轨103.05与MA20(103.96)报102.88，1h OI续降-1.16%且费率仍高达+0.0240%；严禁新开多单抄底，存量多单借反抽103.1-103.5减仓/清仓，绝对防守止损101.20（缓冲1.68>=1.40）。"
     }
   }
 }
