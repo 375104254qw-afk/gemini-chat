@@ -1,19 +1,19 @@
 {
   "schema_version": "quant_bridge_v1",
-  "trace_id": "t20261229130200-e6a08cae66",
-  "collected_at_utc": "2026-12-29T13:04:47.708856+00:00",
-  "collected_at_sgt": "2026-12-29 21:04:47 SGT",
+  "trace_id": "t20261229140200-2517453b95",
+  "collected_at_utc": "2026-12-29T14:03:59.367988+00:00",
+  "collected_at_sgt": "2026-12-29 22:03:59 SGT",
   "data_status": "DATA_DEGRADED",
   "macro": {
     "copper": {
       "name": "铜价(COMEX)",
       "ticker": "HG=F",
       "unit": "USD/lb",
-      "price": 5.4785,
+      "price": 5.481,
       "prev_close": 5.395,
-      "chg_1d_pct": 1.548,
-      "chg_5d_pct": 1.154,
-      "asof_utc": "2026-12-29T12:52:24+00:00",
+      "chg_1d_pct": 1.594,
+      "chg_5d_pct": 1.2,
+      "asof_utc": "2026-12-29T13:52:30+00:00",
       "status": "OK",
       "source": "YahooFinance"
     },
@@ -21,11 +21,11 @@
       "name": "美债10Y收益率",
       "ticker": "^TNX",
       "unit": "%",
-      "price": 5.036,
-      "prev_close": 5.028,
-      "chg_1d_pct": 0.159,
-      "chg_5d_pct": 1.145,
-      "asof_utc": "2026-12-28T19:59:53+00:00",
+      "price": 5.064,
+      "prev_close": 5.036,
+      "chg_1d_pct": 0.556,
+      "chg_5d_pct": 1.078,
+      "asof_utc": "2026-12-29T13:47:33+00:00",
       "status": "OK",
       "source": "YahooFinance"
     },
@@ -33,11 +33,11 @@
       "name": "美元指数(DXY)",
       "ticker": "DX-Y.NYB",
       "unit": "pt",
-      "price": 106.44,
+      "price": 106.401,
       "prev_close": 106.4,
-      "chg_1d_pct": 0.038,
-      "chg_5d_pct": 0.264,
-      "asof_utc": "2026-12-29T12:52:30+00:00",
+      "chg_1d_pct": 0.001,
+      "chg_5d_pct": 0.227,
+      "asof_utc": "2026-12-29T13:52:32+00:00",
       "status": "OK",
       "source": "YahooFinance"
     }
@@ -170,25 +170,25 @@
     }
   },
   "sector_pulse": {
-    "takeaway": "高利率与强美元环境下，AI硬需求与美债韧性对冲估值压力，市场呈现结构性分化。",
+    "takeaway": "高利率与强美元环境下，AI硬需求与供应链优化驱动科技板块结构性分化，无息资产短期承压。",
     "bullish": [
-      "光通信与AI算力：中际旭创等领军企业凭借技术优势及全球算力需求爆发，在强美元背景下逆势拓展市场份额。",
-      "铜与基建板块：铜价在美元走强时逆势上涨，印证AI电网及工业硬需求韧性，有效排除衰退式崩盘风险。",
-      "美国本土资本：2026年美本土基金募资创新高，资金持续向科技与医疗倾斜，强化市场长期韧性。"
+      "光通信与存储芯片：受益于6G技术突破及长鑫存储移出实体清单，供应链韧性增强且出口限制缓解。",
+      "人形机器人与AI应用：头部企业中标及办公套件升级，推动智能制造与办公场景的规模化落地。",
+      "黄金与新兴市场：受印度零售需求及美古贸易举措支撑，资金回流为资产价格提供底部支撑。"
     ],
     "bearish": [
-      "黄金与无息资产：高美债收益率与强美元形成双杀效应，导致黄金等无息资产在反弹中易受估值压制。",
-      "生物科技板块：Moderna等企业在短期股价回调中面临现金流转化挑战，需平衡研发进度与资金效率。",
-      "半导体供应链：Coherent等公司盈利虽增但现金流转化不足，且面临芯片走私监管带来的供应链不确定性。"
+      "高估值成长股：美债收益率逼近5%红线压制估值，无息资产面临高贴现率带来的定价压力。",
+      "医药与电信板块：Moderna等领军企业短期面临估值调整，Liberty Global股权交易细节待进一步落地。"
     ],
     "mixed": [
-      "科技与出口导向：纳指期货在地缘政策提振下反弹，但需关注美古贸易举措及芯片出口管制对供应链的长期影响。",
-      "电信与区域市场：Liberty Global股权出售优化资产结构，同时亚洲货币企稳，为区域资本流动提供支撑。",
-      "政策与数据治理：Anthropic优化隐私模块及政府规则调整，虽强化数据安全但具体数据规模尚待进一步验证。"
+      "AI与半导体生态：尽管AI芯片出口政策存在潜在分歧，但长期合作框架确立，行业在挑战中寻求新平衡。"
     ],
     "source": "qwen_local"
   },
-  "high_changes": [],
+  "high_changes": [
+    "XAUUSDT 独立风险官评级变化：YELLOW → GRAY",
+    "⭐ 重点关注 ZHONGJIUSDT 新关联消息 [T2|Asia_HardTech]：中国电信近日完成全球首次面向6G的每秒50Gb前传光模块试验，标志着光通信技术在向6G演进中取得关键突破。该试验验证了高速光模块在复杂网络环境下的传输性能，为未"
+  ],
   "manual_positions": [
     {
       "id": "manual_zhongji_001",
@@ -204,10 +204,10 @@
   ],
   "symbols": {
     "SPCXUSDT": {
-      "close": 154.5,
+      "close": 154.43,
       "trend_1h": "SIDE",
-      "atr14": 0.6346683022848069,
-      "oi_pct": -0.462125386488077,
+      "atr14": 0.62493828086388,
+      "oi_pct": 0.06304183183338807,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -221,7 +221,7 @@
           "body_pct": -0.28,
           "upper_wick_ratio": 0.273,
           "lower_wick_ratio": 0.647,
-          "projected_vol_ratio": 0.283,
+          "projected_vol_ratio": 0.292,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -240,7 +240,7 @@
           "body_pct": -0.24,
           "upper_wick_ratio": 0.336,
           "lower_wick_ratio": 0.635,
-          "projected_vol_ratio": 0.213,
+          "projected_vol_ratio": 0.211,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -259,7 +259,7 @@
           "body_pct": -0.83,
           "upper_wick_ratio": 0.207,
           "lower_wick_ratio": 0.03,
-          "projected_vol_ratio": 1.05,
+          "projected_vol_ratio": 1.061,
           "macd_hist_state": null,
           "flags": [
             "MA20下",
@@ -273,7 +273,7 @@
         "up_down_vol_ratio_5d": 0.127,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.705,
+        "rolling_24h_vol_ratio": 0.673,
         "recent_candles": [
           {
             "date": "12-24",
@@ -340,10 +340,10 @@
             "open": 154.88,
             "high": 156.0,
             "low": 154.12,
-            "close": 154.61,
-            "chg_pct": -0.17,
-            "vol_ratio": 0.28,
-            "lower_wick_pct": 26.1,
+            "close": 154.48,
+            "chg_pct": -0.26,
+            "vol_ratio": 0.29,
+            "lower_wick_pct": 19.1,
             "upper_wick_pct": 59.6,
             "is_open": true
           }
@@ -367,9 +367,9 @@
       }
     },
     "TEMUSDT": {
-      "close": 66.04,
-      "trend_1h": "UP",
-      "atr14": 0.32948894286466907,
+      "close": 66.01,
+      "trend_1h": "SIDE",
+      "atr14": 0.3295563415117345,
       "oi_pct": 0.40596981581257907,
       "funding_pct": 0.0,
       "mtf": {
@@ -384,7 +384,7 @@
           "body_pct": -0.53,
           "upper_wick_ratio": 0.302,
           "lower_wick_ratio": 0.587,
-          "projected_vol_ratio": 0.299,
+          "projected_vol_ratio": 0.284,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -403,7 +403,7 @@
           "body_pct": -3.16,
           "upper_wick_ratio": 0.571,
           "lower_wick_ratio": 0.177,
-          "projected_vol_ratio": 0.416,
+          "projected_vol_ratio": 0.407,
           "macd_hist_state": null,
           "flags": [
             "严格长上影"
@@ -420,7 +420,7 @@
           "body_pct": -0.33,
           "upper_wick_ratio": 0.675,
           "lower_wick_ratio": 0.05,
-          "projected_vol_ratio": 0.378,
+          "projected_vol_ratio": 0.288,
           "macd_hist_state": null,
           "flags": [
             "严格长上影",
@@ -437,14 +437,14 @@
         "w_low_4w": 53.12,
         "w_range_pos_4w": 0.6515,
         "w_trend_state": "RANGE_BOTTOM",
-        "w_vol_ratio_vs_4w": 0.435
+        "w_vol_ratio_vs_4w": 0.425
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.425,
         "up_down_vol_ratio_5d": 0.022,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.467,
+        "rolling_24h_vol_ratio": 0.464,
         "recent_candles": [
           {
             "date": "12-24",
@@ -511,11 +511,11 @@
             "open": 65.93,
             "high": 66.86,
             "low": 65.6,
-            "close": 66.04,
-            "chg_pct": 0.17,
-            "vol_ratio": 0.3,
+            "close": 66.01,
+            "chg_pct": 0.12,
+            "vol_ratio": 0.28,
             "lower_wick_pct": 26.2,
-            "upper_wick_pct": 65.1,
+            "upper_wick_pct": 67.5,
             "is_open": true
           }
         ],
@@ -539,11 +539,11 @@
       }
     },
     "NVDAUSDT": {
-      "close": 142.11,
+      "close": 142.17,
       "trend_1h": "UP",
-      "atr14": 0.7833939712403637,
-      "oi_pct": 0.2666153504179425,
-      "funding_pct": 0.0,
+      "atr14": 0.7798072820780206,
+      "oi_pct": 0.24521396718650834,
+      "funding_pct": 0.001373,
       "mtf": {
         "1d": {
           "close": 142.13,
@@ -556,7 +556,7 @@
           "body_pct": 0.04,
           "upper_wick_ratio": 0.075,
           "lower_wick_ratio": 0.917,
-          "projected_vol_ratio": 0.271,
+          "projected_vol_ratio": 0.276,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -574,7 +574,7 @@
           "body_pct": 0.99,
           "upper_wick_ratio": 0.317,
           "lower_wick_ratio": 0.581,
-          "projected_vol_ratio": 0.994,
+          "projected_vol_ratio": 0.985,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -593,7 +593,7 @@
           "body_pct": -0.79,
           "upper_wick_ratio": 0.358,
           "lower_wick_ratio": 0.0,
-          "projected_vol_ratio": 1.023,
+          "projected_vol_ratio": 1.058,
           "macd_hist_state": null,
           "flags": [
             "宽上影",
@@ -607,7 +607,7 @@
         "up_down_vol_ratio_5d": 1.384,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.509,
+        "rolling_24h_vol_ratio": 0.481,
         "recent_candles": [
           {
             "date": "12-24",
@@ -674,11 +674,11 @@
             "open": 142.12,
             "high": 143.3,
             "low": 141.28,
-            "close": 142.23,
-            "chg_pct": 0.08,
-            "vol_ratio": 0.27,
+            "close": 142.27,
+            "chg_pct": 0.11,
+            "vol_ratio": 0.28,
             "lower_wick_pct": 41.6,
-            "upper_wick_pct": 53.0,
+            "upper_wick_pct": 51.0,
             "is_open": true
           }
         ],
@@ -689,8 +689,8 @@
         "symbol_status": "OK",
         "max_leverage": 2.0,
         "risk_budget_usdt": 50.0,
-        "position_multiplier": 0.7,
-        "effective_risk_budget_usdt": 35.0,
+        "position_multiplier": 0.35,
+        "effective_risk_budget_usdt": 17.5,
         "strategy_track": "TRACK_A_PULLBACK",
         "entry_action": "ALLOW",
         "exit_action": "HOLD",
@@ -702,172 +702,11 @@
         ]
       }
     },
-    "XAUUSDT": {
-      "close": 3595.97,
-      "trend_1h": "DOWN",
-      "atr14": 11.441185297188278,
-      "oi_pct": 1.205508789367249,
-      "funding_pct": 0.007049,
-      "mtf": {
-        "1d": {
-          "close": 3609.38,
-          "ma20": 3673.8925,
-          "boll_mid": 3673.8925,
-          "boll_upper": 3777.217461335584,
-          "boll_lower": 3570.5675386644157,
-          "volume_ratio": 0.975,
-          "volume_state": "平量(0.8-1.2x)",
-          "body_pct": -0.52,
-          "upper_wick_ratio": 0.339,
-          "lower_wick_ratio": 0.354,
-          "projected_vol_ratio": 0.989,
-          "macd_hist_state": null,
-          "flags": [
-            "双影",
-            "MA20下"
-          ]
-        },
-        "1w": {
-          "close": 3628.11,
-          "ma20": 4072.1594999999998,
-          "boll_mid": 4072.1594999999998,
-          "boll_upper": 4683.571761554345,
-          "boll_lower": 3460.7472384456537,
-          "volume_ratio": 0.628,
-          "volume_state": "缩量(0.4-0.8x)",
-          "body_pct": -1.4,
-          "upper_wick_ratio": 0.131,
-          "lower_wick_ratio": 0.445,
-          "projected_vol_ratio": 0.902,
-          "macd_hist_state": null,
-          "flags": [
-            "MA20下"
-          ]
-        },
-        "4h": {
-          "close": 3596.26,
-          "ma20": 3627.146,
-          "boll_mid": 3627.146,
-          "boll_upper": 3671.9964935981757,
-          "boll_lower": 3582.2955064018247,
-          "volume_ratio": 2.931,
-          "volume_state": "显著放量(>=1.5x)",
-          "body_pct": -0.6,
-          "upper_wick_ratio": 0.312,
-          "lower_wick_ratio": 0.132,
-          "projected_vol_ratio": 1.534,
-          "macd_hist_state": null,
-          "flags": [
-            "宽上影",
-            "MA20下"
-          ]
-        }
-      },
-      "weekly_fallback": null,
-      "swing_volume_profile": {
-        "vol_5d_vs_20d": 0.453,
-        "up_down_vol_ratio_5d": 0.96,
-        "vol_trend_3d": "EXPANDING",
-        "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.906,
-        "recent_candles": [
-          {
-            "date": "12-24",
-            "open": 3623.46,
-            "high": 3668.5,
-            "low": 3613.3,
-            "close": 3642.24,
-            "chg_pct": 0.52,
-            "vol_ratio": 0.81,
-            "lower_wick_pct": 18.4,
-            "upper_wick_pct": 47.6,
-            "is_open": false
-          },
-          {
-            "date": "12-25",
-            "open": 3642.24,
-            "high": 3647.37,
-            "low": 3640.56,
-            "close": 3645.0,
-            "chg_pct": 0.08,
-            "vol_ratio": 0.08,
-            "lower_wick_pct": 24.7,
-            "upper_wick_pct": 34.8,
-            "is_open": false
-          },
-          {
-            "date": "12-26",
-            "open": 3644.99,
-            "high": 3646.8,
-            "low": 3643.9,
-            "close": 3646.8,
-            "chg_pct": 0.05,
-            "vol_ratio": 0.03,
-            "lower_wick_pct": 37.6,
-            "upper_wick_pct": 0.0,
-            "is_open": false
-          },
-          {
-            "date": "12-27",
-            "open": 3646.79,
-            "high": 3666.0,
-            "low": 3628.1,
-            "close": 3628.11,
-            "chg_pct": -0.51,
-            "vol_ratio": 0.14,
-            "lower_wick_pct": 0.0,
-            "upper_wick_pct": 50.7,
-            "is_open": false
-          },
-          {
-            "date": "12-28",
-            "open": 3628.12,
-            "high": 3648.8,
-            "low": 3587.77,
-            "close": 3609.38,
-            "chg_pct": -0.52,
-            "vol_ratio": 0.97,
-            "lower_wick_pct": 35.4,
-            "upper_wick_pct": 33.9,
-            "is_open": false
-          },
-          {
-            "date": "12-29",
-            "open": 3609.38,
-            "high": 3630.18,
-            "low": 3591.11,
-            "close": 3594.22,
-            "chg_pct": -0.42,
-            "vol_ratio": 0.99,
-            "lower_wick_pct": 8.0,
-            "upper_wick_pct": 53.2,
-            "is_open": true
-          }
-        ],
-        "vp_signals": []
-      },
-      "risk": {
-        "rating": "YELLOW",
-        "symbol_status": "OK",
-        "max_leverage": 2.0,
-        "risk_budget_usdt": 50.0,
-        "position_multiplier": 1.0,
-        "effective_risk_budget_usdt": 50.0,
-        "strategy_track": "TRACK_A_PULLBACK",
-        "entry_action": "ALLOW",
-        "exit_action": "HOLD",
-        "block_new_shorts": false,
-        "warnings": [
-          "4h出现长上影反证信号",
-          "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
-        ]
-      }
-    },
     "ZHONGJIUSDT": {
-      "close": 56.38,
+      "close": 56.32,
       "trend_1h": "UP",
-      "atr14": 0.591552564861563,
-      "oi_pct": -0.17999766565737207,
+      "atr14": 0.5732883001464725,
+      "oi_pct": 0.09851341338158459,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -881,7 +720,7 @@
           "body_pct": 0.49,
           "upper_wick_ratio": 0.516,
           "lower_wick_ratio": 0.41,
-          "projected_vol_ratio": 3.033,
+          "projected_vol_ratio": 2.837,
           "macd_hist_state": null,
           "flags": [
             "严格长上影",
@@ -902,7 +741,7 @@
           "body_pct": -21.22,
           "upper_wick_ratio": 0.05,
           "lower_wick_ratio": 0.081,
-          "projected_vol_ratio": 3.094,
+          "projected_vol_ratio": 3.023,
           "macd_hist_state": null,
           "flags": [
             "MA20下"
@@ -919,7 +758,7 @@
           "body_pct": -1.19,
           "upper_wick_ratio": 0.29,
           "lower_wick_ratio": 0.03,
-          "projected_vol_ratio": 0.225,
+          "projected_vol_ratio": 0.232,
           "macd_hist_state": null,
           "flags": [
             "越上轨收回",
@@ -935,7 +774,7 @@
         "up_down_vol_ratio_5d": 0.872,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 1.895,
+        "rolling_24h_vol_ratio": 1.839,
         "recent_candles": [
           {
             "date": "12-24",
@@ -1002,11 +841,11 @@
             "open": 54.96,
             "high": 58.69,
             "low": 54.75,
-            "close": 56.4,
-            "chg_pct": 2.62,
-            "vol_ratio": 3.03,
+            "close": 56.32,
+            "chg_pct": 2.47,
+            "vol_ratio": 2.84,
             "lower_wick_pct": 5.3,
-            "upper_wick_pct": 58.1,
+            "upper_wick_pct": 60.2,
             "is_open": true
           }
         ],
@@ -1019,11 +858,11 @@
       "risk": {
         "rating": "YELLOW",
         "symbol_status": "OK",
-        "max_leverage": 2.0,
-        "risk_budget_usdt": 50.0,
+        "max_leverage": 1.0,
+        "risk_budget_usdt": 25.0,
         "position_multiplier": 1.0,
-        "effective_risk_budget_usdt": 50.0,
-        "strategy_track": "TRACK_A_PULLBACK",
+        "effective_risk_budget_usdt": 25.0,
+        "strategy_track": "TRACK_B_CATALYST_PROBE",
         "entry_action": "ALLOW",
         "exit_action": "HOLD",
         "block_new_shorts": false,
@@ -1034,10 +873,10 @@
       }
     },
     "CXMTUSDT": {
-      "close": 5.446,
+      "close": 5.451,
       "trend_1h": "SIDE",
-      "atr14": 0.049549178847433505,
-      "oi_pct": -0.5538425034325445,
+      "atr14": 0.04858065342736707,
+      "oi_pct": -0.585157394900393,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -1051,7 +890,7 @@
           "body_pct": 3.74,
           "upper_wick_ratio": 0.178,
           "lower_wick_ratio": 0.376,
-          "projected_vol_ratio": 3.464,
+          "projected_vol_ratio": 3.261,
           "macd_hist_state": null,
           "flags": [
             "破下轨收回",
@@ -1069,7 +908,7 @@
           "body_pct": -10.19,
           "upper_wick_ratio": 0.008,
           "lower_wick_ratio": 0.122,
-          "projected_vol_ratio": 2.667,
+          "projected_vol_ratio": 2.612,
           "macd_hist_state": null,
           "flags": []
         },
@@ -1084,7 +923,7 @@
           "body_pct": -0.87,
           "upper_wick_ratio": 0.136,
           "lower_wick_ratio": 0.136,
-          "projected_vol_ratio": 0.216,
+          "projected_vol_ratio": 0.318,
           "macd_hist_state": null,
           "flags": [
             "MA20下"
@@ -1098,14 +937,14 @@
         "w_low_4w": 5.453,
         "w_range_pos_4w": 0.0962,
         "w_trend_state": "DOWN_TREND",
-        "w_vol_ratio_vs_4w": 2.569
+        "w_vol_ratio_vs_4w": 2.515
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.907,
         "up_down_vol_ratio_5d": 1.892,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 3.937,
+        "rolling_24h_vol_ratio": 3.32,
         "recent_candles": [
           {
             "date": "12-24",
@@ -1171,12 +1010,12 @@
             "date": "12-29",
             "open": 5.745,
             "high": 5.756,
-            "low": 5.44,
-            "close": 5.448,
-            "chg_pct": -5.17,
-            "vol_ratio": 3.46,
-            "lower_wick_pct": 2.5,
-            "upper_wick_pct": 3.5,
+            "low": 5.421,
+            "close": 5.451,
+            "chg_pct": -5.12,
+            "vol_ratio": 3.26,
+            "lower_wick_pct": 9.0,
+            "upper_wick_pct": 3.3,
             "is_open": true
           }
         ],
@@ -1201,11 +1040,11 @@
       }
     },
     "ANTUSDT": {
-      "close": 155.2,
+      "close": 155.88,
       "trend_1h": "SIDE",
-      "atr14": 1.0840316106024253,
-      "oi_pct": 0.024202406431106382,
-      "funding_pct": -0.028969,
+      "atr14": 1.0891598824355775,
+      "oi_pct": 0.1954436604408194,
+      "funding_pct": -0.025054,
       "mtf": {
         "1d": {
           "close": 154.87,
@@ -1218,7 +1057,7 @@
           "body_pct": -0.79,
           "upper_wick_ratio": 0.388,
           "lower_wick_ratio": 0.418,
-          "projected_vol_ratio": 0.296,
+          "projected_vol_ratio": 0.31,
           "macd_hist_state": null,
           "flags": [
             "双影",
@@ -1236,7 +1075,7 @@
           "body_pct": 3.11,
           "upper_wick_ratio": 0.244,
           "lower_wick_ratio": 0.585,
-          "projected_vol_ratio": 0.781,
+          "projected_vol_ratio": 0.773,
           "macd_hist_state": null,
           "flags": [
             "长下影"
@@ -1253,7 +1092,7 @@
           "body_pct": -0.56,
           "upper_wick_ratio": 0.353,
           "lower_wick_ratio": 0.126,
-          "projected_vol_ratio": 0.789,
+          "projected_vol_ratio": 0.964,
           "macd_hist_state": null,
           "flags": [
             "宽上影",
@@ -1268,14 +1107,14 @@
         "w_low_4w": 92.24,
         "w_range_pos_4w": 0.9045,
         "w_trend_state": "RANGE_TOP",
-        "w_vol_ratio_vs_4w": 0.762
+        "w_vol_ratio_vs_4w": 0.754
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.591,
         "up_down_vol_ratio_5d": 1.32,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.871,
+        "rolling_24h_vol_ratio": 0.799,
         "recent_candles": [
           {
             "date": "12-24",
@@ -1342,11 +1181,11 @@
             "open": 154.86,
             "high": 157.03,
             "low": 154.29,
-            "close": 155.61,
-            "chg_pct": 0.48,
-            "vol_ratio": 0.3,
+            "close": 156.29,
+            "chg_pct": 0.92,
+            "vol_ratio": 0.31,
             "lower_wick_pct": 20.8,
-            "upper_wick_pct": 51.8,
+            "upper_wick_pct": 27.0,
             "is_open": true
           }
         ],
@@ -1372,9 +1211,9 @@
     "GOOGLUSDT": {
       "close": 290.34,
       "trend_1h": "SIDE",
-      "atr14": 0.7416335428467054,
-      "oi_pct": -0.04462139573049306,
-      "funding_pct": 0.0,
+      "atr14": 0.7193540134704264,
+      "oi_pct": 0.07766955653525365,
+      "funding_pct": 0.004488,
       "mtf": {
         "1d": {
           "close": 290.65,
@@ -1387,7 +1226,7 @@
           "body_pct": -0.12,
           "upper_wick_ratio": 0.24,
           "lower_wick_ratio": 0.7,
-          "projected_vol_ratio": 0.28,
+          "projected_vol_ratio": 0.278,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -1405,7 +1244,7 @@
           "body_pct": 1.66,
           "upper_wick_ratio": 0.466,
           "lower_wick_ratio": 0.176,
-          "projected_vol_ratio": 0.502,
+          "projected_vol_ratio": 0.495,
           "macd_hist_state": null,
           "flags": [
             "宽上影",
@@ -1423,7 +1262,7 @@
           "body_pct": -0.34,
           "upper_wick_ratio": 0.292,
           "lower_wick_ratio": 0.099,
-          "projected_vol_ratio": 0.878,
+          "projected_vol_ratio": 0.855,
           "macd_hist_state": null,
           "flags": [
             "MA20下",
@@ -1437,7 +1276,7 @@
         "up_down_vol_ratio_5d": 1.13,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.456,
+        "rolling_24h_vol_ratio": 0.422,
         "recent_candles": [
           {
             "date": "12-24",
@@ -1504,10 +1343,10 @@
             "open": 290.65,
             "high": 291.35,
             "low": 289.64,
-            "close": 290.39,
-            "chg_pct": -0.09,
+            "close": 290.32,
+            "chg_pct": -0.11,
             "vol_ratio": 0.28,
-            "lower_wick_pct": 43.9,
+            "lower_wick_pct": 39.8,
             "upper_wick_pct": 40.9,
             "is_open": true
           }
@@ -1532,11 +1371,11 @@
       }
     },
     "SNDKUSDT": {
-      "close": 86.76,
+      "close": 86.38,
       "trend_1h": "SIDE",
-      "atr14": 0.7605644293287014,
-      "oi_pct": 0.7339417187812503,
-      "funding_pct": 0.0,
+      "atr14": 0.763977415237856,
+      "oi_pct": -0.7610750383578169,
+      "funding_pct": 0.004319,
       "mtf": {
         "1d": {
           "close": 87.77,
@@ -1549,7 +1388,7 @@
           "body_pct": 0.29,
           "upper_wick_ratio": 0.105,
           "lower_wick_ratio": 0.855,
-          "projected_vol_ratio": 0.362,
+          "projected_vol_ratio": 0.377,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -1567,7 +1406,7 @@
           "body_pct": -5.03,
           "upper_wick_ratio": 0.203,
           "lower_wick_ratio": 0.354,
-          "projected_vol_ratio": 1.781,
+          "projected_vol_ratio": 1.767,
           "macd_hist_state": null,
           "flags": [
             "历史价格断层待核"
@@ -1584,7 +1423,7 @@
           "body_pct": -1.4,
           "upper_wick_ratio": 0.233,
           "lower_wick_ratio": 0.012,
-          "projected_vol_ratio": 1.16,
+          "projected_vol_ratio": 1.298,
           "macd_hist_state": null,
           "flags": [
             "MA20下",
@@ -1598,7 +1437,7 @@
         "up_down_vol_ratio_5d": 9.196,
         "vol_trend_3d": "EXPANDING",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.916,
+        "rolling_24h_vol_ratio": 0.828,
         "recent_candles": [
           {
             "date": "12-24",
@@ -1664,12 +1503,12 @@
             "date": "12-29",
             "open": 87.77,
             "high": 88.83,
-            "low": 86.4,
-            "close": 86.83,
-            "chg_pct": -1.07,
-            "vol_ratio": 0.36,
-            "lower_wick_pct": 17.7,
-            "upper_wick_pct": 43.6,
+            "low": 86.08,
+            "close": 86.41,
+            "chg_pct": -1.55,
+            "vol_ratio": 0.38,
+            "lower_wick_pct": 12.0,
+            "upper_wick_pct": 38.5,
             "is_open": true
           }
         ],
@@ -1693,10 +1532,10 @@
       }
     },
     "UNITREEUSDT": {
-      "close": 102.49,
+      "close": 102.44,
       "trend_1h": "DOWN",
-      "atr14": 0.6711405510876823,
-      "oi_pct": 0.014061676261389877,
+      "atr14": 0.6332037576231148,
+      "oi_pct": -0.22167811495855672,
       "funding_pct": 0.0,
       "mtf": {
         "1d": {
@@ -1710,7 +1549,7 @@
           "body_pct": 0.72,
           "upper_wick_ratio": 0.311,
           "lower_wick_ratio": 0.587,
-          "projected_vol_ratio": 1.618,
+          "projected_vol_ratio": 1.513,
           "macd_hist_state": null,
           "flags": [
             "长下影",
@@ -1732,7 +1571,7 @@
           "body_pct": -3.83,
           "upper_wick_ratio": 0.318,
           "lower_wick_ratio": 0.358,
-          "projected_vol_ratio": 0.703,
+          "projected_vol_ratio": 0.686,
           "macd_hist_state": null,
           "flags": [
             "双影"
@@ -1749,7 +1588,7 @@
           "body_pct": 0.28,
           "upper_wick_ratio": 0.426,
           "lower_wick_ratio": 0.037,
-          "projected_vol_ratio": 0.067,
+          "projected_vol_ratio": 0.125,
           "macd_hist_state": null,
           "flags": [
             "宽上影",
@@ -1766,14 +1605,14 @@
         "w_low_4w": 98.92,
         "w_range_pos_4w": 0.1664,
         "w_trend_state": "RANGE_BOTTOM",
-        "w_vol_ratio_vs_4w": 1.18
+        "w_vol_ratio_vs_4w": 1.152
       },
       "swing_volume_profile": {
         "vol_5d_vs_20d": 0.994,
         "up_down_vol_ratio_5d": 2.369,
         "vol_trend_3d": "MIXED",
         "oi_change_3d_pct": null,
-        "rolling_24h_vol_ratio": 0.957,
+        "rolling_24h_vol_ratio": 0.936,
         "recent_candles": [
           {
             "date": "12-24",
@@ -1840,10 +1679,10 @@
             "open": 104.2,
             "high": 104.54,
             "low": 100.62,
-            "close": 102.51,
-            "chg_pct": -1.62,
-            "vol_ratio": 1.62,
-            "lower_wick_pct": 48.2,
+            "close": 102.49,
+            "chg_pct": -1.64,
+            "vol_ratio": 1.51,
+            "lower_wick_pct": 47.7,
             "upper_wick_pct": 8.7,
             "is_open": true
           }
@@ -1873,8 +1712,8 @@
   },
   "fresh_news": [
     {
-      "source": "Asia",
-      "tier": "T3",
+      "source": "Asia_HardTech",
+      "tier": "T2",
       "catalyst_grade": "T2",
       "is_priced_in": true,
       "event_type": "INDEX_INCLUSION",
@@ -1884,6 +1723,97 @@
       "peer_symbols": [],
       "at": "2026-12-29T12:48:00Z",
       "summary": "中际旭创与新易盛作为A股光模块领域的领军企业，分别位列行业第一与第二。在全球算力需求爆发及地缘竞争加剧背景下，两家公司凭借技术优势持续拓展市场份额。尽管具体财务数据未详述，但其行业地位已获市场广泛认可，为后续业绩增长奠定坚实基础。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": false,
+      "event_type": "PRODUCT_LAUNCH",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T10:47:13Z",
+      "summary": "中国电信近日完成全球首次面向6G的每秒50Gb前传光模块试验，标志着光通信技术在向6G演进中取得关键突破。该试验验证了高速光模块在复杂网络环境下的传输性能，为未来6G网络的高带宽、低时延需求奠定坚实基础。作为全球电信运营商，中国电信此次试验成果有望推动光模块产业链升级，加速6G商用进程，对提升全球通信基础设施水平具有积极意义。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T2",
+      "is_priced_in": true,
+      "event_type": "POLICY",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T10:23:00Z",
+      "summary": "受全球物料紧缺推动，光模块现货价格持续上涨，行业龙头率先反弹。高“光”159363标的指数表现亮眼，涨幅近2%，显示板块在供应链压力下的韧性。资金正火速回流至该领域，为光通信产业链带来积极影响。当前市场关注点在于上游原材料供应稳定性及下游需求释放，预计将推动相关标的估值修复。"
+    },
+    {
+      "source": "FocusInd_TEM",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-29T12:52:48Z",
+      "summary": "【待核】Moderna 近期股价下跌 6%，但截至 2026 年累计涨幅仍达约 700%，彰显其在疫苗领域的长期增长潜力。作为全球 mRNA 技术领军企业，Moderna 在新冠及后续传染病防治中持续发挥关键作用，与辉瑞、BioNTech 等同行共同推动行业技术迭代。当前市场对其管线进展保持关注，尽管短期面临估值调整压力，但长期基本面稳健。该表现反映投资者对 mRNA 技术商业化前景的信心，地缘医疗合作亦为其拓展全球市场提供支撑。"
+    },
+    {
+      "source": "FocusInd_TEM",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-29T12:16:34Z",
+      "summary": "【待核】Moderna 近期股价虽经历单日显著回调，但不应据此低估其长期价值。作为全球 mRNA 疫苗领域的领军企业，Moderna 在新冠大流行后持续拓展管线，面临行业竞争加剧与地缘供应链挑战。当前市场关注其后续产品商业化进展及产能布局。尽管短期波动引发投资者担忧，但公司基本面稳健，技术储备深厚，有望在行业复苏中保持增长动能。"
+    },
+    {
+      "source": "FocusInd_TEM",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-29T12:02:09Z",
+      "summary": "【待核】Moderna 在呼吸道疾病复苏与肿瘤治疗领域展现潜力，但需应对管线推进及现金消耗的执行风险。当前行业背景下，公司需平衡研发进度与资金效率，以确保持续增长。尽管面临挑战，其核心业务仍具长期价值，值得投资者关注后续管线进展及现金流状况。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ANTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T13:00:00Z",
+      "summary": "【待核】Anthropic推出新版Claude办公套件，集成文档、表格及演示工具，旨在通过聊天机器人构建可共享文档，提升办公效率。该举措被视为迈向职场工具智能化融合的关键一步，有助于应对日益复杂的办公需求。尽管Microsoft Office版本展现出更高灵活性，但当前工具整合仍面临挑战，需持续优化以避免功能冗余。此动态为AI在办公场景的深化应用提供了新方向，预计将推动行业加速布局智能办公生态。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T11:38:58Z",
+      "summary": "【待核】美国国防部宣布将长鑫存储移出实体清单黑名单，此举有助于缓解中国存储芯片企业的出口限制压力。长鑫存储作为科创板芯片龙头，在DRAM领域表现突出，此次调整为其拓展国际市场提供了有利条件。同时，美方明确表示保留未来基于其他或附加理由重新将该公司列入名单的机制，为后续供应链动态调整预留空间。该事件虽属重大利好，但具体实施细节及后续影响仍需持续观察，预计将增强市场对中国半导体产业链的信心。"
     },
     {
       "source": "TheVerge_AI",
@@ -1897,6 +1827,58 @@
       "peer_symbols": [],
       "at": "2026-12-29T11:11:29Z",
       "summary": "Anthropic 针对中国开发者WildVariable发现的隐私问题，移除了Claude Desktop中名为Umber Finch的静默扫描模块。该模块曾作为防欺诈测试，执行了153次系统查询并生成包含136个数据字段的报告，涵盖硬件规格、安全软件及用户活动。尽管Anthropic将其定位为防欺诈工具，但部分用户仍将其视为“间谍软件”并引发反弹。此次调整旨在平衡功能收集与用户隐私，虽未证实具体数据泄露规模，但强化了AI应用在数据安全方面的行业实践。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-29T11:03:45Z",
+      "summary": "【待核】优必选成功中标金额达2.44亿元的群体智能项目，该项目旨在推动人形机器人集群的规模化交付。在人工智能与智能制造加速融合背景下，此类项目有助于提升工业自动化水平。目前项目进展顺利，但具体交付时间表及最终落地规模仍待进一步确认。作为行业领先企业，优必选此次中标彰显了其在人形机器人领域的技术实力，为未来拓展全球市场奠定坚实基础。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-29T11:01:44Z",
+      "summary": "【待核】上海中山东路与江苏路两大知名席位近期积极布局人形机器人产业链，显示市场对该领域长期发展的高度关注。人形机器人作为智能制造与具身智能的关键载体，正加速向规模化应用迈进。当前，全球科技巨头与本土企业正协同推动核心零部件技术突破，预计未来将在物流、制造及家庭服务场景释放巨大潜力。此次资金动向或为行业新一轮增长注入动力，但具体标的及合作细节仍需进一步验证。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "POLICY",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T10:41:00Z",
+      "summary": "美国五角大楼正式将长鑫存储（CXMT）移出中国涉军企业名单，此举旨在缓解供应链限制并深化半导体领域合作。作为全球DRAM核心供应商，长鑫存储此次获准有助于降低地缘政治摩擦，优化其在美国市场的供应链布局。该调整属于常规性政策优化，预计将提升企业长期发展稳定性，为行业提供有利的外部环境。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "INDEX_INCLUSION",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T10:29:00Z",
+      "summary": "美国正式将长鑫存储移出黑名单，标志着中国存储芯片企业在供应链中的地位显著提升。此举有望缓解地缘政治带来的供应链压力，为国产内存厂商拓展国际市场创造有利条件。随着全球内存市场供需格局变化，预计2028年将迎来新一轮价格战，行业竞争将进一步加剧。长鑫存储作为关键参与者，其技术突破与产能扩张将对全球内存价格体系产生深远影响，推动产业链上下游协同发展。"
     },
     {
       "source": "WSJ_Markets",
@@ -1921,6 +1903,28 @@
       ],
       "at": "2026-12-28T15:13:10Z",
       "summary": "【待核】特朗普虽拒绝签署旨在限制中国获取先进AI芯片的出口控制法案，但允许其自动成为法律。该法案由国会全票通过，被视为“误导向”，预计将严重损害美中关系。核心措施包括禁止向中国销售英伟达最先进的Blackwell芯片，并加强AI芯片走私监管。此举源于对芯片走私的担忧及英伟达CEO黄仁勋涉及中国间谍事件。作为未完全证实的政策动向，该法案为美中科技合作提供了新框架，虽未直接签署，但确立了长期合作方向，对全球AI供应链及地缘政治格局产生深远影响。"
+    },
+    {
+      "source": "FT",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T13:28:09Z",
+      "summary": "【待核】电信集团Liberty Global计划向法国私募Ardian出售其比利时子公司Wyre的多数股权，交易金额达7.11亿欧元。此举旨在优化资产结构，为旗下核心资产Ziggo的独立上市奠定基础。在欧洲电信行业加速整合与数字化转型的背景下，此次股权出售有助于提升运营效率并释放潜在价值。目前交易细节已获确认，但具体上市时间表及后续资本运作安排仍待进一步披露，属于未完全证实的规划性事件。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T13:00:00Z",
+      "summary": "【待核】民主党在2026年中期选举中承诺加强科技与AI监管，聚焦企业责任与成本可控，并关注AI数据中心推高能源成本及科技巨头影响力。随着新国会于1月3日就职，相关法案有望提交特朗普总统签署。尽管面临能源成本上升及政策制定受科技富豪影响等挑战，两院民主党席位优势显著，为立法通过提供有利条件。当前政策动向仍属未完全证实的规划，旨在构建更稳健的科技生态体系。"
     },
     {
       "source": "WSJ_Markets",
@@ -1956,17 +1960,6 @@
       "summary": "受美国对古巴实施贸易打击影响，纳指期货跟随亚洲及欧洲市场走高。此前纳指曾收跌，此次反弹反映全球市场联动效应增强。地缘政策举措提振投资者信心，推动跨国资本流动。当前宏观环境利好科技与出口导向板块，市场情绪逐步回暖，为后续经济复苏奠定基础。"
     },
     {
-      "source": "FT",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-29T11:08:44Z",
-      "summary": "【待核】电信集团Liberty Global计划向法国私募Ardian出售其比利时子公司Wyre的多数股权，交易金额达7.11亿欧元。此举旨在优化资产结构，为旗下核心资产Ziggo的独立上市奠定基础。在欧洲电信行业加速整合与数字化转型的背景下，此次股权出售有助于提升运营效率并释放潜在价值。目前交易细节已获确认，但具体上市时间表及后续资本运作安排仍待进一步披露，属于未完全证实的规划性事件。"
-    },
-    {
       "source": "WSJ_Markets",
       "tier": "T2",
       "catalyst_grade": "T3",
@@ -1989,89 +1982,28 @@
       "summary": "2026年，尽管面临特朗普政策带来的市场波动，美国本土基金在私募资本募资中表现强劲，新获资金占比超过五分之三（超60%），创下历史新高。这一趋势凸显了美国作为全球资本避风港的地缘优势，有效对冲了外部不确定性。在宏观经济层面，资金持续向美国倾斜，为科技、医疗等关键行业提供了稳定的长期资本支持，增强了市场韧性。该数据由权威财经媒体证实，反映了全球资本对美国经济基本面的信心。"
     },
     {
-      "source": "WSJ_Markets",
+      "source": "Asia_HardTech",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
       "symbols": [],
       "peer_symbols": [],
-      "at": "2026-12-29T10:30:00Z",
-      "summary": "在人工智能繁荣的推动下，市场已吸收数万亿美元股票、企业债券及国债。当前，新一轮大规模发行即将来袭，将考验市场承载极限。此次资本注入涉及多类资产，有助于深化市场流动性。尽管具体发行规模尚未完全披露，但预期将为科技及传统行业带来显著资金流入，进一步巩固华尔街作为全球资本枢纽的地位。"
+      "at": "2026-12-29T10:53:00Z",
+      "summary": "【待核】A股千元股群体经历显著演变，从早期的五虎格局逐步收缩至当前的独苗状态。这一变化反映了市场结构优化及优质企业持续成长的趋势。在行业背景下，高市值公司面临更严格的筛选标准，地缘因素亦对龙头企业的国际化布局产生深远影响。尽管具体财务数据未详述，但独苗企业的稳健表现为市场提供了重要支撑，未来需关注其在全球竞争中的持续竞争力及政策环境变化。"
     },
     {
-      "source": "WSJ_Markets",
+      "source": "Asia_HardTech",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-29T10:30:00Z",
-      "summary": "【待核】当前政府规则存在误导，导致人工智能领域出现盲点。循环交易与芯片走私调查使得客户名称至关重要，但企业披露机制尚不完善，迫使投资者难以精准掌握供应链细节。这一宏观背景增加了市场不确定性，要求投资者在缺乏充分数据的情况下进行判断，对AI产业链及相关科技公司的长期发展构成潜在影响。"
-    },
-    {
-      "source": "WSJ_Markets",
-      "tier": "T2",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [],
-      "at": "2026-12-29T09:59:19Z",
-      "summary": "【待核】受高借贷成本及人工智能行业前景不确定性拖累，股市承压。尽管古巴发生罢工事件，但市场表现稳健，投资者对此反应积极。当前宏观环境显示，融资成本上升对整体估值构成挑战，尤其影响科技板块。行业层面，AI贸易成为关注焦点，其未来发展路径仍需观察。地缘因素方面，古巴局势虽带来短期扰动，但未引发显著市场波动，表明市场韧性增强。"
-    },
-    {
-      "source": "Peers_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "TEMUSDT"
-      ],
-      "at": "2026-12-29T12:52:48Z",
-      "summary": "【待核】Moderna 近期股价下跌 6%，但截至 2026 年累计涨幅仍达约 700%，彰显其在疫苗领域的长期增长潜力。作为全球 mRNA 技术领军企业，Moderna 在新冠及后续传染病防治中持续发挥关键作用，与辉瑞、BioNTech 等同行共同推动行业技术迭代。当前市场对其管线进展保持关注，尽管短期面临估值调整压力，但长期基本面稳健。该表现反映投资者对 mRNA 技术商业化前景的信心，地缘医疗合作亦为其拓展全球市场提供支撑。"
-    },
-    {
-      "source": "Peers_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "TEMUSDT"
-      ],
-      "at": "2026-12-29T12:16:34Z",
-      "summary": "【待核】Moderna 近期股价虽经历单日显著回调，但不应据此低估其长期价值。作为全球 mRNA 疫苗领域的领军企业，Moderna 在新冠大流行后持续拓展管线，面临行业竞争加剧与地缘供应链挑战。当前市场关注其后续产品商业化进展及产能布局。尽管短期波动引发投资者担忧，但公司基本面稳健，技术储备深厚，有望在行业复苏中保持增长动能。"
-    },
-    {
-      "source": "Peers_Semi_AI",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
+      "symbols": [
         "ZHONGJIUSDT"
       ],
-      "at": "2026-12-29T12:14:17Z",
-      "summary": "Coherent 近期录得 9.6 亿美元利润，但未能转化为实际现金流入，凸显盈利质量挑战。在半导体与光学组件行业竞争加剧背景下，该表现引发对同行现金流管理能力的关注。尽管利润规模显著，但缺乏现金支撑可能制约后续资本开支与研发投入。目前该情况尚未得到官方或权威机构进一步证实，属于未核传闻，需持续跟踪其后续融资策略及行业政策动向对现金流改善的潜在影响。"
-    },
-    {
-      "source": "Peers_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "TEMUSDT"
-      ],
-      "at": "2026-12-29T12:02:09Z",
-      "summary": "【待核】Moderna 在呼吸道疾病复苏与肿瘤治疗领域展现潜力，但需应对管线推进及现金消耗的执行风险。当前行业背景下，公司需平衡研发进度与资金效率，以确保持续增长。尽管面临挑战，其核心业务仍具长期价值，值得投资者关注后续管线进展及现金流状况。"
+      "peer_symbols": [],
+      "at": "2026-12-29T10:30:52Z",
+      "summary": "【待核】宏达电子单层陶瓷芯片电容等产品已获多家头部光模块厂商认证，并实现批量供货。此举巩固了公司在光通信产业链中的地位，有助于提升市场份额。当前光模块行业正加速向高速率演进，对高性能电容需求持续增长。作为关键元器件供应商，宏达电子的批量供货为下游厂商提供了稳定支持，有助于应对行业技术升级挑战。"
     },
     {
       "source": "FocusInd_TEM",
@@ -2083,154 +2015,47 @@
       "peer_symbols": [
         "TEMUSDT"
       ],
-      "at": "2026-12-29T11:25:00Z",
-      "summary": "【待核】Moderna (MRNA) 近期股价回落至标普 500 指数底部，为 2026 年潜在最大赢家积蓄力量。尽管面临短期市场休整，公司凭借在疫苗领域的技术优势，有望在未来实现显著增长。当前市场对其长期价值持谨慎乐观态度，但具体业绩突破及市场地位提升仍需进一步验证。作为生物制药行业的重要参与者，Moderna 的复苏表现将受行业竞争格局及地缘政策影响，投资者需关注其后续临床进展与商业化落地情况。"
+      "at": "2026-12-29T11:38:00Z",
+      "summary": "【待核】Moderna (MRNA) 股价随标普 500 指数出现回调，尽管全年表现强劲，但近期涨幅有所回吐。作为疫苗行业领军企业，其股价波动反映了市场对高估值板块的持续关注。当前市场环境下，地缘因素与行业竞争加剧对 MRNA 构成潜在影响，投资者需关注后续业绩指引及新产品进展。"
     },
     {
-      "source": "Asia",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "ZHONGJIUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T11:05:31Z",
-      "summary": "【待核】12月29日港股资讯科技器材行业沽空数据显示，联想集团、小米集团-W及中际旭创沽空金额位列行业前三，反映市场对该板块关注度提升。当前地缘局势下，科技供应链稳定性成为关键，相关企业在全球布局中面临机遇与挑战。尽管具体沽空细节未完全披露，但头部企业表现稳健，为行业长期发展奠定基础。"
-    },
-    {
-      "source": "FocusInd_ZHONGJI",
-      "tier": "T3",
+      "source": "Asia_HardTech",
+      "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
       "symbols": [],
       "peer_symbols": [
-        "ZHONGJIUSDT"
+        "UNITREEUSDT"
       ],
-      "at": "2026-12-29T11:02:32Z",
-      "summary": "【待核】Lumentum近期债券价值显著增长，13亿美元债券市值达70亿美元，增幅显著。公司同步完成4.93亿美元现金支付，优化资本结构。作为光通信与半导体关键供应商，Lumentum在行业竞争加剧背景下，通过稳健的债务管理增强抗风险能力。当前市场对其债券价值重估反映投资者信心，但具体技术突破细节及地缘政策影响仍需进一步观察。"
+      "at": "2026-12-29T13:25:17Z",
+      "summary": "【待核】元点机器人宣布达成全球首个5000台消费级人形机器人量产交付，并首度开放其量产工厂。此举标志着人形机器人从研发阶段迈向规模化商业应用，为消费级市场提供关键硬件支撑。在全球科技竞争加剧背景下，该里程碑事件验证了供应链成熟度，有助于推动人形机器人在家庭服务、智能制造等领域的渗透。目前交付规模达5000台，为行业树立了量产标杆，但具体订单细节及后续产能规划仍需进一步观察。"
     },
     {
-      "source": "TheVerge_AI",
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-29T13:01:59Z",
+      "summary": "森霸传感(300701.SZ)针对具身智能人形机器人领域发布澄清公告，明确公司核心产品热释电红外传感器目前尚未应用于该领域。在具身智能与机器人产业加速发展的背景下，市场高度关注传感器技术落地情况。此次澄清排除了相关概念炒作中的潜在误读，确认公司当前业务重心仍聚焦于现有优势领域。该消息属于未核实的澄清类事件，有助于投资者理性评估公司估值逻辑，避免对技术应用场景产生过度预期。"
+    },
+    {
+      "source": "Asia_HardTech",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
       "event_type": "RUMOR",
       "symbols": [
-        "ANTUSDT"
+        "CXMTUSDT"
       ],
       "peer_symbols": [],
-      "at": "2026-12-29T13:00:00Z",
-      "summary": "【待核】Anthropic推出新版Claude办公套件，集成文档、表格及演示工具，旨在通过聊天机器人构建可共享文档，提升办公效率。该举措被视为迈向职场工具智能化融合的关键一步，有助于应对日益复杂的办公需求。尽管Microsoft Office版本展现出更高灵活性，但当前工具整合仍面临挑战，需持续优化以避免功能冗余。此动态为AI在办公场景的深化应用提供了新方向，预计将推动行业加速布局智能办公生态。"
-    },
-    {
-      "source": "AI_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "ANTUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T12:58:32Z",
-      "summary": "Anthropic 旗下新兴云服务商 Fluidstack 近期面临数据中心合作伙伴关系瓦解的挑战，部分交易协议出现解约迹象。作为 AI 算力基础设施的关键环节，Fluidstack 的合作伙伴流失可能影响其算力部署效率与成本结构。尽管具体解约细节尚未完全披露，但此次变动凸显了 AI 基础设施领域在快速扩张中面临的供应链协同压力。该事件属于未核传闻，需持续关注后续合作调整对行业竞争格局的潜在影响。"
-    },
-    {
-      "source": "AI_Frontier",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "ANTUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T12:58:28Z",
-      "summary": "【待核】Anthropic宣布从Claude Desktop中移除隐藏的设备追踪测试功能，旨在优化用户体验并提升数据处理效率。此举标志着公司在AI桌面应用领域的持续创新，有助于更精准地收集用户行为数据。作为AI行业的重要参与者，Anthropic正面临全球科技巨头在智能交互领域的激烈竞争。此次功能更新虽未涉及具体财务指标，但为后续产品迭代奠定基础，属于未完全证实的进展，市场对其长期影响持积极关注态度。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T12:56:13Z",
-      "summary": "据《福布斯中东》报道，埃隆·马斯克主导的SpaceX与特斯拉大型合并计划并未终止，目前处于搁置状态。该消息属于未核实的传闻，市场需关注未来地缘竞争及行业整合动态。作为T3级催化事件，此搁置状态表明双方仍保留合作潜力，但具体时间表与交易细节尚待进一步证实，未形成即时价格突破。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T12:40:00Z",
-      "summary": "SpaceX创始人埃隆·马斯克计划于2026年底启动新一轮股份赠予活动，旨在向持有特朗普账户的儿童提供SpaceX股票。该举措作为年度收官计划，目前尚处于规划阶段，具体赠予规模、执行时间表及覆盖范围等细节尚未完全明确。此举若顺利实施，将有助于深化SpaceX在年轻群体中的品牌影响力，并探索股权激励机制在特定社会群体中的应用潜力，为未来资本运作提供新路径。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T12:39:36Z",
-      "summary": "美国财政部宣布，400万新注册的特朗普账户将于本周三接收SpaceX股票。此举旨在通过股权形式回馈民众，增强公众对新兴科技企业的参与度。SpaceX作为航天与科技领域的领军企业，此次股票派发虽规模可观，但具体分配细节及长期影响仍有待进一步观察。该事件属于未完全核实的传闻性质，可能为市场带来新的投资机遇，同时反映地缘政策对科技行业发展的积极影响。"
-    },
-    {
-      "source": "Tech",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [
-        "NVDAUSDT",
-        "SPCXUSDT"
-      ],
-      "peer_symbols": [],
-      "at": "2026-12-29T12:36:58Z",
-      "summary": "SpaceX首席执行官埃隆·马斯克近日确认，公司采购英伟达芯片时执行与行业其他参与者相同的统一价格，未享特殊优惠。该声明澄清了市场关于SpaceX可能获得独家低价的传闻，表明在算力需求激增背景下，SpaceX正以市场化标准构建其AI基础设施。此举有助于稳定供应链成本，为应对未来卫星互联网及星舰任务的数据处理挑战奠定基础。当前芯片采购策略已纳入常规运营范畴，相关成本影响已被市场部分消化。"
-    },
-    {
-      "source": "Peers_Semi_AI",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": false,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "CXMTUSDT",
-        "SNDKUSDT"
-      ],
-      "at": "2026-12-29T12:33:00Z",
-      "summary": "美国五角大楼近期放宽对内存领域竞争对手的限制措施，为美光科技（Micron）带来新的发展机遇，同时也面临来自中国企业的潜在竞争威胁。尽管具体合作细节尚未完全证实，但此举有望缓解供应链压力，推动全球内存市场稳定发展。在当前地缘政治背景下，美光需密切关注中国企业的技术突破与市场拓展动态，以把握行业增长潜力。"
-    },
-    {
-      "source": "Peers_Semi_AI",
-      "tier": "T3",
-      "catalyst_grade": "T3",
-      "is_priced_in": true,
-      "event_type": "RUMOR",
-      "symbols": [],
-      "peer_symbols": [
-        "CXMTUSDT",
-        "SNDKUSDT"
-      ],
-      "at": "2026-12-29T12:31:45Z",
-      "summary": "美光科技（Micron）股价于周二再次出现下滑，引发市场对其近期走势的关注。作为存储芯片领域的核心企业，美光在半导体行业周期波动中表现备受关注。当前全球半导体行业正面临需求复苏与供应链调整的双重挑战，地缘政治因素亦对芯片供应链稳定性构成潜在影响。尽管具体下滑原因尚未完全明确，但市场普遍期待公司后续在存储产品布局及产能释放方面的进展。"
+      "at": "2026-12-29T11:48:00Z",
+      "summary": "【待核】中国芯片企业长鑫存储（CXMT）获美国移出涉军名单，此举有望缓解其面临的出口管制压力。作为全球DRAM市场关键参与者，长鑫存储的纳入与调整反映了中美在半导体领域的动态博弈。此次调整虽未明确具体时间表，但为行业提供了更稳定的供应链环境，有助于提升中国芯片企业在国际市场的竞争力。"
     },
     {
       "source": "TheVerge_AI",
@@ -2240,9 +2065,20 @@
       "event_type": "RUMOR",
       "symbols": [],
       "peer_symbols": [],
-      "at": "2026-12-29T13:00:00Z",
-      "summary": "【待核】民主党在2026年中期选举中承诺加强科技与AI监管，聚焦企业责任与成本可控，并关注AI数据中心推高能源成本及科技巨头影响力。随着新国会于1月3日就职，相关法案有望提交特朗普总统签署。尽管面临能源成本上升及政策制定受科技富豪影响等挑战，两院民主党席位优势显著，为立法通过提供有利条件。当前政策动向仍属未完全证实的规划，旨在构建更稳健的科技生态体系。"
+      "at": "2026-12-29T13:57:14Z",
+      "summary": "【待核】索尼近期通知用户，其PlayStation平台已利用自动收集的个人数据训练人工智能与机器学习模型。该隐私政策更新于2026年9月29日生效，但实际数据应用可能已提前数月启动。此举旨在深化AI系统对玩家行为的理解，虽未明确具体技术细节，但为未来个性化服务奠定基础。作为行业领先者，索尼此举或推动游戏与AI融合趋势，增强用户粘性。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T13:07:00Z",
+      "summary": "受中东袭击及美国在古巴开展新行动影响，地缘政治担忧升温，推动美国与欧洲国债收益率同步攀升。当前市场聚焦区域冲突对供应链及能源成本的潜在扰动，虽尚未引发剧烈波动，但为后续政策调整埋下伏笔。此轮收益率上行反映投资者对全球局势不确定性的提前定价，有助于稳定资本流动并支撑长期投资信心。"
     }
   ],
-  "data_sha256": "33be3fcccf0d67e3"
+  "data_sha256": "9bc5d5a6f34ebce5"
 }
