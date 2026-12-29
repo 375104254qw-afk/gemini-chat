@@ -4,8 +4,8 @@
   "signoff_status": "GEMINI_DIRECT",
   "normalized_by_qwen": false,
   "alignment": "trace_id_exact_match:t20261229040200-ab99226774",
-  "applied_at_sgt": "2026-12-29 12:10:10 SGT",
+  "applied_at_sgt": "2026-12-29 12:43:43 SGT",
   "source_file": "latest_verdict.json",
   "symbol_count": 10,
-  "verdict_sha256": "56ba90fa381aabf4"
+  "verdict_sha256": "f29ab6d30661c605"
 }
