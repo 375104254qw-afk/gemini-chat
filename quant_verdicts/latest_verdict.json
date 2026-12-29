@@ -1,55 +1,52 @@
 {
-  "trace_id": "t20261229050200-4397fe71ce",
-  "issued_at_utc": "2026-12-29T05:03:59.002723+00:00",
-  "asof_collected_at_sgt": "2026-12-29 13:03:59 SGT",
-  "data_sha256": "eec1807cef77e962",
-  "overall_bias": "全盘数据中断·全面禁开新仓（本批次10标的实时行情缺失、全部降级GRAY，严格执行0预算/0杠杆拦截；存量仓位沿用周/日/4H结构止损不动，待数据源恢复后再按大周期定方向）",
-  "cloud_market_assessment": "云算力信用维持 GREEN (11分)，HY OAS 3.53% (-18 bps)、BIZD 近5日 +3.28%，债市环境友好；宏观端美债10Y稳于 5.036%、DXY 106.427 (+0.346%)、铜价续升至 5.4905 (+0.651%)；QQQ 有效 PCR 1.414 看跌极端。但合约行情源全线缺失，严禁盲盘开新仓。",
+  "trace_id": "t20261229060200-e35f457790",
+  "issued_at_utc": "2026-12-29T06:04:07.448566+00:00",
+  "asof_collected_at_sgt": "2026-12-29 14:04:07 SGT",
+  "data_sha256": "4f8dcdc5d3994a9b",
+  "overall_bias": "DEFENSIVE_BLOCK_NEW_ENTRIES",
+  "cloud_market_assessment": "【连续第2小时行情断流告警】14:04 SGT 批次状态为 DATA_DEGRADED，10个合约标的行情字段仍全部为空（symbols={}），自13:03 SGT起已连续2小时失联，全线维持 GRAY / BLOCK_NEW_ENTRIES（0x 杠杆、0 USDT 风险预算）。宏观与信用端未出现系统性恶化：COMEX铜 5.4795（+1.57%）、US10Y 5.036%（高位横盘）、DXY 106.425（平稳）；云信用维持 GREEN（11分，HY OAS 3.53% 5日收窄18bp）。期权锚点显示 QQQ PCR 1.414 处于看跌极端区间（谨防美盘空头回补反抽，Max Pain 677），SPY PCR 0.924 中性均衡（Max Pain 733）。在本地行情采集恢复且周/日/4H结构重新确认前，严禁盲目开新仓，仅按既有4H/日线结构位管理存量持仓。",
   "news_sector_summary": {
-    "zhongji_800g_price_hike": "已核实：上海证券报与星岛头条确认因DSP等物料紧缺，市传800G光模块涨价10%、1.6T涨价25%-30%，推动中际旭创(3308.HK)半日大涨7.8%；但业内反馈涨价集中于现货急单而非全面普涨，存量多单锁利持有即可、忌追高。",
-    "unitree_xinling_partner": "已核实降噪：Mysteel与天眼查确认王兴兴12月28日成立的“芯灵创新”仅为出资10万元的企业管理咨询有限合伙（持股/治理平台），并非新业务或产品催化，无短线基本面驱动。",
-    "tsmc_price_hike_nvda": "已核实：台湾工商时报报道台积电拟于2027 Q1将先进制程涨价5%-10%并对超额HPC订单加收附加费，印证AI算力需求但对NVDA构成边际代工成本压力。",
-    "cxmt_1260h_followup": "已核实：美国防部将长鑫移出1260H涉军名单仍发酵，但保留补充依据重新列入权且平台不可交易，数据恢复前不作操作。",
-    "data_outage_alert": "告警：本批次 quant_data/latest_packet.json 中 symbols 为空、全部10标的独立风险官评级降至 GRAY，请检查本地交易所API/网络采集进程。"
+    "spacex_ai_backbone": "Jefferies 12月28日研报将 SpaceX（SPCX）列为2027年AI算力与电力基建核心标的，给予买入评级与210美元目标价（测算2027–2030年投入1.5万亿美元扩建约26GW算力，近70%可内部融资）；同时星舰12月24日V3试飞实现双回收并部署24颗三代星链卫星，基本面中期偏多，待行情恢复后跟踪美盘回踩承接。",
+    "anthropic_vs_nvda": "Jefferies 科技分析师 Brent Thill 在 Claude Opus/Sonnet 5.6 发布后维持 Anthropic（ANT）买入评级与165美元目标价，但短期仍面临解禁抛压与高估值博弈；英伟达（NVDA）侧，TrendForce 证实腾讯因英伟达芯片渠道收紧而扩大国产燧原（Enflame）AI芯片采购至2028年，叠加工业与出口管制扰动，美盘需观察140关口支撑。",
+    "optical_modules_zhongji": "上海证券报与星岛头条核实，因DSP短缺推动800G现货加急单涨约10%、1.6T涨约25%–30%（非全量长单普涨），中际旭创早盘强势走高；但前批12:04时已显著高于4H_MA20，利好兑现后严禁追高。",
+    "humanoid_robotics_unitree": "财联社12月29日证实A股人形机器人板块盘中回暖（光洋股份直线涨停、华新精科触及涨停），叠加三星机器人部门RX拟于2027年1月CES首秀人形机器人催化，对宇树情绪有修复作用，但 UNITREEUSDT 在12:04前已跌破4H下轨，须待行情恢复且4H止跌后再评估。",
+    "cxmt_policy_clarification": "美国联邦公报（DOD-2026-OS-2740）与海峡时报核实，长鑫存储仅被美国国防部移出 Section 1260H 清单且保留后续重新列入权利（本地摘要仍将其与商务部实体清单混淆）；且用户平台不支持 CXMTUSDT 交易，保持观察即可。"
   },
   "manual_position_reviews": {
     "manual_zhongji_001": {
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": null,
-      "stop_loss": 56.2,
-      "tp1": 58.5,
-      "tp2": 63.0,
-      "action": "HOLD_STRUCTURAL_TRAIL_DATA_OUTAGE",
-      "rationale": "本批次行情缺失(GRAY)，港股现货受益光模块涨价消息半日大涨7.8%。按周/日/4H结构管理：已分批止盈后的余仓继续保留 56.20 移动止损（紧贴4H上轨锁利），数据恢复前严禁追高加仓。"
+      "decision": "HOLD_WITH_TRAILING_STOP",
+      "recommended_stop_loss": 56.2,
+      "recommended_tp1": 58.5,
+      "recommended_tp2": 63.0,
+      "note": "行情连续2小时缺失，沿用12:04最后有效价57.69及4H结构：维持移动保护止损56.20（贴近4H上轨56.27并锁住净利），触及58.50附近分批止盈，切勿在无实时报价及偏离4H_MA20（54.68）过远时加仓。"
     },
     "user_live_tem_short": {
       "symbol": "TEMUSDT",
       "side": "SHORT",
       "entry_zone": "64.80-65.80",
-      "current_price": null,
-      "stop_loss": 67.3,
-      "tp1": 63.2,
-      "tp2": 61.5,
-      "action": "HOLD_SHORT_WAIT_US_SESSION",
-      "rationale": "本批次行情缺失(GRAY)，且亚盘美股映射流动性薄。按大周期结构继续守 67.30 硬止损（4H上轨外），不动仓、不加仓，静待行情恢复及美盘开盘后方向确认。"
+      "decision": "HOLD_STRUCTURAL_STOP",
+      "recommended_stop_loss": 67.3,
+      "recommended_tp1": 63.2,
+      "recommended_tp2": 61.5,
+      "note": "按周/日/4H结构框架，坚守4H上轨上方硬止损67.30（4H上轨67.27），勿因亚盘低流动性噪音或断流盲目提前砍仓；等待采集恢复及美盘放量验证66.3–67.0阻力带。"
     },
     "user_live_unitree_long": {
       "symbol": "UNITREEUSDT",
       "side": "LONG",
       "entry_zone": "102.80-103.60",
-      "current_price": null,
-      "stop_loss": 101.2,
-      "tp1": 103.5,
-      "tp2": null,
-      "action": "NO_NEW_BUY_KEEP_4H_STOP",
-      "rationale": "本批次行情缺失(GRAY)。核实王兴兴成立“芯灵创新”仅为10万元咨询合伙平台、非实质利好；上轮4H已放量跌破下轨103.05。若已离场则空仓观望，若仍有底仓严格守 101.20（周线EMA10结构位）不补仓。"
+      "decision": "STAY_FLAT_OR_STRICT_STOP",
+      "recommended_stop_loss": 101.2,
+      "recommended_tp1": 106.5,
+      "recommended_tp2": 108.0,
+      "note": "虽A股人形机器人早盘回暖，但12:04最后有效数据4H已跌破下轨103.05。若已离场则保持空仓观望；若仍有轻仓底仓，严格以周线EMA10下方101.20为最后结构防守位，严禁摊平补仓。"
     }
   },
   "risk_constraints": {
-    "max_leverage_cap": 0.0,
-    "min_sl_rule": "1.5 * ATR14 + 0.2% slippage",
+    "max_leverage_cap": 2.0,
+    "min_sl_rule": "distance >= 1.5 * ATR14 + 0.2% slippage",
     "blocked_symbols": [
       "SPCXUSDT",
       "TEMUSDT",
@@ -79,7 +76,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次合约行情缺失降级 GRAY，严格拦截新开仓，预算 0 USDT、杠杆 0x。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），强制禁开新仓。Jefferies 给予买入及210美元目标价叠加星舰双回收属中期利好，待行情恢复及美盘回踩1D_MA20/4H支撑确认后再用1H择时。"
     },
     "TEMUSDT": {
       "risk_light": "GRAY",
@@ -88,14 +85,14 @@
       "risk_budget_usdt": 0.0,
       "entry_low": null,
       "entry_high": null,
-      "stop_loss": 67.3,
-      "tp1": 63.2,
-      "tp2": 61.5,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
       "atr14": null,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY，禁止新开仓；存量空单沿用 4H 上轨外硬止损 67.30，等美盘再看。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），禁止新开仓或加仓。存量空单按4H结构硬止损67.30持有观察，等待美盘与实时数据恢复。"
     },
     "NVDAUSDT": {
       "risk_light": "GRAY",
@@ -111,7 +108,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY，严格拦截新开仓；基本面留意台积电2027 Q1先进制程涨价5%-10%成本端影响。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），强制禁开新仓。腾讯扩大国产燧原AI芯片采购及对华出口限制构成情绪压制，待行情恢复后在美盘观察4H_MA20（前值140.90）承接。"
     },
     "XAUUSDT": {
       "risk_light": "GRAY",
@@ -127,7 +124,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY，严格拦截新开仓，待数据恢复后按周/日/4H空头结构再评估。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），强制禁开新仓。US10Y 维持5.036%高位与 DXY 106.425 仍压制黄金反弹空间，前批日线及4H均在MA20下方，待数据恢复后再评估。"
     },
     "ZHONGJIUSDT": {
       "risk_light": "GRAY",
@@ -136,14 +133,14 @@
       "risk_budget_usdt": 0.0,
       "entry_low": null,
       "entry_high": null,
-      "stop_loss": 56.2,
-      "tp1": 58.5,
-      "tp2": 63.0,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
       "atr14": null,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY，禁止追高开新多；存量手动多单沿用 56.20 移动止损锁利。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），禁止新开仓追高。光模块800G/1.6T加急单涨价已部分计价，存量多单（55.97）维持56.20移动保护止损，58.50附近分批止盈。"
     },
     "CXMTUSDT": {
       "risk_light": "GRAY",
@@ -159,7 +156,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY 且平台不可交易，严格拦截新开仓。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED）且用户平台不可交易此标的，强制禁开新仓。核查确认仅移出国防部1260H清单而非实体清单。"
     },
     "ANTUSDT": {
       "risk_light": "GRAY",
@@ -175,7 +172,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "锚定 Anthropic（非蚂蚁集团）。本批次行情缺失降级 GRAY，严格拦截新开仓。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），强制禁开新仓。标的对标 Anthropic，Jefferies 维持165美元目标价但面临解禁供给博弈，待数据恢复及美盘确认4H方向。"
     },
     "GOOGLUSDT": {
       "risk_light": "GRAY",
@@ -191,7 +188,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY，严格拦截新开仓。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），强制禁开新仓。前批4H紧贴MA20（290.46）且日线多头结构完好，待行情恢复及美盘量能配合再寻回踩低吸机会。"
     },
     "SNDKUSDT": {
       "risk_light": "GRAY",
@@ -207,7 +204,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY 且存在历史价格断层待核，严格维持禁开新仓。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），且断流前已被风控标记 BLOCK_NEW_ENTRIES，继续严格禁开新仓。"
     },
     "UNITREEUSDT": {
       "risk_light": "GRAY",
@@ -216,14 +213,14 @@
       "risk_budget_usdt": 0.0,
       "entry_low": null,
       "entry_high": null,
-      "stop_loss": 101.2,
-      "tp1": 103.5,
+      "stop_loss": null,
+      "tp1": null,
       "tp2": null,
       "atr14": null,
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次行情缺失降级 GRAY，禁止开新仓；核实“芯灵创新”仅为10万元咨询合伙平台、非实质利好，若留底仓守 101.20 周线EMA10结构位。"
+      "rationale": "连续第2小时行情断流（DATA_DEGRADED），强制禁开新仓。虽A股人形机器人早盘回暖且CES 2027临近，但前批4H已破下轨，存量底仓严守101.20周线防守，空仓继续观望。"
     }
   }
 }
