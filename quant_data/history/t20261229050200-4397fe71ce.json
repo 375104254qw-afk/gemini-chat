@@ -1,0 +1,584 @@
+{
+  "schema_version": "quant_bridge_v1",
+  "trace_id": "t20261229050200-4397fe71ce",
+  "collected_at_utc": "2026-12-29T05:03:59.002723+00:00",
+  "collected_at_sgt": "2026-12-29 13:03:59 SGT",
+  "data_status": "DATA_DEGRADED",
+  "macro": {
+    "copper": {
+      "name": "铜价(COMEX)",
+      "ticker": "HG=F",
+      "unit": "USD/lb",
+      "price": 5.4905,
+      "prev_close": 5.455,
+      "chg_1d_pct": 0.651,
+      "chg_5d_pct": 1.997,
+      "asof_utc": "2026-12-29T04:51:47+00:00",
+      "status": "OK",
+      "source": "YahooFinance"
+    },
+    "us10y": {
+      "name": "美债10Y收益率",
+      "ticker": "^TNX",
+      "unit": "%",
+      "price": 5.036,
+      "prev_close": 5.028,
+      "chg_1d_pct": 0.159,
+      "chg_5d_pct": 1.145,
+      "asof_utc": "2026-12-28T19:59:53+00:00",
+      "status": "OK",
+      "source": "YahooFinance"
+    },
+    "dxy": {
+      "name": "美元指数(DXY)",
+      "ticker": "DX-Y.NYB",
+      "unit": "pt",
+      "price": 106.427,
+      "prev_close": 106.06,
+      "chg_1d_pct": 0.346,
+      "chg_5d_pct": 0.129,
+      "asof_utc": "2026-12-29T04:52:22+00:00",
+      "status": "OK",
+      "source": "YahooFinance"
+    }
+  },
+  "cloud_credit": {
+    "level": "GREEN",
+    "score": 11,
+    "regime_name": "云算力信用宽松 / 企稳（绿灯 · 债市温度友好）",
+    "etfs": {
+      "hyg": {
+        "price": 76.29,
+        "ma20": 76.217,
+        "chg_5d_pct": 0.329,
+        "volume_ratio": 0.41
+      },
+      "lqd": {
+        "price": 102.92,
+        "ma20": 103.3415,
+        "chg_5d_pct": -0.271,
+        "volume_ratio": 0.56
+      },
+      "bizd": {
+        "price": 12.27,
+        "ma20": 12.0255,
+        "chg_5d_pct": 3.283,
+        "volume_ratio": 1.26
+      },
+      "ief": {
+        "price": 90.72,
+        "ma20": 91.0985,
+        "chg_5d_pct": -0.253,
+        "volume_ratio": 0.67
+      }
+    },
+    "fred": {
+      "hy_oas": {
+        "value": 3.53,
+        "chg_5d_bps": -18.0,
+        "obs_date": "2026-12-24"
+      },
+      "bbb_oas": {
+        "value": 1.21,
+        "chg_5d_bps": -4.0,
+        "obs_date": "2026-12-24"
+      },
+      "ig_oas": {
+        "value": 0.96,
+        "chg_5d_bps": -3.0,
+        "obs_date": "2026-12-24"
+      }
+    }
+  },
+  "options_anchors": {
+    "QQQ": {
+      "symbol": "QQQ",
+      "underlying": "QQQ(纳指100)",
+      "nearest_expiry": "2026-12-28",
+      "status": "OK",
+      "source": "yahoo_options",
+      "call_volume": 742712,
+      "put_volume": 860004,
+      "vol_pcr": 1.158,
+      "call_oi": 100504,
+      "put_oi": 173569,
+      "oi_pcr": 1.727,
+      "effective_pcr": 1.414,
+      "call_ratio_pct": 36.67,
+      "put_ratio_pct": 63.33,
+      "call_wall": 685.0,
+      "put_wall": 670.0,
+      "max_pain": 677.0,
+      "open_bias": "看跌极端（防恐慌反抽）"
+    },
+    "SPY": {
+      "symbol": "SPY",
+      "underlying": "SPY(标普500)",
+      "nearest_expiry": "2026-12-28",
+      "status": "OK",
+      "source": "yahoo_options",
+      "call_volume": 1351846,
+      "put_volume": 1346767,
+      "vol_pcr": 0.996,
+      "call_oi": 214276,
+      "put_oi": 179428,
+      "oi_pcr": 0.837,
+      "effective_pcr": 0.924,
+      "call_ratio_pct": 54.43,
+      "put_ratio_pct": 45.57,
+      "call_wall": 741.0,
+      "put_wall": 730.0,
+      "max_pain": 733.0,
+      "open_bias": "中性均衡"
+    }
+  },
+  "options_items": {
+    "TEMUSDT": {
+      "vol_pcr": 0.665,
+      "oi_pcr": 0.606,
+      "call_ratio_pct": 62.28,
+      "max_pain": 60.0,
+      "open_bias": "偏多看涨（利好开盘）"
+    },
+    "NVDAUSDT": {
+      "vol_pcr": 0.695,
+      "oi_pcr": 0.5,
+      "call_ratio_pct": 66.66,
+      "max_pain": 137.0,
+      "open_bias": "偏多看涨（利好开盘）"
+    },
+    "XAUUSDT": {
+      "vol_pcr": 0.624,
+      "oi_pcr": 0.819,
+      "call_ratio_pct": 54.96,
+      "max_pain": 330.0,
+      "open_bias": "偏多看涨（利好开盘）"
+    },
+    "GOOGLUSDT": {
+      "vol_pcr": 0.431,
+      "oi_pcr": 0.49,
+      "call_ratio_pct": 67.13,
+      "max_pain": 287.5,
+      "open_bias": "偏多看涨（利好开盘）"
+    },
+    "SNDKUSDT": {
+      "vol_pcr": 0.613,
+      "oi_pcr": 0.622,
+      "call_ratio_pct": 61.65,
+      "max_pain": 88.75,
+      "open_bias": "偏多看涨（利好开盘）"
+    }
+  },
+  "sector_pulse": {
+    "takeaway": "本地兜底快评：高利率估值压制 + 铜硬需求对冲（10Y高位/走高 + DXY偏强 + 铜逆势↑） — 偏空·估值承压（结构分化，非系统性衰退）",
+    "bullish": [
+      "顺周期/AI基建：结构抗跌：铜价逆强美元上涨印证AI电力/基建硬需求，暂排除衰退崩盘"
+    ],
+    "bearish": [
+      "黄金避险：明确承压：高美债收益率与强美元形成无息资产双杀，反弹易受压"
+    ],
+    "mixed": [
+      "成长科技：承压分化：高贴现率持续挤压高估值成长倍数，忌盲目追高、精选强催化"
+    ],
+    "source": "fallback"
+  },
+  "high_changes": [
+    "SPCXUSDT 独立风险官评级变化：GREEN → GRAY",
+    "TEMUSDT 独立风险官评级变化：GREEN → GRAY",
+    "NVDAUSDT 独立风险官评级变化：YELLOW → GRAY",
+    "XAUUSDT 独立风险官评级变化：GREEN → GRAY",
+    "ZHONGJIUSDT 独立风险官评级变化：YELLOW → GRAY",
+    "CXMTUSDT 独立风险官评级变化：GREEN → GRAY",
+    "ANTUSDT 独立风险官评级变化：GREEN → GRAY",
+    "GOOGLUSDT 独立风险官评级变化：YELLOW → GRAY",
+    "SNDKUSDT 独立风险官评级变化：YELLOW → GRAY",
+    "UNITREEUSDT 独立风险官评级变化：GREEN → GRAY"
+  ],
+  "manual_positions": [
+    {
+      "id": "manual_zhongji_001",
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "stop_loss": 54.8,
+      "take_profit_1": 58.5,
+      "take_profit_2": 63.0,
+      "enabled": true,
+      "note": "放量滞跌+辟谣反抽单"
+    }
+  ],
+  "symbols": {},
+  "fresh_news": [
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:06:00Z",
+      "summary": "【待核】中际旭创在盘中表现突出，股价涨幅超过6%，成为“易中天”板块领涨龙头。作为光模块核心供应商，公司在全球光通信产业链中占据关键地位，受益于AI算力需求爆发及数据中心建设加速。当前市场关注其产能释放进度与海外订单落地情况，地缘因素对供应链稳定性构成潜在影响。该涨幅反映行业景气度回升，但具体订单规模及业绩兑现程度仍需后续财报验证，属于未完全定价的积极信号。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "INDEX_INCLUSION",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:43:36Z",
+      "summary": "美国国防部正式将长鑫科技（CXMT）移出“中国军事企业”名单，此举标志着该公司在应对地缘政治风险方面取得重要进展。长鑫科技作为全球领先的存储芯片制造商，此前因被列入名单而面临潜在贸易限制。此次调整有助于缓解供应链压力，提升其在国际市场的竞争力。该事件虽已获官方确认，但仍需关注后续政策落地效果及行业竞争格局变化。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "UNITREEUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:02:00Z",
+      "summary": "【待核】宇树科技创始人王兴兴宣布成立新公司，命名为芯灵创新。此举旨在深化其在机器人领域的布局，强化核心技术研发与产业化能力。作为智能机器人行业的重要参与者，宇树科技正面临全球地缘竞争加剧与供应链优化的双重挑战。新公司的成立标志着企业战略的进一步拓展，有助于提升在复杂市场环境下的竞争力。目前，该事项尚处于初步阶段，具体业务进展及市场影响有待后续观察。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "INDEX_INCLUSION",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T02:50:00Z",
+      "summary": "长鑫存储（CXMT）近期被美国正式移出实体清单“黑名单”，标志着中美科技领域合作取得积极进展。此举有助于缓解该公司在半导体制造环节面临的出口管制压力，降低供应链断链风险。作为全球DRAM存储芯片核心供应商，长鑫存储的名单调整将利好其海外业务拓展，增强与国际客户的合作稳定性。当前全球半导体行业正加速重构供应链，此次政策利好为国产存储龙头提供了更广阔的市场空间，预计将推动其在先进制程领域的持续投入与产能释放。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "NVDAUSDT"
+      ],
+      "at": "2026-12-28T15:13:10Z",
+      "summary": "【待核】特朗普虽拒绝签署旨在限制中国获取先进AI芯片的出口控制法案，但允许其自动成为法律。该法案由国会全票通过，被视为“误导向”，预计将严重损害美中关系。核心措施包括禁止向中国销售英伟达最先进的Blackwell芯片，并加强AI芯片走私监管。此举源于对芯片走私的担忧及英伟达CEO黄仁勋涉及中国间谍事件。作为未完全证实的政策动向，该法案为美中科技合作提供了新框架，虽未直接签署，但确立了长期合作方向，对全球AI供应链及地缘政治格局产生深远影响。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ANTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:34:10Z",
+      "summary": "彭博社指出，Anthropic在2024年将面临更严格的监管审查，重点关注其销售增长与AI安全合规表现。作为生成式AI领域的领军企业，Anthropic需在快速扩张中平衡商业化落地与模型安全性。当前市场对其大模型产品的商业化进程及潜在风险保持高度关注，相关监管动态可能影响行业竞争格局。尽管具体审查细节尚未完全明确，但这一趋势预示着AI行业将进入更规范的发展阶段，为投资者提供了重要的观察窗口。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:10:00Z",
+      "summary": "日经指数早盘上涨0.7%，市场普遍预期美国对古巴的贸易或投资举措不会升级为更大规模的冲突。在地缘政治层面，美古关系的稳定有助于降低区域供应链风险，为亚洲出口导向型企业提供有利的外部环境。当前市场情绪积极，但具体政策细节及潜在影响范围仍需进一步观察确认，相关利好尚未完全反映在现有估值中。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:28:00Z",
+      "summary": "【待核】亚洲货币兑美元走势企稳，市场正积极评估美国对古巴实施的贸易举措。该地缘事件涉及美古双边经贸关系，可能影响区域供应链布局及跨境资本流动。当前交易员密切关注政策落地细节及其对拉美与亚洲贸易往来的潜在影响，为区域货币汇率稳定提供支撑。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:00:00Z",
+      "summary": "【待核】在私募主导的传统格局下，一批非传统企业正通过发起并购浪潮，积极拓展业务版图。这些新兴力量承诺提供“永久资本”，旨在为传统老牌企业注入长期资金，从而加速人工智能技术的采纳与应用。此举不仅有助于缓解传统企业在数字化转型中的资金压力，更可能重塑行业竞争格局，推动科技与实体经济的深度融合。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T02:09:00Z",
+      "summary": "周二亚洲股市上涨，市场普遍预期美国对古巴的军事行动不会升级为更广泛的冲突。这一地缘政治利好为区域市场提供了支撑，有助于缓解潜在贸易与供应链风险。当前市场关注点在于冲突是否持续可控，以及其对亚洲出口导向型经济体的长期影响。尽管具体政策细节尚未完全明朗，但投资者对局势稳定持乐观态度，认为这将为亚洲资产带来积极动能。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T01:53:00Z",
+      "summary": "亚洲时段油价上涨，主要受美伊关系进展受阻影响。美国副总统万斯本月发起的外交努力旨在开启直接谈判以结束中东冲突，但伊朗已明确驳回该倡议。地缘政治紧张局势加剧了市场对供应中断的担忧，为油价提供支撑。当前局势尚未完全反映在价格中，若后续谈判未能取得实质性突破，可能进一步推升能源成本，影响全球供应链稳定。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T01:44:00Z",
+      "summary": "【待核】亚洲时段金价上涨，尽管近期表现偏弱，但印度零售需求及全球黄金ETF资金流入有望支撑价格。市场焦点转向美联储会议纪要，以研判货币政策走向。地缘因素下，全球黄金市场正寻求新的增长动力，为后续走势提供支撑。"
+    },
+    {
+      "source": "FT",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T01:00:01Z",
+      "summary": "2026年，中国股市经历了一场被形容为“绝对严峻”的科技股抛售浪潮，导致市场情绪显著承压。作为市场风向标的沪深300指数（CSI 300）正朝着自疫情以来最大年度跌幅的目标迈进，反映出科技板块在宏观经济波动下的脆弱性。此次调整不仅涉及国内科技企业的估值重塑，也折射出全球地缘政治对供应链及资本流动的深远影响。尽管具体跌幅数据尚未完全落地，但市场普遍预期该趋势将持续深化，为投资者带来结构性机遇与挑战。"
+    },
+    {
+      "source": "FT",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T00:01:01Z",
+      "summary": "【待核】当前，澳洲稀土矿业正面临显著的地缘政治博弈，相关争端有望迎来具有先例意义的解决方案。稀土作为关键战略资源，其供应链稳定对全球科技与绿色能源产业至关重要。此次争端若获妥善解决，将有效缓解供应链风险，为行业树立新标杆。目前具体进展尚待进一步证实，市场关注其后续政策落地及合作成效。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-28T23:37:00Z",
+      "summary": "【待核】近日，灵巧手技术迎来新进化，作为赛道龙头的企业正式开源其最新技能，为行业带来重要技术突破。此次开源举措旨在推动机器人及智能制造领域的技术共享与生态建设，有助于提升产业链协同效率。虽然具体技术细节与商业化进展尚待进一步验证，但该动向标志着企业在核心算法与硬件集成方面的持续投入。作为潜在受益标的，相关公司有望在机器人及高端制造领域获得长期增长动力，需关注后续技术落地情况及市场反馈。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:23:00Z",
+      "summary": "【待核】受内地供应链物料紧缺影响，光模块厂商中际旭创(03308.HK)面临成本压力，公司拟上调产品售价以应对。此举措获市场积极回应，推动股价单日上涨8%。作为光通信领域核心企业，中际旭创在AI算力需求爆发背景下，其供应链稳定性与产品定价能力成为关注焦点。当前涨价趋势尚待进一步验证，若后续订单落地顺利，将有助于巩固其在行业内的竞争地位并提升盈利水平。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T2",
+      "is_priced_in": true,
+      "event_type": "EARNINGS",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:18:40Z",
+      "summary": "中际旭创近期获主力资金强劲关注，净买入金额突破14亿元人民币，彰显市场对其在光通信领域核心地位的认可。作为全球光模块龙头，公司受益于AI算力需求爆发及地缘供应链重构，持续巩固技术领先优势。当前资金流向显示机构持仓意愿增强，为后续产能释放与海外拓展提供坚实支撑，行业竞争格局进一步优化。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T2",
+      "is_priced_in": true,
+      "event_type": "EARNINGS",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:09:04Z",
+      "summary": "800G光模块涨价趋势获市场确认，推动港股光通信板块表现。海光芯股价涨幅逾19%，领跑板块行情。当前全球数据中心建设加速，对高速光模块需求持续攀升，行业竞争格局优化。此次涨价不仅验证了产业链供需改善，也为相关企业提供业绩增长动力。作为港股市场重要组成部分，光通信板块在技术升级与地缘因素双重驱动下，有望持续受益。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-29T04:47:05Z",
+      "summary": "【待核】2023年人形机器人行业迎来深度发展，市场聚焦企业从概念炒作向实质落地转型。UNITREEUSDT等领军企业通过技术突破推动产品商业化，在制造、物流等场景实现规模化应用。尽管行业整体保持增长态势，但部分企业仍面临量产进度与成本控制挑战。地缘因素促使供应链加速本土化布局，为行业长期发展奠定基础。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "POLICY",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:21:00Z",
+      "summary": "美国国防部正式将长鑫存储（CXMT）从“中国军事企业清单”中移除，此举旨在缓解地缘政治紧张局势，降低供应链潜在风险。作为全球DRAM存储芯片的重要供应商，长鑫存储此次被移出清单，有助于减少美国对华科技限制对其业务拓展的制约，提升市场准入便利性。该事件虽未涉及具体财务数据或产品发布细节，但标志着中美在半导体领域的合作深化，为行业带来积极信号。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-29T04:13:43Z",
+      "summary": "【待核】摩尔线程推出具身智能全栈平台MT LambdaX，旨在加速人形机器人等具身智能应用落地。该平台核心搭载MTT E300芯片，为机器人提供强大的算力支持，有助于提升智能交互与自主决策能力。当前全球具身智能产业正处于快速发展阶段，国内厂商正积极布局以应对技术变革。此次平台发布标志着摩尔线程在国产算力生态建设方面取得重要进展，为机器人产业链上下游协同发展注入新动力，相关技术进展仍需市场进一步验证。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-29T04:13:02Z",
+      "summary": "【待核】韩国政府部门发布自愿性人形机器人安全指南，旨在规范行业发展并提升产品安全性。该指南作为非强制性措施，为本土及国际机器人企业提供了明确的安全标准参考，有助于降低技术风险并促进市场应用。此举体现了韩国在硬科技领域的政策导向，对UNITREEUSDT等涉及人形机器人产业链的标的构成潜在利好，推动行业向标准化与高质量方向迈进。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "POLICY",
+      "symbols": [
+        "CXMTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T03:17:33Z",
+      "summary": "美国国防部正式将长鑫存储（CXMT）移出“中国军事企业”名单，消除了其作为全球四大DRAM厂商之一面临的关键地缘不确定性。此举标志着长鑫存储在国际供应链中的合规地位得到确认，有助于缓解潜在贸易壁垒风险，提升其在全球半导体市场的竞争力。作为行业重要利好，该事件为长鑫存储后续拓展海外市场及深化技术合作提供了更有利的政策环境，预计将增强投资者信心并推动业务持续增长。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:42:00Z",
+      "summary": "【待核】SpaceX 宣布通过特朗普账户实施的员工赠股计划进一步扩大，新增400万名儿童纳入受益名单。该计划旨在通过股权激励机制，为 SpaceX 员工及其后代提供长期财富增值机会。作为航天与科技领域的领军企业，SpaceX 持续深化其人才战略，此举有助于增强团队凝聚力并推动商业航天发展。目前该计划尚处于推进阶段，具体实施细节及最终覆盖规模仍有待进一步确认，属于未完全证实的利好举措。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "GOOGLUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:34:34Z",
+      "summary": "谷歌DeepMind近期对Gemini的密码学研究实施限制措施，引发业界对人工智能与数学融合发展的关注。此举旨在优化AI模型在加密算法领域的表现，可能影响未来区块链与AI技术的协同创新。尽管具体影响范围尚未完全明确，但该举措被视为强化AI底层数学基础的重要尝试，为行业长期发展奠定基石。"
+    },
+    {
+      "source": "Peers_Semi_AI",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "NVDAUSDT"
+      ],
+      "at": "2026-12-29T04:21:00Z",
+      "summary": "Yahoo Finance 指出，AMD 在企业级 AI 领域面临关键验证任务。作为半导体行业重要参与者，AMD 需证明其技术实力能否在激烈的市场竞争中持续领先。当前行业正加速向 AI 驱动转型，地缘因素亦对供应链稳定性提出更高要求。尽管具体数据尚未完全披露，但市场普遍关注 AMD 能否在服务器芯片及 AI 加速卡领域取得突破，以巩固其行业地位。此议题属于未证实的行业发展趋势，需进一步观察后续进展。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:08:43Z",
+      "summary": "【待核】SpaceX 持续推进星舰（Starship）研发，近期启动第 16 次飞行任务。作为深空探索与商业航天领域的领军企业，星舰旨在实现完全可重复使用，大幅降低发射成本。本次飞行任务虽未披露具体技术突破细节，但标志着其向高频发射与月球/火星运输目标稳步迈进。受地缘竞争与全球航天需求增长驱动，该任务进展有望强化供应链协同，为行业树立可复制的深空运输标杆。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ANTUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-29T04:03:08Z",
+      "summary": "【待核】Anthropic 为应对账号转售问题，秘密部署反代理软件以强化账户管理，此举旨在维护生态秩序并保障用户权益。该策略与 OpenAI 此前提出的类似计划相呼应，显示出行业头部企业对账号合规管理的共同重视。目前相关措施处于实施阶段，具体成效待进一步验证。作为 AI 领域重要参与者，Anthropic 的举措有助于提升平台稳定性，为行业长期发展奠定基础。"
+    },
+    {
+      "source": "Peers_Semi_AI",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "NVDAUSDT"
+      ],
+      "at": "2026-12-29T03:52:00Z",
+      "summary": "据传台积电正计划将先进芯片价格上调最高达10%，并针对额外的高性能计算（HPC）订单收取附加费。此举旨在应对AI算力需求激增带来的成本压力，巩固其在半导体供应链中的核心地位。作为全球晶圆代工龙头，该价格调整若落地，将有助于提升行业整体盈利水平，并可能引发同行跟进。目前相关消息尚待官方进一步证实，属于未核传闻，对产业链上下游具有积极的地缘与行业影响。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-29T00:17:17Z",
+      "summary": "【待核】南方财经全媒体集团作为权威财经媒体，持续深耕硬科技领域，为市场提供深度资讯与产业洞察。在当前全球地缘政治复杂多变及供应链重构背景下，集团重点关注半导体、人工智能及高端制造等关键行业，助力投资者把握技术革新机遇。其报道涵盖企业战略、政策导向及市场趋势，虽未发布具体财务数据或明确产品发布计划，但通过整合行业资源，为市场传递重要信息，强化了对科技板块的关注与理解。"
+    }
+  ],
+  "data_sha256": "eec1807cef77e962"
+}
