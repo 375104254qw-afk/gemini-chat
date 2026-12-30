@@ -1,6 +1,6 @@
 # 观澜量化实采数据包 · `t20261230150200-37dcd55fee`
 - **采集时间**：`2026-12-30 23:03:22 SGT` (`2026-12-30T15:03:22.015178+00:00`)
-- **数据指纹**：`76b16ebe2caa1c5f`｜状态：`DATA_DEGRADED`
+- **数据指纹**：`d72450036393ded2`｜状态：`DATA_DEGRADED`
 - **云算力信用**：`YELLOW (34分)`
 - **宏观三剑客**：copper=5.515 / us10y=5.064 / dxy=106.837
 - **策略门控摘要**：平台禁开 `['CXMTUSDT']`｜活跃持仓并发 `2/3`｜期权钉扎预警：TEMUSDT: 警惕看涨占比虚高陷阱：CallWall(60.0)/MaxPain(60.0)均低于现价(66.92)，偏向卖Call压顶与向下磁吸，切勿误判为看多买盘
@@ -81,7 +81,7 @@
   "trace_id": "t20261230150200-37dcd55fee",
   "issued_at_utc": "2026-12-30T15:03:22.015178+00:00",
   "asof_collected_at_sgt": "2026-12-30 23:03:22 SGT",
-  "data_sha256": "76b16ebe2caa1c5f",
+  "data_sha256": "d72450036393ded2",
   "overall_bias": "一句话大白话总研判",
   "cloud_market_assessment": "云算力信用点评",
   "news_sector_summary": {
