@@ -1,8 +1,9 @@
 # 观澜量化实采数据包 · `t20261230050200-9ac2dc6d92`
 - **采集时间**：`2026-12-30 13:03:22 SGT` (`2026-12-30T05:03:22.332254+00:00`)
-- **数据指纹**：`dbae4e811fdc0c52`｜状态：`DATA_DEGRADED`
+- **数据指纹**：`fa83cc9937b5e514`｜状态：`DATA_DEGRADED`
 - **云算力信用**：`YELLOW (34分)`
 - **宏观三剑客**：copper=5.443 / us10y=5.064 / dxy=106.721
+- **策略门控摘要**：平台禁开 `['CXMTUSDT']`｜活跃持仓并发 `2/3`｜期权钉扎预警：TEMUSDT: 警惕看涨占比虚高陷阱：CallWall(60.0)/MaxPain(60.0)均低于现价(65.02)，偏向卖Call压顶与向下磁吸，切勿误判为看多买盘
 
 ## 10 标的实时快照（含 1W/1D(MA20/MA60)/4H 量比与 K 线形态）
 | 标的 | 现价 | 风控灯(动作) | 1W周线(含降级EMA5/10) | 1D_MA20 / MA60 | 4H_MA20 | 1D量比(预估) | 1D下/上影 | 1D形态 | 4H量比+形态 | 量价信号 | 费率 |
@@ -80,7 +81,7 @@
   "trace_id": "t20261230050200-9ac2dc6d92",
   "issued_at_utc": "2026-12-30T05:03:22.332254+00:00",
   "asof_collected_at_sgt": "2026-12-30 13:03:22 SGT",
-  "data_sha256": "dbae4e811fdc0c52",
+  "data_sha256": "fa83cc9937b5e514",
   "overall_bias": "一句话大白话总研判",
   "cloud_market_assessment": "云算力信用点评",
   "news_sector_summary": {
@@ -119,6 +120,15 @@
       "action": "应对策略"
     }
   ],
+  "risk_constraints": {
+    "max_concurrent_positions": 3,
+    "active_manual_positions": 2,
+    "block_all_new_entries": false,
+    "platform_blocked_symbols": [
+      "CXMTUSDT"
+    ]
+  },
+  "manual_position_reviews": [],
   "symbols": {
     "NVDAUSDT": {
       "rank": 1,

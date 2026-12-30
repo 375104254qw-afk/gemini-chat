@@ -137,40 +137,99 @@
       "vol_pcr": 0.368,
       "oi_pcr": 0.617,
       "call_ratio_pct": 61.83,
+      "call_wall": 60.0,
+      "put_wall": 60.0,
       "max_pain": 60.0,
-      "open_bias": "偏多看涨（利好开盘）"
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "CALL_WALL_OVERHEAD_PINNING",
+        "triple_wall_pin": true,
+        "warning": "警惕看涨占比虚高陷阱：CallWall(60.0)/MaxPain(60.0)均低于现价(65.02)，偏向卖Call压顶与向下磁吸，切勿误判为看多买盘"
+      }
     },
     "NVDAUSDT": {
       "vol_pcr": 0.39,
       "oi_pcr": 0.694,
       "call_ratio_pct": 59.03,
+      "call_wall": 150.0,
+      "put_wall": 125.0,
       "max_pain": 139.0,
-      "open_bias": "偏多看涨（利好开盘）"
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     },
     "XAUUSDT": {
       "vol_pcr": 0.823,
       "oi_pcr": 0.867,
       "call_ratio_pct": 53.55,
+      "call_wall": 343.0,
+      "put_wall": 314.0,
       "max_pain": 331.0,
-      "open_bias": "中性均衡"
+      "open_bias": "中性均衡",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     },
     "GOOGLUSDT": {
       "vol_pcr": 1.161,
       "oi_pcr": 0.466,
       "call_ratio_pct": 68.22,
+      "call_wall": 295.0,
+      "put_wall": 287.5,
       "max_pain": 287.5,
-      "open_bias": "中性均衡"
+      "open_bias": "中性均衡",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     },
     "SNDKUSDT": {
       "vol_pcr": 0.602,
       "oi_pcr": 0.64,
       "call_ratio_pct": 60.98,
+      "call_wall": 150.0,
+      "put_wall": 88.75,
       "max_pain": 88.0,
-      "open_bias": "偏多看涨（利好开盘）"
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     }
   },
-  "sector_pulse": {},
-  "high_changes": [],
+  "sector_pulse": {
+    "takeaway": "高利率与强美元环境下，铜价与硬科技需求韧性对冲估值压力，AI与半导体板块呈现结构性分化。",
+    "bullish": [
+      "铜产业链",
+      "受益于AI电网与工业硬需求，铜价在强美元背景下逆势上涨，有效对冲高利率带来的估值压力。",
+      "光通信与半导体",
+      "中际旭创获大额融资及长鑫存储移出实体清单，叠加800G光模块涨价趋势，巩固供应链地位并释放增长潜力。",
+      "生物医药"
+    ],
+    "bearish": [
+      "无息资产",
+      "美债收益率逼近5%红线与美元指数走强形成双杀，对黄金等高估值无息资产构成持续估值压制。",
+      "部分硬科技龙头",
+      "受地缘局势及行业周期调整影响，超声电子等硬科技龙头股价短期承压，外部需求波动仍需后续订单验证。"
+    ],
+    "mixed": [
+      "人形机器人与AI应用",
+      "长期增长逻辑明确但短期业绩释放节奏尚待验证，Anthropic优化AI办公工具与小鹏汽车战略转型共同推动行业深化。",
+      "能源与金融市场",
+      "亚洲油价与股市在供应复苏下保持稳健，但地缘合作挑战与日元汇率波动仍带来潜在不确定性。"
+    ],
+    "source": "qwen_local"
+  },
+  "high_changes": [
+    "TEMUSDT 独立风险官评级变化：GRAY → YELLOW"
+  ],
   "manual_positions": [
     {
       "id": "manual_zhongji_001",
@@ -184,6 +243,36 @@
       "note": "放量滞跌+辟谣反抽单"
     }
   ],
+  "active_positions": [
+    {
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "stop_loss": 54.8,
+      "leverage": null,
+      "source": "manual_positions",
+      "id": "manual_zhongji_001"
+    },
+    {
+      "symbol": "TEMUSDT",
+      "side": "SHORT",
+      "entry_price": 64.8,
+      "stop_loss": 65.9,
+      "leverage": 1.0,
+      "source": "focus_watchlist",
+      "id": "focus_temusdt_short"
+    }
+  ],
+  "strategy_policy": {
+    "platform_blocked_symbols": [
+      "CXMTUSDT"
+    ],
+    "max_concurrent_positions": 3,
+    "active_position_count": 2,
+    "block_all_new_entries": false,
+    "swing_horizon_days": "1-3",
+    "enforce_below_1d_ma20_ma60_no_long": true
+  },
   "symbols": {
     "SPCXUSDT": {
       "close": 155.14,
@@ -2457,5 +2546,5 @@
       "summary": "宇树科技股价单日大涨超5%，成功重回700元关键价位，推动公司总市值攀升至2847亿元。"
     }
   ],
-  "data_sha256": "dbae4e811fdc0c52"
+  "data_sha256": "fa83cc9937b5e514"
 }
