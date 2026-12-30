@@ -1,54 +1,53 @@
 {
-  "trace_id": "t20261230090200-cb18468e29",
-  "issued_at_utc": "2026-12-30T09:03:46.441828+00:00",
-  "asof_collected_at_sgt": "2026-12-30 17:03:46 SGT",
-  "data_sha256": "697c59038b4cfa6c",
+  "trace_id": "t20261230110200-3e52e7ac30",
+  "issued_at_utc": "2026-12-30T11:04:39.253876+00:00",
+  "asof_collected_at_sgt": "2026-12-30 19:04:39 SGT",
+  "data_sha256": "3896a17faed581c0",
   "data_status": "DATA_DEGRADED",
-  "overall_bias": "【TEM恢复YELLOW触发平仓vs止损复核·SPCX地量摸155.51未收盘确认·继续0新开仓】云信用维持 YELLOW (34分)，铜价冲至 5.5075 (+2.41%)、美债 10Y 5.064%、DXY 106.861；本批次 2 项高危变化均聚焦 TEMUSDT：1h OI 恢复 (+0.0706%) 使其由 GRAY 升回 YELLOW，现价地量反弹至 65.51（距手动止损 65.90 仅 0.60%）触发决策官×风险官复核——结论：0.38x 极度地量反抽受压于 4H MA20 (65.643) 且 60.0 期权三墙压顶未变，延续 66.50 宽止损持有，不恐慌平仓、亦不追空（距 1D MA60 64.92 仅 0.92%）。SPCXUSDT 虽盘中摸至 155.51，但 1D 预估量仅 0.35x 且 20:00 SGT 4H 未收盘，严守放量收盘确认纪律；GOOGL 盘中日线上影扩至 68.7%，ZHONGJI 费率回落至 0.0%，全市场维持 0 新开仓。",
-  "cloud_market_assessment": "云算力信用维持 YELLOW (34分，BIZD 11.84 / 5日 -1.66%、放量 1.62x；LQD 102.78 居 MA20 下方)。SEC 文件证实 Oracle 与 Broadcom 达成最高 157 亿美元（5.50% 固定利率、5 年期、设备抵押）延迟提款贷款，市场传闻指向 OpenAI 自研 Jalapeño 推理芯片机架——进一步印证 AI 基础设施高度依赖厂商融资与表外/抵押杠杆，呼应当前云信用黄灯压力。欧盘前美股科技永续 1D 预估量普遍仅 0.26x–0.38x，AI 硬件链继续执行 <=1.5x 杠杆与半预算门控，全市场维持 0 新开仓。",
+  "overall_bias": "【FOMC纪要前8小时全线极度地量·TEM复核延续66.50宽止损·继续0新开仓】云信用维持 YELLOW (34分)，DXY 升至 106.908、美债 10Y 5.064%、铜 5.5095 (+2.45%)；美东今日 14:00 ET（明晨 03:00 SGT）将公布美联储 12 月 FOMC 纪要，美股科技永续 1D 预估量进一步萎缩至 0.24x–0.34x（NVDA 0.24x 已跌破 0.25x 流动性红线）。本批次唯一高危变化为 TEMUSDT 反抽至 65.62（距手动止损 65.90 仅 0.43%），经决策官×风险官联合复核：0.34x 地量叠加 OI 降 0.38% 属空头回补而非放量反转，价格仍受压于 4H MA20 (65.643) 且 60.0 期权三墙压顶未变，延续 66.50 宽止损持有，重点盯防 20:00 SGT 4H 收线是否收破 66.00。SPCX (155.57) 仍缺放量与 4H 收盘确认，XAU 续跌至 3551.14（盘中上影扩至 65.5%），全市场维持 0 新开仓。",
+  "cloud_market_assessment": "云算力信用维持 YELLOW (34分，BIZD 11.84 / 5日 -1.66%、放量 1.62x；LQD 102.78 居 MA20 下方)。DXY 进一步抬升至 106.908，且明晨 03:00 SGT 美联储 12 月会议纪要落地前市场流动性极度枯竭（NVDA 1D 预估量仅 0.24x、GOOGL 0.29x、SPCX/TEM 0.34x）。AI 硬件链继续执行 <=1.5x 杠杆与半预算门控，全市场维持 0 新开仓。",
   "news_sector_summary": {
     "bullish_sectors": [
-      "生科专利胜诉澄清（Moderna 联邦巡回上诉法院胜诉）：一手核查证实 12 月 29 日美国联邦巡回上诉法院依据 28 U.S.C. § 1498(a) 裁定 Moderna 胜诉，豁免其向 Arbutus/Genevant 支付最高 13 亿美元或有和解金（非本地误传的 3 亿美元）；但与 TEMUSDT 基本面无关，且 MRNA 自身仅 0.5x 假期缩量上涨。",
-      "铜价走强 (+2.41% 至 5.5075) 与 LG CES 2027 推出双足人形机器人 CLOiD（12-22 获 UL 3115 工厂试点认证）：偏宏观景气与行业长期催化，不构成当前高利率下追高理由。"
+      "AI 存储扩产与人形机器人中长期军备竞赛：一手核查确认 SK 海力士计划未来两年向 ASML 采购约 70 亿美元 DUV 光刻设备扩产 AI 存储芯片；韩媒确认现代汽车集团考虑最早 2027 年初向波士顿动力增资逾 1 万亿韩元（约 7.5 亿美元）备战 2028 年 Atlas 量产。均属中长期产业 Capex，不驱动当前地量追高。"
     ],
     "bearish_sectors": [
-      "AI 云厂商融资杠杆警示：Oracle Q2 10-Q 与 Broadcom 年报交叉印证最高 157 亿美元 5.50% 固定利率设备抵押贷款（媒体指向 OpenAI Jalapeño 芯片机架），叠加美债 10Y 5.064% + DXY 106.861 高位，压制云算力与长久期科技股估值。",
-      "宇树科技 12-31 临时股东大会降温：一手公告核查确认 12 月 31 日 14:00 杭州临时股东大会仅审议修订章程、内部治理制度及续聘容诚会计师事务所 3 项常规议案，无新产品或业务催化。"
+      "中际旭创利好一手证伪/降温：12 月 30 日斥资 9998.94 万元回购 27.21 万股 A 股属实，但仅占总股本 0.025%，当日 H 股（03308.HK）仍大跌 4.44%；摩根大通好仓升至 15.68% 实为 12 月 23 日滞后 H 股披露，且同期淡仓亦升至 2.06%，并非今日单边扫货。",
+      "高利率 + 强美元 + FOMC 纪要倒计时：DXY 升至 106.908、美债 10Y 5.064%，Saxo 警示日元逼近美日联合干预敏感区，明晨 03:00 SGT 美联储 12 月纪要落地前黄金（3551.14）与成长股继续承压。"
     ],
-    "takeaway": "本批次核心新增资讯均经一手信源证伪或降温（Moderna 为 13 亿美元而非 3 亿美元且不涉 TEM；宇树股东会为纯治理例会；Oracle/Broadcom 157 亿美元贷款强化云信用杠杆警示）。盘面仍处欧美盘前 0.26x–0.38x 极度地量，维持 0 新开仓，重点守好 TEM 空单与 ZHONGJI 止损纪律。"
+    "takeaway": "本批次新增中际旭创回购/增持消息经一手核查均明显降温（0.025% 微量回购 + 7 天前滞后双边持仓），宏观面聚焦明晨 03:00 SGT 美联储 12 月纪要与美股盘前极度地量，全市场继续 0 新开仓。"
   },
   "prev_day_review": {
-    "summary": "16:04 批次坚持 0 新开仓完全正确：GOOGL 进一步回落至 284.51 且盘中日线上影扩至 68.7%；XAU 续跌至 3559.43；ZHONGJI 资金费率由 +0.063% → +0.023% → 0.0% 彻底冷却但价格仍滞涨于 54.46；TEM 虽地量反抽至 65.51 触发告警，但仍被 4H MA20 (65.643) 压制。",
+    "summary": "17:03 批次维持 0 新开仓继续经受住检验：XAU 续跌至 3551.14 且盘中日线上影扩至 65.5%；NVDA 1D 预估量进一步萎缩至 0.24x；ZHONGJI 虽有回购与摩根大通旧闻但现价 54.61 仍受压于 4H MA20 (55.04) 下方；TEM 最高摸 65.73 后回落至 65.62（仍压在 4H MA20 65.643 下方）。",
     "improvements": [
-      "【TEMUSDT 决策官×风险官复核结论】切勿被 0.38x 极度地量反抽至 65.51（距 65.90 仅 0.60%）洗出 1x 空单；65.90 止损过窄（仅 1.7x ATR 且贴近 4H MA20 65.643 扫损带），必须维持 66.50 宽止损，仅在 4H 实体有效收破 66.00 时主动平仓。",
-      "【SPCXUSDT 严防盘中假突破】现价虽轻触 155.51，但 1D 预估量仅 0.35x 且当前 4H 蜡烛要到 20:00 SGT 才收盘，必须等欧美盘放量（>=0.8x）且 4H 实体收稳 155.50 上方且无长上影再开仓。",
-      "【一手核查纠偏】及时修正本地摘要关于 Moderna 省 3 亿美元的口径误差（实为豁免最高 13 亿美元或有赔付），并确认宇树 12-31 股东会无业务催化，避免情绪化左侧抄底。"
+      "【TEMUSDT 盯紧 20:00 SGT 4H 收盘】现价 65.62 距原 65.90 止损仅 0.43%，但 0.34x 极度缩量 + OI 降 0.38% 确认缺乏增量多头，继续用 66.50 宽止损防扫损，以 20:00 SGT 4H 实体是否收破 66.00 作为唯一主动离场开关。",
+      "【严防“微量回购+滞后增持”诱多】一手核查拆解中际旭创 1 亿元回购仅占总股本 0.025%、摩根大通 15.68% 系 12-23 滞后披露且同步加淡仓，避免在 1D 双均线下方被消息面误导抄底。",
+      "【FOMC 纪要事件风控】距明晨 03:00 SGT 美联储纪要仅剩 8 小时且美股永续极度地量，任何 20:00 SGT 前的盘中微幅突破均不追单。"
     ]
   },
   "divergence_analysis": [
     {
       "symbol": "TEMUSDT",
-      "signal": "评级由 GRAY 恢复 YELLOW + 现价反抽至 65.51 逼近 65.90 手动止损（仅差 0.60%）vs 1D 预估量仅 0.38x 且受压于 4H MA20 (65.643) 与 60.0 期权三墙",
-      "interpretation": "盘中最高摸至 65.62 即在 4H MA20 (65.643) 精准遇阻，属于美盘前极度地量下的技术性反抽，并非放量反转；Moderna 专利胜诉（13 亿美元）属疫苗/LNP 独立事件，对 TEM 无直接基本面溢出。",
-      "action": "严禁新开/加空（距 1D MA60 64.92 仅 0.92% 贴脸支撑）；既有 64.80 1x 空单维持 66.50 宽止损持有，仅在 4H 实体收破 66.00 时主动平仓。"
-    },
-    {
-      "symbol": "SPCXUSDT",
-      "signal": "唯一 1W/1D/4H 三周期多头且盘中轻触 155.51（1H UP）vs 1D 预估量仅 0.35x 且 20:00 SGT 4H 未收盘",
-      "interpretation": "盘中日线上影虽缩至 25.5%，但 0.35x 极度地量下的微幅上探极易在美盘开盘后回踩 4H MA20 (154.90) 乃至洗盘。",
-      "action": "维持 BLOCK_NEW_ENTRIES；等 20:00 SGT 或美盘时段放量（>=0.8x）且 4H 实体收稳 155.50 上方且无长上影，再执行 <=2x 波段多单。"
-    },
-    {
-      "symbol": "GOOGLUSDT",
-      "signal": "1D MA60 (283.67) 贴脸支撑（距 0.29%）vs 16:00 4H 84.6% 倒锤子 + 盘中日线上影骤扩至 68.7%（0.30x 地量）",
-      "interpretation": "上影线从 53.7% 进一步恶化至 68.7% 且现价回落至 284.51，显示 286–287 抛压极强，但下方 0.29% 即是 1D MA60 门板，合约端多空均无盈亏比。",
-      "action": "合约端维持 0 新开仓；现货继续耐心等待反弹 288–290 分批调仓预案。"
+      "signal": "现价 65.62 逼近手动止损 65.90（仅差 0.43%，盘中高点 65.73）vs 1D 预估量萎缩至 0.34x + 1H OI 下降 0.38% + 压制于 4H MA20 (65.643) 下方",
+      "interpretation": "盘中轻触 65.73 即回落至 4H MA20 (65.643) 下方，且 OI 下行说明是极度清淡盘里的空头回补而非主动买盘，12-31 到期 60.0 期权三墙压顶逻辑未破坏。",
+      "action": "严禁新开/加空（距 1D MA60 64.92 仅 1.08% 贴脸支撑）；既有 64.80 1x 空单延续 66.50 宽止损持有，盯紧 20:00 SGT 4H 收盘，仅实体收破 66.00 时主动平仓。"
     },
     {
       "symbol": "ZHONGJIUSDT",
-      "signal": "资金费率彻底冷却至 0.0%（OI 续降 0.28%）vs 1D (70.8%) + 4H (71.5%) 双周期严格倒锤子压制（现价 54.46）",
-      "interpretation": "杠杆追多拥挤度已出清，但 3.26x 放量下跌结构下仍深陷 1D MA20 (62.23) / MA60 (68.76) 下方，反弹缺乏买盘承接。",
+      "signal": "今日公告 9998.94 万元 A 股回购 + 摩根大通 H 股好仓 15.68% vs H 股收跌 4.44% + 永续仍居 4H MA20 (55.04) 与 1D 双均线下方（54.61）",
+      "interpretation": "一手核查显示回购仅占总股本 0.025%，摩根大通数据系 12-23 滞后披露且淡仓同步升至 2.06%，无法扭转 1D (70.8%) + 4H (71.5%) 双周期倒锤子压制。",
       "action": "严禁新开多单；既有 55.97 多单维持反抽 54.80–55.00 减亏离场、硬止损 53.85 不动摇。"
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "signal": "盘中微升至 155.57（OI +0.22%，日线上影缩至 24.2%）vs 1D 预估量进一步萎缩至 0.34x + 1H 趋势转为 SIDE",
+      "interpretation": "三周期多头结构依然全场最佳，但在 0.34x 极度地量且 FOMC 纪要临近的窗口下，缺乏有效突破动能。",
+      "action": "维持 BLOCK_NEW_ENTRIES；等 20:00 SGT / 美盘放量（>=0.8x）且 4H 实体站稳 155.50 上方且无长上影再介入。"
+    },
+    {
+      "symbol": "XAUUSDT",
+      "signal": "美国打击古巴海军设施等地缘消息 vs 金价续跌至 3551.14（盘中日线上影扩至 65.5%，OI 增 0.63%）",
+      "interpretation": "DXY 走强至 106.908 + 美债 10Y 5.064% 完全压倒避险叙事，放量（1.12x）收 65.5% 长上影显示空头顺势压制强劲。",
+      "action": "1D MA20/MA60 双下方严禁开多；明晨 03:00 SGT FOMC 纪要窗口前亦不追空，保持观望。"
     }
   ],
   "risk_constraints": {
@@ -65,35 +64,35 @@
       "symbol": "TEMUSDT",
       "side": "SHORT",
       "entry_price": 64.8,
-      "current_price": 65.51,
+      "current_price": 65.62,
       "recommendation": "HOLD_WITH_WIDE_STOP",
       "stop_loss": 66.5,
-      "rationale": "【决策官×风险官联合复核：不平仓·维持 66.50 宽止损】虽然现价 65.51 距原设 65.90 仅 0.60%，但本次反抽发生在 0.38x 极度地量时段，盘中高点 65.62 精准受压于 4H MA20 (65.643)，且 12-31 到期 60.0 期权三墙（CallWall/PutWall/MaxPain）向下磁吸未变，Moderna 胜诉亦与 TEM 无直接关联。65.90 处于扫损带内，建议不要恐慌平仓，继续以 66.50 为硬止损持有 1x 空单；仅当 4H 实体有效收破 66.00 时主动止损离场。"
+      "rationale": "【决策官×风险官联合复核：不恐慌平仓·维持 66.50 宽止损·盯紧 20:00 SGT 4H 收线】现价 65.62 距原 65.90 仅差 0.43%，但盘中最高 65.73 迅速回落至 4H MA20 (65.643) 下方，1D 预估量进一步缩至 0.34x 且 1H OI 降 0.38%，属无量空头回补而非趋势反转；12-31 到期 60.0 期权三墙压顶未变。维持 66.50 宽止损持有 1x 空单，仅当 20:00 SGT 或后续 4H 实体有效收破 66.00 时主动止损离场。"
     },
     {
       "position_id": "manual_zhongji_001",
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 54.46,
+      "current_price": 54.61,
       "recommendation": "EXIT_ON_BOUNCE_OR_HARD_STOP_53_85",
       "stop_loss": 53.85,
-      "rationale": "【费率归零但双周期倒锤子压顶·严守 53.85 底线】资金费率虽回落至 0.0%，但 1D (70.8%) 与 4H (71.5%) 双周期严格倒锤子仍压制于 4H MA20 (55.04) 下方，且光模块涨价传闻已降温。若原 55.97 多单尚未离场，绝不补仓，反抽 54.80–55.00 坚决出局，硬止损锁死 53.85。"
+      "rationale": "【微量回购难改弱势·严守 53.85 底线】一手核查证实今日 1 亿元回购仅占总股本 0.025%（H 股仍跌 4.44%），摩根大通 15.68% 属 12-23 滞后披露且伴随淡仓上升。1D (70.8%) + 4H (71.5%) 双周期倒锤子压制未解，若原 55.97 多单仍在手，绝不补仓，反抽 54.80–55.00 坚决离场，硬止损锁死 53.85。"
     }
   ],
   "symbols": {
     "SPCXUSDT": {
       "rank": 1,
-      "win_rate_tier": "观察(盘中摸155.51但0.35x极度地量)",
+      "win_rate_tier": "观察(唯一三周期多头但0.34x极度地量)",
       "direction": "NEUTRAL",
       "confidence": "MEDIUM",
-      "catalyst": "全场唯一 1W/1D/4H 三周期多头标的，盘中上影缩至 25.5%，结构最具弹性。",
-      "volume_signal": "现价 155.51（1H UP，OI +0.0006%），但 1D 预估量仅 0.35x、前一根 4H 仅 0.47x 缩量留 54.1% 宽上影，当前 4H 蜡烛尚未到 20:00 SGT 收盘。",
-      "divergence_note": "盘中摸过 155.50 观察线但缺乏真实成交量与 4H 收盘确认，谨防美盘前假突破回踩 4H MA20 (154.90)。",
-      "entry_zone": "观望（等 20:00 SGT / 美盘放量 >=0.8x 且 4H 实体站稳 155.50 上方且无长上影再介入）",
+      "catalyst": "全场唯一 1W/1D/4H 三周期多头标的，盘中上影缩至 24.2%，静待美盘流动性与 20:00 SGT 4H 收线。",
+      "volume_signal": "现价 155.57（1H 转 SIDE，OI +0.2175%），但 1D 预估量进一步萎缩至 0.34x、4H 预估量仅 0.31x。",
+      "divergence_note": "地量微幅站上 155.50 缺乏成交量背书，叠加明晨 03:00 SGT FOMC 纪要事件风险，不抢跑。",
+      "entry_zone": "观望（等 20:00 SGT / 美盘放量 >=0.8x 且 4H 实体收稳 155.50 上方且无长上影再评估）",
       "target": "TP1 159.0 / TP2 163.0（条件预案）",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：0.35x 极度地量不具备有效突破条件，严守“实体收盘+放量”双门槛。",
+      "second_order_check": "二阶核验：0.34x 极度地量+FOMC 纪要前夕，严守放量收盘确认纪律。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -107,20 +106,20 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【结构最强但缺放量与 4H 收盘确认】维持 BLOCK_NEW_ENTRIES，静待 20:00 SGT 及美盘量能验证。"
+      "rationale": "【结构最强但 0.34x 极度地量+纪要前夕】维持 BLOCK_NEW_ENTRIES，静待 20:00 SGT 及美盘放量确认。"
     },
     "TEMUSDT": {
       "rank": 2,
-      "win_rate_tier": "持仓复核(恢复YELLOW·既有空单续持)",
+      "win_rate_tier": "持仓复核(逼近65.90·延续66.50宽止损)",
       "direction": "NEUTRAL",
       "confidence": "MEDIUM",
-      "catalyst": "1h OI 恢复 (+0.0706%) 使评级由 GRAY 升回 YELLOW；12-31 到期 60.0 期权三墙压顶未变；一手核查确认 Moderna 胜诉（13 亿美元）与 TEM 基本面无关。",
-      "volume_signal": "现价 65.51（盘中高点 65.62），但 1D 预估量仅 0.38x、前 4H 仅 0.39x，精准受压于 4H MA20 (65.643) 下方。",
-      "divergence_note": "下方距 1D MA60 (64.92) 仅 0.92% 贴脸支撑禁止新开追空；上方受 4H MA20 压制且极度缩量，支持既有 1x 空单延续 66.50 宽止损。",
+      "catalyst": "12-31 到期 60.0 期权三墙压顶未变；美银重申 Moderna 中性评级属同业无关噪音。",
+      "volume_signal": "现价 65.62（盘中最高 65.73 后回落），1D 预估量缩至 0.34x、4H 预估量 0.28x、1H OI 降 0.38%，仍受压于 4H MA20 (65.643) 下方。",
+      "divergence_note": "下方距 1D MA60 (64.92) 仅 1.08% 贴脸支撑禁止新开追空；无量反抽受压于 4H MA20，支持既有 1x 空单延续 66.50 宽止损。",
       "entry_zone": "不新开/不加仓（既有 64.80 1x 空单维持 66.50 宽止损持有，仅 4H 实体收破 66.00 主动离场）",
       "target": "持仓参考 TP1 63.10 / TP2 60.50–61.00",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：贴脸 1D MA60 禁追空，同时拒绝在 0.38x 地量反抽中恐慌平掉健康 1x 空单。",
+      "second_order_check": "二阶核验：贴脸 1D MA60 禁追空，且拒绝在 0.34x 地量回补中被洗出健康 1x 空单。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -134,20 +133,20 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【恢复 YELLOW·贴脸 MA60 禁加空·既有空单宽止损续持】维持 BLOCK_NEW_ENTRIES。"
+      "rationale": "【贴脸 MA60 禁加空·既有 1x 空单 66.50 宽止损续持】维持 BLOCK_NEW_ENTRIES。"
     },
     "ANTUSDT": {
       "rank": 3,
-      "win_rate_tier": "观望(贴脸4H MA60禁追多)",
+      "win_rate_tier": "观望(高位地量反弹·仍居4H MA20下)",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "catalyst": "Umber Finch 移除事件已消化；美盘前缺乏新催化。",
-      "volume_signal": "现价回落至 152.37（1H DOWN，OI +0.0836%，费率 -0.0110%），重新跌回 4H MA60 (152.51，距 0.09%) 下方，1D 预估量仅 0.33x。",
-      "divergence_note": "4W 分位 0.90 处于箱体顶部，且 4H MA60 得而复失，高位地量滞涨。",
+      "catalyst": "美盘前无新增基本面催化。",
+      "volume_signal": "现价回升至 153.28（1H SIDE，OI +0.18%，费率 -0.0113%），重新站上 4H MA60 (152.51)，但 1D 预估量仅 0.33x 且仍受压于 4H MA20 (155.04) 下方。",
+      "divergence_note": "4W 分位 0.90 处于箱体顶部，0.33x 极度地量反抽缺乏延续性。",
       "entry_zone": "观望",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：贴脸 4H MA60 (0.09%) 阻力+0.33x 极度地量，严禁追多。",
+      "second_order_check": "二阶核验：高位箱顶+0.33x 极度地量+FOMC 纪要前夕，不追多。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -161,47 +160,20 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【4H MA60 得而复失+0.33x 地量】维持 BLOCK_NEW_ENTRIES。"
-    },
-    "NVDAUSDT": {
-      "rank": 4,
-      "win_rate_tier": "观望(0.26x极度地量+54%长上影)",
-      "direction": "NEUTRAL",
-      "confidence": "LOW",
-      "catalyst": "Oracle/Broadcom 157 亿美元 AI 机架贷款印证算力需求但也放大云信用杠杆担忧，云信用维持 YELLOW (34分)。",
-      "volume_signal": "现价 140.64（1H SIDE，OI -0.189%），1D 预估量仅 0.26x（紧贴 0.25x 红线），盘中日线上影 41.8%、前 4H 留 54.1% 宽上影。",
-      "divergence_note": "夹在 4H MA60 (140.11) 与 4H MA20 (140.97) 极窄区间内，极度地量无方向。",
-      "entry_zone": "观望",
-      "target": "N/A",
-      "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：0.26x 极度地量 + 1D MA60 (152.07) 下方弱势格局，不参与。",
-      "risk_light": "YELLOW",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
-      "actual_sl_buffer": null,
-      "sl_buffer_pass": true,
-      "rationale": "【0.26x 极度地量+均线夹板】严格 0 新开仓。"
+      "rationale": "【高位地量反抽+4H MA20 压制】维持 BLOCK_NEW_ENTRIES。"
     },
     "GOOGLUSDT": {
-      "rank": 5,
-      "win_rate_tier": "观望(日线上影扩至68.7%+4H 84.6%倒锤子)",
+      "rank": 4,
+      "win_rate_tier": "观望(65.4%日线上影+4H 84.6%倒锤子)",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "catalyst": "云信用黄灯与 Gemini 4 测试环境被黑余波未散。",
-      "volume_signal": "现价续跌至 284.51（1H DOWN），1D 预估量仅 0.30x 但盘中日线上影骤扩至 68.7%，叠加 16:00 4H 84.6% 极度严格倒锤子。",
-      "divergence_note": "上方长上影强压，下方紧贴 1D MA60 (283.67，距 0.29%) 支撑，多空双堵。",
+      "catalyst": "谷歌宣布 2027-01-31 移除 Pixel AI 相机教练属非核心微调；云信用黄灯与安全事件余波仍在。",
+      "volume_signal": "现价 284.91（1H DOWN），1D 预估量仅 0.29x、盘中日线上影高达 65.4%，叠加 4H 84.6% 极度严格倒锤子。",
+      "divergence_note": "上方长上影强压，下方紧贴 1D MA60 (283.67，距 0.44%) 支撑，多空双堵。",
       "entry_zone": "观望（现货按 288–290 反弹分批调仓预案执行）",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：贴脸 1D MA60 (0.29%) 禁追空，68.7% 日线上影+84.6% 4H 倒锤子禁追多。",
+      "second_order_check": "二阶核验：贴脸 1D MA60 (0.44%) 禁追空，65.4% 日线上影+0.29x 地量禁追多。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -215,20 +187,47 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【68.7% 日线上影+贴脸 MA60 支撑】维持 BLOCK_NEW_ENTRIES。"
+      "rationale": "【65.4% 日线上影+贴脸 MA60 支撑】维持 BLOCK_NEW_ENTRIES。"
+    },
+    "NVDAUSDT": {
+      "rank": 5,
+      "win_rate_tier": "观望(0.24x跌破流动性红线)",
+      "direction": "NEUTRAL",
+      "confidence": "LOW",
+      "catalyst": "云信用维持 YELLOW (34分)，FOMC 纪要前交投极度清淡。",
+      "volume_signal": "现价 140.63（1H SIDE），1D 预估量进一步跌至 0.24x（跌破 0.25x 极端流动性红线），盘中日线上影扩至 45.8%、前 4H 留 54.1% 宽上影。",
+      "divergence_note": "极度地量夹在 4H MA60 (140.11) 与 4H MA20 (140.97) 之间，无交易价值。",
+      "entry_zone": "观望",
+      "target": "N/A",
+      "rr": "N/A（禁开新仓）",
+      "second_order_check": "二阶核验：1D 预估量 0.24x < 0.25x 红线且 1D MA60 (152.07) 下方弱势，绝对观望。",
+      "risk_light": "YELLOW",
+      "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
+      "entry_low": null,
+      "entry_high": null,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
+      "atr14": null,
+      "min_sl_buffer": null,
+      "actual_sl_buffer": null,
+      "sl_buffer_pass": true,
+      "rationale": "【0.24x 极端地量+均线夹板】严格 0 新开仓。"
     },
     "XAUUSDT": {
       "rank": 6,
-      "win_rate_tier": "观望(1D双均线下方续跌)",
+      "win_rate_tier": "观望(65.5%长上影续跌+FOMC前夕)",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "catalyst": "美债 10Y 5.064% + DXY 106.861 持续施压贵金属，市场静待美联储纪要。",
-      "volume_signal": "现价续跌至 3559.43（1H DOWN，OI +0.0764%），1D 预估量 1.21x、上影扩至 38.8%，稳居 4H MA20 (3605) 与 1D MA20 (3660) / MA60 (3759) 双均线下方。",
-      "divergence_note": "空头顺势压制但事件风险（美联储纪要）临近，且不逆势抄底。",
+      "catalyst": "DXY 升至 106.908 + 美债 10Y 5.064% 压制无息资产，明晨 03:00 SGT 美联储 12 月纪要临近。",
+      "volume_signal": "现价续跌至 3551.14（1H DOWN，OI 增 0.63%），1D 预估量 1.12x、盘中日线上影骤扩至 65.5%，稳居 4H MA20 (3605) 与 1D 双均线下方。",
+      "divergence_note": "地缘消息未能提振金价，空头顺势占优但 FOMC 纪要事件窗口临近。",
       "entry_zone": "观望（1D 双均线下方严禁开多）",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：1D 双均线下方禁多，高波动事件窗口前不追空。",
+      "second_order_check": "二阶核验：1D 双均线下方禁多，FOMC 纪要前 8 小时不追空。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -242,7 +241,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【1D 双均线下方+高利率压制】严格 0 新开仓。"
+      "rationale": "【1D 双均线下方+65.5% 上影+纪要前夕】严格 0 新开仓。"
     },
     "SNDKUSDT": {
       "rank": 7,
@@ -250,8 +249,8 @@
       "direction": "NEUTRAL",
       "confidence": "LOW",
       "catalyst": "本地风控持续 BLOCK_NEW_ENTRIES（历史价格断层待核）。",
-      "volume_signal": "现价 87.60（1H UP，OI +0.5266%），1D 预估量仅 0.26x，紧贴 4H MA60 (87.90，距 0.34%) 阻力。",
-      "divergence_note": "本地硬禁开 + 贴脸 4H MA60 门口压制。",
+      "volume_signal": "现价 87.94（1H UP，OI +0.23%），1D 预估量仅 0.26x，正贴 4H MA60 (87.90) 关口。",
+      "divergence_note": "本地硬禁开 + 0.26x 极度地量。",
       "entry_zone": "禁止新开仓",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
@@ -273,16 +272,16 @@
     },
     "ZHONGJIUSDT": {
       "rank": 8,
-      "win_rate_tier": "观望(费率归零但双周期倒锤子压顶)",
+      "win_rate_tier": "观望(回购仅0.025%+双周期倒锤子)",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "catalyst": "光模块涨价传闻已降温，缺乏新利多催化。",
-      "volume_signal": "现价 54.46（1H SIDE，OI -0.2817%），资金费率彻底冷却至 0.0%，但日内仍跌 -2.54%（1D 预估量 3.26x），1D (70.8%) + 4H (71.5%) 双周期倒锤子压制于 4H MA20 (55.04) 下方。",
-      "divergence_note": "费率归零仅说明多头拥挤度释放，1D MA20 (62.23) / MA60 (68.76) 双重下方严禁开多。",
+      "catalyst": "一手核查证实 9998.94 万元 A 股回购仅占总股本 0.025%（H 股今日仍跌 4.44%），摩根大通 15.68% 属 12-23 滞后 H 股披露且伴随淡仓升至 2.06%。",
+      "volume_signal": "现价 54.61（1H DOWN，OI -0.20%，费率 0.0%），日内跌 -2.45%（1D 预估量 2.70x），1D (70.8%) + 4H (71.5%) 双周期倒锤子压制于 4H MA20 (55.04) 下方。",
+      "divergence_note": "微量回购与滞后持仓难改 1D MA20 (62.23) / MA60 (68.76) 双重空头压制。",
       "entry_zone": "观望（既有 55.97 多单反抽 54.80–55.00 离场，硬止损 53.85）",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：1D 双均线下方严禁逆势开多，防回踩 53.85 止损带。",
+      "second_order_check": "二阶核验：1D 双均线下方严禁逆势开多，防回踩 53.85。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -296,20 +295,20 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【双周期倒锤子+1D 双均线下方】严格 0 新开仓。"
+      "rationale": "【微量回购降温+双周期倒锤子+1D 双均线下方】严格 0 新开仓。"
     },
     "UNITREEUSDT": {
       "rank": 9,
-      "win_rate_tier": "观望(股东会为纯治理例会+1D双均线下)",
+      "win_rate_tier": "观望(板块资金净流出+1D双均线下)",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "catalyst": "一手公告核查确认 12-31 宇树临时股东大会仅审议章程、治理制度与续聘审计机构 3 项常规议案，无新产品或业务催化；LG CLOiD 为行业背景新闻。",
-      "volume_signal": "现价 100.05（1H DOWN，OI +0.0361%），日内 -1.71%（1D 预估量 2.18x，下影扩至 50.5%），但前 4H 放量 1.93x 破下轨留宽上影，仍深陷 1D MA20 (107.60) / MA60 (104.60) 下方。",
-      "divergence_note": "100 关口虽有长下影承接，但 1D 双均线下方叠加股东会无业务催化，不左侧抄底。",
+      "catalyst": "21 财经显示机械设备板块净流出超 1 亿元（含宇树）；波士顿动力拟增资 1 万亿韩元属 2028 远期行业竞争，不驱动短线反抽。",
+      "volume_signal": "现价 99.99（1H DOWN，OI -0.18%），日内 -1.81%（1D 预估量 1.79x，下影 48.0%），仍深陷 1D MA20 (107.60) / MA60 (104.60) 下方。",
+      "divergence_note": "100 关口虽有下影承接，但 1H 仍为 DOWN 且板块资金净流出，严禁左侧抄底。",
       "entry_zone": "观望（1D 双均线下方严禁逆势开多）",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
-      "second_order_check": "二阶核验：1H 仍处 DOWN 趋势且 1D 双均线压制，严禁抄底。",
+      "second_order_check": "二阶核验：1D 双均线下方禁多，绝不博短线反弹。",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -323,16 +322,16 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【股东会无业务催化+1D 双均线下方】严格 0 新开仓。"
+      "rationale": "【资金净流出+1D 双均线下方】严格 0 新开仓。"
     },
     "CXMTUSDT": {
       "rank": 10,
-      "win_rate_tier": "平台禁开(GRAY+OI续降2.06%)",
+      "win_rate_tier": "平台禁开(GRAY+1D双均线下)",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "catalyst": "平台永久禁开 + GRAY 隔离；1260H 移出属已消化旧闻。",
-      "volume_signal": "现价 5.418（1H DOWN，OI 续降 -2.0636%），1D 预估量 2.27x、上影 61.0%，前 4H 72.4% 严格长上影，持续受压于 1D MA20 (5.853) / MA60 (5.825) 下方。",
-      "divergence_note": "平台禁开 + GRAY + 资金持续流出（OI -2.06%）。",
+      "catalyst": "平台永久禁开 + GRAY 隔离；SK 海力士 70 亿美元向 ASML 采购 DUV 属同业中长期扩产。",
+      "volume_signal": "现价 5.418（1H SIDE，OI -0.46%），1D 预估量 1.90x、上影 61.0%，前 4H 72.4% 严格长上影。",
+      "divergence_note": "平台禁开 + GRAY + 1D 双均线下方。",
       "entry_zone": "平台禁开（不可交易）",
       "target": "N/A",
       "rr": "N/A（禁开新仓）",
@@ -350,7 +349,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "【平台禁开 + GRAY + OI 流出】绝对禁止新开仓。"
+      "rationale": "【平台禁开 + GRAY】绝对禁止新开仓。"
     }
   },
   "risk_officer_audit": {
@@ -359,6 +358,6 @@
     "warning_count": 0,
     "executable_count": 0,
     "red_team_required": false,
-    "summary": "独立风险官确定性硬风控脚本校验通过（APPROVED，0 VETO / 0 WARNING）。云信用维持 YELLOW (34分)，CXMTUSDT 严格执行 GRAY 与平台禁开零绕过；TEMUSDT 恢复 YELLOW 并完成“平仓 vs 止损”联合复核（0.38x 地量反抽受压于 4H MA20 65.643，延续 66.50 宽止损持有，不恐慌平仓、不贴脸追空）；SPCXUSDT 虽盘中摸 155.51 但 0.35x 地量未过 4H 收盘确认，全市场 10 标的维持 BLOCK_NEW_ENTRIES（0x / 0 USDT）。"
+    "summary": "独立风险官确定性硬风控脚本校验通过（APPROVED，0 VETO / 0 WARNING）。云信用维持 YELLOW (34分)，明晨 03:00 SGT 美联储 12 月纪要前全市场极度地量（NVDA 0.24x 跌破 0.25x 红线）；CXMTUSDT 与 SNDKUSDT 严格零绕过禁开；TEMUSDT 完成“平仓 vs 止损”联合复核（0.34x 地量 + OI 降 0.38% 受压于 4H MA20 65.643，延续 66.50 宽止损持有，盯紧 20:00 SGT 4H 收盘）；全市场 10 标的维持 BLOCK_NEW_ENTRIES（0x / 0 USDT）。"
   }
 }
