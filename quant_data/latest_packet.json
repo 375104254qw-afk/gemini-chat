@@ -137,40 +137,116 @@
       "vol_pcr": 0.368,
       "oi_pcr": 0.617,
       "call_ratio_pct": 61.83,
+      "call_wall": 60.0,
+      "put_wall": 60.0,
       "max_pain": 60.0,
-      "open_bias": "偏多看涨（利好开盘）"
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "CALL_WALL_OVERHEAD_PINNING",
+        "triple_wall_pin": true,
+        "warning": "警惕看涨占比虚高陷阱：CallWall(60.0)/MaxPain(60.0)均低于现价(65.12)，偏向卖Call压顶与向下磁吸，切勿误判为看多买盘"
+      }
     },
     "NVDAUSDT": {
       "vol_pcr": 0.39,
       "oi_pcr": 0.694,
       "call_ratio_pct": 59.03,
+      "call_wall": 150.0,
+      "put_wall": 125.0,
       "max_pain": 139.0,
-      "open_bias": "偏多看涨（利好开盘）"
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     },
     "XAUUSDT": {
       "vol_pcr": 0.823,
       "oi_pcr": 0.867,
       "call_ratio_pct": 53.55,
+      "call_wall": 343.0,
+      "put_wall": 314.0,
       "max_pain": 331.0,
-      "open_bias": "中性均衡"
+      "open_bias": "中性均衡",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     },
     "GOOGLUSDT": {
       "vol_pcr": 1.161,
       "oi_pcr": 0.466,
       "call_ratio_pct": 68.22,
+      "call_wall": 295.0,
+      "put_wall": 287.5,
       "max_pain": 287.5,
-      "open_bias": "中性均衡"
+      "open_bias": "中性均衡",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     },
     "SNDKUSDT": {
       "vol_pcr": 0.602,
       "oi_pcr": 0.64,
       "call_ratio_pct": 60.98,
+      "call_wall": 150.0,
+      "put_wall": 88.75,
       "max_pain": 88.0,
-      "open_bias": "偏多看涨（利好开盘）"
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
     }
   },
-  "sector_pulse": {},
-  "high_changes": [],
+  "sector_pulse": {
+    "takeaway": "高利率与强美元环境下，硬需求与政策利好驱动科技与医药板块结构性分化，黄金避险属性短期承压。",
+    "bullish": [
+      "半导体（CXMT）：长鑫存储移出涉军名单，缓解出口管制压力并增强供应链韧性。",
+      "生物医药（Moderna）：成功避免约13亿美元专利支付，显著优化现金流并巩固技术壁垒。",
+      "人工智能（ANT）：推出新版办公套件并优化隐私模块，推动职场工具智能化融合。"
+    ],
+    "bearish": [
+      "黄金：地缘局势升级但避险资金流入不足，金价维持稳态缺乏显著上涨动力。",
+      "高估值科技：美债收益率逼近5%红线，持续挤压高估值成长股的估值倍数。",
+      "无息资产：强美元环境形成双杀效应，限制无息资产在资金成本上升背景下的表现。"
+    ],
+    "mixed": [
+      "人形机器人（广东鸿图）：业绩修复窗口期面临订单转化与成本控制的不确定性。",
+      "传统制造转型：皮革企业跨界布局算力光模块，但受治理合规挑战影响估值释放节奏。",
+      "能源市场：亚洲油价在供应复苏与地缘合作停滞中维持平衡，呈现震荡格局。"
+    ],
+    "source": "qwen_local"
+  },
+  "high_changes": [
+    "XAUUSDT [4h] 新出现放量(1.95x)布林刺穿：破下轨收回",
+    "XAUUSDT [4h] 新出现『放量滞跌承接』（量比1.95x/预估2.85x，现价 3556.0）",
+    "XAUUSDT [4h] 新出现『放量滞涨派发』（量比1.95x/预估2.85x，现价 3556.0）",
+    "XAUUSDT [1d] 触发『日线放量滞跌/吸收』（现价 3556.0）",
+    "ZHONGJIUSDT [1d] 新出现『倒锤子』战法信号（现价 54.0）",
+    "ZHONGJIUSDT [1d] 新出现『放量滞跌承接』（量比1.78x/预估4.66x，现价 54.0）",
+    "ZHONGJIUSDT [1d] 新出现『放量滞涨派发』（量比1.78x/预估4.66x，现价 54.0）",
+    "ZHONGJIUSDT [4h] 新出现『下穿MA20』（现价 54.0）",
+    "ZHONGJIUSDT [1d] 触发『日线放量滞跌/吸收』（现价 54.0）",
+    "CXMTUSDT [4h] 新出现『放量滞涨派发』（量比2.18x/预估0.97x，现价 5.403）",
+    "CXMTUSDT [1d] 触发『日线放量滞跌/吸收』（现价 5.403）",
+    "SNDKUSDT [4h] 新出现『放量滞跌承接』（量比0.44x/预估1.67x，现价 86.7）",
+    "SNDKUSDT [4h] 新出现『放量滞涨派发』（量比0.44x/预估1.67x，现价 86.7）",
+    "UNITREEUSDT [4h] 新出现放量(4.07x)布林刺穿：实体穿下轨,破下轨轨外",
+    "UNITREEUSDT [1d] 触发『日线放量滞跌/吸收』（现价 98.71）",
+    "NVDAUSDT 独立风险官评级变化：GRAY → YELLOW",
+    "XAUUSDT 独立风险官评级变化：GRAY → GREEN",
+    "ZHONGJIUSDT 独立风险官评级变化：GRAY → YELLOW",
+    "ANTUSDT 独立风险官评级变化：GRAY → YELLOW",
+    "GOOGLUSDT 独立风险官评级变化：GRAY → YELLOW",
+    "SNDKUSDT 独立风险官评级变化：GRAY → YELLOW",
+    "UNITREEUSDT 独立风险官评级变化：GRAY → GREEN"
+  ],
   "manual_positions": [
     {
       "id": "manual_zhongji_001",
@@ -184,6 +260,36 @@
       "note": "放量滞跌+辟谣反抽单"
     }
   ],
+  "active_positions": [
+    {
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "stop_loss": 54.8,
+      "leverage": null,
+      "source": "manual_positions",
+      "id": "manual_zhongji_001"
+    },
+    {
+      "symbol": "TEMUSDT",
+      "side": "SHORT",
+      "entry_price": 64.8,
+      "stop_loss": 65.9,
+      "leverage": 1.0,
+      "source": "focus_watchlist",
+      "id": "focus_temusdt_short"
+    }
+  ],
+  "strategy_policy": {
+    "platform_blocked_symbols": [
+      "CXMTUSDT"
+    ],
+    "max_concurrent_positions": 3,
+    "active_position_count": 2,
+    "block_all_new_entries": false,
+    "swing_horizon_days": "1-3",
+    "enforce_below_1d_ma20_ma60_no_long": true
+  },
   "symbols": {
     "SPCXUSDT": {
       "close": 154.88,
@@ -2462,5 +2568,5 @@
       "summary": "宇树科技股价单日大涨超5%，成功重回700元关键价位，推动公司总市值攀升至2847亿元。"
     }
   ],
-  "data_sha256": "f472880e9ecfa4e7"
+  "data_sha256": "0cd18c3347f5e987"
 }
