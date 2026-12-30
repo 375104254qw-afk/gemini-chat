@@ -1,11 +1,11 @@
 {
-  "trace_id": "t20261230000501-57d4e14c5b",
-  "issued_at_utc": "2026-12-30T00:05:38.273625+00:00",
-  "asof_collected_at_sgt": "2026-12-30 08:05:38 SGT",
-  "data_sha256": "ef512bc349470814",
+  "trace_id": "t20261230010200-707fe77a59",
+  "issued_at_utc": "2026-12-30T01:03:25.192246+00:00",
+  "asof_collected_at_sgt": "2026-12-30 09:03:25 SGT",
+  "data_sha256": "f2884e9b3e300239",
   "data_status": "DATA_DEGRADED",
-  "overall_bias": "防御降档·零新开仓（云信用升温至 YELLOW 34分、DXY 升至 106.772、US10Y 5.064%，隔夜美股尾盘普跌：ANT/SPCX 冲高回落、TEM 日线实体跌穿 1D MA60、XAU 创五周新低；聚焦存量持仓动态风控）",
-  "cloud_market_assessment": "云算力信用由 26 分进一步升温至 YELLOW(34分)，叠加美元指数走强至 106.772、US10Y 站稳 5.064%（12月3日以来最高收盘），年末清淡市况下流动性敏感度放大。继续执行 AI 硬件链（NVDA/ZHONGJI/CXMT/SNDK）杠杆上限 <=1.5x 与风险预算减半硬门控，云巨头（GOOGL/ANT）绝不追单。",
+  "overall_bias": "1–3天波段巡检·维持零新开仓（云信用稳定在 YELLOW 34分；主线波段 TEM 空单持有中、SPCX 贴近 155.0 右侧观察线尚未收盘确认；亚盘早段 CXMT/ZHONGJI/GOOGL 温和反抽，严守大周期结构不做日内折腾）",
+  "cloud_market_assessment": "云算力信用维持 YELLOW(34分)，宏观高利率与强美元压制格局未变。继续严格执行 1–3 天波段纪律与 AI 硬件链降档红线（杠杆 <=1.5x、单桶限 1 笔），不因亚盘 1H 噪点变动大周期判断。",
   "news_sector_summary": {
     "bullish_sectors": [
       {
@@ -32,60 +32,60 @@
           "NVDAUSDT",
           "ANTUSDT"
         ],
-        "drivers": "一手核实 Kitco/Reuters 报道：美联储纪要公布前 US10Y 收于 5.06% 上方（12月3日以来新高）、DXY 升至 106.772，压制现货黄金跌至五周新低 3547.66；年末交投清淡下 ANT/SPCX 隔夜大幅回吐日内涨幅。"
+        "drivers": "一手核实 Kitco/Reuters 报道：美联储纪要公布前 US10Y 收于 5.06% 上方（12月3日以来新高）、DXY 升至 106.772，压制现货黄金跌至五周新低；09:03 反抽 3555.04 即现 4H 放量滞涨派发。"
       },
       {
         "sector": "AI 医疗/生物科技（诉讼提振未改 TEM 破位）",
         "tickers": [
           "TEMUSDT"
         ],
-        "drivers": "一手核实 CNBC/Investing.com 报道：美国联邦巡回上诉法院裁定 Moderna 获政府承包商豁免，免付 Arbutus/Genevant 最高 13 亿美元和解金（MRNA 涨约 7%、ABUS 跌 18%），Arbutus 拟推动全面复审；情绪提振未能阻止 TEM 尾盘跌穿 1D MA60(64.92)。"
+        "drivers": "一手核实 CNBC/Investing.com 报道：美国联邦巡回上诉法院裁定 Moderna 获政府承包商豁免，免付 Arbutus/Genevant 最高 13 亿美元和解金（MRNA 涨约 7%、ABUS 跌 18%），Arbutus 拟推动全面复审；情绪提振未能阻止 TEM 跌穿 1D MA60(64.92)。"
       }
     ],
-    "takeaway": "云信用升至 34 分（黄灯升温）+ DXY 106.772 / US10Y 5.064% 令隔夜盘面全面转弱：00:04 批次的 SPCX/ANT 冲高与 TEM 反抽悉数回吐，TEM 正式日线收破 1D MA60(64.92) 利好存量空单，而 GOOGL(284.48) 正踩在 1D MA60(283.70) 铁板上严禁追空；另已识别 Top15 第 9 条 BusinessDesk 资讯系误映射至 SNDKUSDT（实为 TEM 股份交易），已剔除干扰。"
+    "takeaway": "云信用维持 YELLOW(34分) 不变，亚盘早段仅局部反抽、未改变任何 1W/1D 大周期结构：TEM 稳压在 1D MA60(64.92) 下方，SPCX 逼近 155.0 观察线尚未确认，GOOGL(285.07) 暂守 1D MA60(283.70)；已剔除误映射至 SNDKUSDT 的 BusinessDesk TEM 股份资讯。"
   },
   "prev_day_review": {
-    "summary": "相对 00:04 批次的五大隔夜变化：(1) 云信用由 YELLOW(26分) 升温至 YELLOW(34分)，DXY 由 106.475 跳升至 106.772；(2) TEMUSDT 尾盘反转跌 1.90% 收于 64.68，正式跌穿 1D MA60(64.92)，周线倒锤子压制胜出；(3) ANTUSDT 由 157.78 暴跌至 151.36（-2.26%），SPCXUSDT 冲高 159.17 后回落至 154.63 留 71.9% 巨量长上影并失守 4H MA20/MA60，验证了上一批拒绝追高的纪律；(4) XAUUSDT 续跌 1.71% 至 3547.66 创五周新低，GOOGLUSDT 跌 2.12% 逼近 1D MA60(283.70)；(5) CXMTUSDT 日内最低下探 5.363 后收 5.425（-5.57%），一度逼近存量 7x 多单止损线。",
+    "summary": "相对 08:05 批次的 4 项亚盘早段变化（大周期波段均未失效）：(1) TEMUSDT 微弹至 64.78，仍稳压在 1D MA60(64.92) 下方，1–3 天波段空单结构完好；(2) SPCXUSDT 弹至 154.89 贴近 155.00 右侧收复线，但 4H 尚未收盘确认；(3) ZHONGJIUSDT 1H 切回 UP 至 56.23（重回成本 55.97 上方）、CXMTUSDT 触发盘中放量抗跌弹至 5.448，为存量仓位提供减压/护利窗口；(4) XAUUSDT 反抽 3555.04 即现 4H 放量滞涨派发，GOOGLUSDT 反弹至 285.07 暂守 1D MA60(283.70)。",
     "improvements": [
-      "针对 TEMUSDT 收破 1D MA60(64.92) 及时更新存量空单策略：由防守减仓转为下移保护性止损至 66.15（4H MA20 65.74 上方），顺势看 1D MA20(63.09) 与 12-31 MaxPain(60.0)。",
-      "精准拦截 Top15 第 9 条误映射资讯（BusinessDesk 的 TEM 股份动态被误标至 SNDKUSDT），避免噪音污染风控判断。",
-      "严守 MA60 与并发上限纪律：不因 GOOGL 破位而在 1D MA60(283.7) 门口追空，不因 SPCX 跌回 154.6 而在 4H 刚失守 MA20/MA60 时左侧抢接，全盘维持 0 新开仓。"
+      "严格落实 1–3 天波段巡检节奏：不因亚盘 1H 反抽（如 ZHONGJI 1H 转 UP）临时改变大周期方向或新开短线单，仅跟踪既有波段状态。",
+      "严格落实 1D MA20/MA60 双下方禁开新多铁律：CXMT(5.448) 与 ZHONGJI(56.23) 均在日线双均线下方，反抽仅作为存量减仓/前置 TP1 锁利窗口。",
+      "SPCX(154.89) 虽逼近 155.00 触发位，坚持等 4H 正式收盘站稳再评估，绝不提前抢跑。"
     ]
   },
   "divergence_analysis": [
     {
       "symbol": "TEMUSDT",
-      "phenomenon": "盘中一度借 1D MA60 承接拉升至 66.86（伴随 Moderna 13 亿美元专利胜诉提振医药情绪），但美股尾盘反手杀跌收于 64.68（-1.90%，下影仅 1.4%），正式跌穿 1D MA60(64.92)。",
-      "contradiction": "同行生物医药利好与自身日线光脚破位 1D MA60 背离。",
-      "root_cause": "周线严格长上影（57.1%）与 12-31 期权 MaxPain(60.0) 压制占优，叠加云信用升温至 34 分压制高波动 AI 成长股。",
-      "action": "存量空单重新占据主动，将保护性止损下移至 66.15（4H MA20 65.74 外侧）持有观察 63.10 支撑，不再新开加仓。"
+      "phenomenon": "早盘微弹至 64.78，仍压在 1D MA60(64.92) 与 4H MA20(65.74) 双下方。",
+      "contradiction": "同行生物医药诉讼利好与自身日线跌破 1D MA60 背离。",
+      "root_cause": "周线严格长上影（57.1%）与 12-31 期权 MaxPain(60.0) 压制占优，叠加云信用 34 分压制高波动 AI 成长股。",
+      "action": "1–3 天主线波段空单继续持有，波段止损放 66.50，分批看 TP1 63.10 → TP2 60.50–61.00。"
     },
     {
       "symbol": "SPCXUSDT",
-      "phenomenon": "12-29 盘中放量冲高至 159.17 后一路回吐收于 154.63（-0.16%），日线留下 71.9% 严格长上影，4H 同步失守 MA20(154.91) 与 MA60。",
-      "contradiction": "全盘唯一 1W/1D 多头排列结构与单日 71.9% 巨长上影避雷针背离。",
-      "root_cause": "前夜 6.84x 急拉伴随 OI 下降属空头回补，缺乏增量买盘承接，叠加云信用升温与年末获利了结。",
-      "action": "虽已回落至 154.6 关注区，但 4H 刚跌破 MA20/MA60，暂不左侧接刀，等 4H 缩量止跌并重新站稳 155.0 以上再评估。"
+      "phenomenon": "早盘回升至 154.89 贴近 155.00 右侧收复线，但 12-29 刚留下 71.9% 巨长上影且 4H 尚未收盘站稳 MA20(154.91)。",
+      "contradiction": "全盘唯一 1W/1D 多头排列结构与单日巨长上影避雷针背离。",
+      "root_cause": "前夜冲高属空头回补，短线需等待 4H 实体收盘确认买盘回归。",
+      "action": "列为 1–3 天唯一多头备选，目前『未触发』，严禁提前抢跑，等 4H 收稳 155.00 或回踩 151.5–152.5 再看。"
     },
     {
       "symbol": "GOOGLUSDT",
-      "phenomenon": "12-29 跌 2.12% 收 284.48（最低 283.80），4H 连续位于布林下轨外（1.35x 实体穿下轨），但恰好停在 1D MA60(283.70) 上方 0.78 美元处。",
-      "contradiction": "4H 连续下轨外强空头惯性与日线 MA60(283.70)/MA20(281.26) 双支撑贴脸背离。",
-      "root_cause": "美债收益率 5.064% 触发科技尾盘抛压，但日线与周线均未确认破位且周线空头动能衰减。",
-      "action": "严守 MA60 铁律，绝不在 283.70 门口追空，观察日线是否实体跌穿 283.70。"
+      "phenomenon": "早盘自 284.48 反抽至 285.07，暂守住 1D MA60(283.70) 铁板。",
+      "contradiction": "4H 破位与日线 MA60 支撑贴脸背离。",
+      "root_cause": "圣诞节代码失窃属情绪冲击而非主营受损，MA60 处存在买盘防守。",
+      "action": "严守 MA60 铁律，既不追空，也不在支撑位一次性清掉谷歌现货。"
     },
     {
       "symbol": "ZHONGJIUSDT",
-      "phenomenon": "上海证券报确认 800G/1.6T 现货急单涨价，但 12-29 冲高 58.69 回落收 55.90（日线上影 70.8% 倒锤子），12-30 早盘续留 81.2% 上影。",
-      "contradiction": "光模块涨价催化与 70%+ 巨长上影及华宝科技 ETF 净赎回 1000 万份背离。",
-      "root_cause": "涨价主要集中于 DSP 缺料引发的渠道现货急单，大客户合约价未普涨；叠加 4H MA60 强压与云信用黄灯升温（34分），资金借利好派发。",
-      "action": "存量多单（55.97）紧守 55.60 移动止损，若跌破果断离场护本，绝不补仓。"
+      "phenomenon": "早盘 1H 切回 UP 弹至 56.23，叠加宏达电子认证消息，但仍位于 1D MA20(62.23)/MA60(68.76) 双下方。",
+      "contradiction": "光模块产业链消息共振与日线大空头趋势、70%+ 长上影背离。",
+      "root_cause": "DSP 缺料涨价集中于渠道急单且 ETF 净赎回，4H MA60(58.92) 强压明显。",
+      "action": "严禁因 1H 转 UP 新开多；存量多单(55.97)守 55.60 止损并提前在 58.0–58.4 挂好 TP1 减半锁利。"
     }
   ],
   "risk_constraints": {
     "max_leverage_cap": 2.0,
     "ai_hardware_leverage_cap": 1.5,
-    "cloud_credit_regime": "YELLOW (34分，较00:04的26分升温；AI硬件链杠杆<=1.5x且预算x0.5)",
+    "cloud_credit_regime": "YELLOW (34分，AI硬件链杠杆<=1.5x且单桶限1笔)",
     "min_sl_formula": "1.5 * ATR14 + 0.2% slippage",
     "max_concurrent_positions": 3,
     "active_manual_positions": 4,
@@ -100,53 +100,53 @@
       "symbol": "CXMTUSDT",
       "side": "LONG",
       "entry_price": 5.533,
-      "current_price": 5.425,
-      "recommendation": "REDUCE_HALF_NOW_AND_HARD_STOP_5.34",
+      "current_price": 5.448,
+      "recommendation": "REDUCE_HALF_ON_BOUNCE_AND_HARD_STOP_5.34",
       "stop_loss": 5.34,
-      "rationale": "【最高危持仓】7倍杠杆强平价 5.15，隔夜最低已下探 5.363（距强平仅 4.0%），今早微弹至 5.425 但早盘再现 53.8% 上影压制，且云信用升温至 34 分压制 AI 硬件链。若尚未减仓，趁早盘反抽 5.42–5.50 立刻先减半降杠杆，余仓死守 5.34 硬止损，绝不补仓。"
+      "rationale": "【绝佳减压窗口】早盘触发盘中放量抗跌弹至 5.448（距成本 5.533 已收窄），但仍在 1D MA20/MA60 双下方且 7x 杠杆强平仅在 5.15。强烈建议趁这波 5.44–5.50 反抽立刻减半降杠杆，余仓死守 5.34 硬止损，绝不恋战补仓。"
     },
     {
       "position_id": "user_live_tem_short",
       "symbol": "TEMUSDT",
       "side": "SHORT",
       "entry_price": null,
-      "current_price": 64.68,
-      "recommendation": "HOLD_WITH_LOWERED_TRAILING_STOP_66.15",
-      "stop_loss": 66.15,
-      "rationale": "【结构转利好空单】隔夜尾盘放量反手跌 1.90% 收 64.68，正式跌穿 1D MA60(64.92) 且 4H 压在 MA20(65.74)/MA60 下方，周线倒锤子重新主导。建议保留空单并将保护性止损下移至 66.15（4H MA20 外侧）锁住风控，下方目标看 1D MA20(63.09) 与 12-31 MaxPain(60.0)。"
+      "current_price": 64.78,
+      "recommendation": "HOLD_SWING_SHORT_STOP_66.50",
+      "stop_loss": 66.5,
+      "rationale": "【1–3天主线波段·持有中】早盘微弹至 64.78，仍被压在 1D MA60(64.92) 与 4H MA20(65.74) 下方，周线倒锤子有效。按 1–3 天波段持有，宽波段止损放 66.50，分批看 TP1 63.10（先平半）→ TP2 60.50–61.00。"
     },
     {
       "position_id": "manual_zhongji_001",
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 55.9,
-      "recommendation": "HOLD_WITH_TIGHT_STOP_55.60",
+      "current_price": 56.23,
+      "recommendation": "HOLD_STOP_55.60_PRE_SET_TP1_58.20",
       "stop_loss": 55.6,
-      "rationale": "现价 55.90 已回落至成本 55.97 附近，12-29 日线 70.8% 上影倒锤子 + 12-30 早盘 81.2% 上影 + 华宝科技 ETF 赎回 1000 万份，叠加云信用黄灯升温。严格执行 55.60 止损纪律，不破则看 4H MA20(55.05) 支撑与多空争夺，破位立刻离场。"
+      "rationale": "1H 切回 UP 反弹至 56.23（重回 55.97 成本上方），但大周期仍在 1D MA20(62.23)/MA60(68.76) 双下方，绝不加仓。继续守 55.60 止损，并在 4H MA60(58.92) 下方提前挂好 TP1 58.00–58.40 减半锁利，防再坐电梯。"
     },
     {
       "position_id": "user_live_unitree_long",
       "symbol": "UNITREEUSDT",
       "side": "LONG",
       "entry_price": null,
-      "current_price": 101.81,
+      "current_price": 101.82,
       "recommendation": "HOLD_WITH_HARD_STOP_100.20",
       "stop_loss": 100.2,
-      "rationale": "隔夜跌 2.29% 至 101.81，本地风控虽转绿但 4H 量比仅 0.11x（流动性枯竭），且价格仍压在 4H MA20(103.43) 与 1D MA60(104.60) 下方，叠加足式机器人出口许可新规生效。继续严守 100.20 硬止损，不补仓。"
+      "rationale": "横盘在 101.82，缩量压在 1D MA60(104.60) 与 4H MA20 下方。继续严守 100.20 硬止损，不补仓。"
     }
   ],
   "symbols": {
     "TEMUSDT": {
       "rank": 1,
       "win_rate_tier": "B+",
-      "direction": "空头破位（日线收破 1D MA60，存量空单下移止损持有）",
+      "direction": "【1–3天波段空·持有中】日线压在 1D MA60(64.92) 下方，宽止损 66.50 看 63.10/60.50",
       "confidence": 0.72,
       "catalyst": "Moderna 赢得 13 亿美元专利上诉未能带动 TEM，12-31 期权 MaxPain 仍钉在 60.0，周线倒锤子压制兑现。",
-      "volume_signal": "12-29 跌 1.90% 收 64.68（下影 1.4% / 上影 42.1%），正式下穿 1D MA60(64.92)；4H 位于 MA20(65.74) 与 MA60 下方，12-30 早盘预估量比 1.10x。",
-      "divergence_note": "此前 1D MA60 反抽已被尾盘实体阴线完全吞没，但存量已有空单且并发上限已满，不追空加仓。",
-      "entry_zone": "仅观察（存量空单管理）",
-      "target": "63.09 / 60.00（1D MA20 与期权 MaxPain）",
+      "volume_signal": "12-29 跌 1.90% 收破 1D MA60(64.92)；09:03 微弹至 64.78 仍稳压在 1D MA60 与 4H MA20(65.74) 下方。",
+      "divergence_note": "1–3 天空头波段结构完好，仅以存量空单持有为主，不新开加仓。",
+      "entry_zone": "仅观察（存量波段空单管理）",
+      "target": "63.10 / 60.50（TP1 1D MA20 与 TP2 MaxPain 附近）",
       "rr": "N/A（禁开新仓）",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
@@ -158,21 +158,21 @@
       "tp1": null,
       "tp2": null,
       "atr14": 0.4784,
-      "min_sl_buffer": 0.847,
+      "min_sl_buffer": 0.8472,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "周线严格长上影叠加日线正式收破 1D MA60(64.92)，空头结构清晰；以存量空单下移止损至 66.15 持有为主，不新开仓。"
+      "rationale": "09:03 现价 64.78 仍稳压在 1D MA60(64.92) 下方，1–3 天主线空单波段完好，持有并守 66.50 波段止损，不新开加仓。"
     },
     "SPCXUSDT": {
       "rank": 2,
       "win_rate_tier": "B+",
-      "direction": "强结构回踩观察（1W/1D 仍多头，等 4H 重站 MA20）",
+      "direction": "【1–3天多头备选·未触发】现价 154.89 贴近 155.0 右侧触发线，等 4H 收盘确认",
       "confidence": 0.68,
       "catalyst": "全盘唯一 1W/1D 稳居 MA20/MA60 上方的标的，未受 AI 硬件链降档限制，但受年末获利盘压制。",
-      "volume_signal": "12-29 冲高 159.17 回落收 154.63（-0.16%，量 0.95x，71.9% 严格长上影），4H 放量 1.10x 跌破 MA20(154.91) 与 MA60，风控由绿转黄。",
-      "divergence_note": "日/周大结构仍是全盘最强，但 4H 刚跌穿 MA20/MA60 且留 71.9% 长上影，严禁左侧急于接刀。",
-      "entry_zone": "仅观察",
-      "target": "155.00 / 159.17（4H 收复确认位与前高）",
+      "volume_signal": "12-29 留 71.9% 严格长上影；09:03 弹至 154.89 紧贴 4H MA20(154.91) 与 155.00 触发线，尚待 4H 收盘站稳。",
+      "divergence_note": "日/周大结构仍是全盘最强，但 4H 尚未收盘确认站回 155.00，严禁提前抢跑。",
+      "entry_zone": "仅观察（等 4H 收稳 155.0 或回踩 151.5–152.5）",
+      "target": "159.00 / 163.00（TP1 前高与 TP2 周线上轨）",
       "rr": "N/A（禁开新仓）",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
@@ -184,19 +184,19 @@
       "tp1": null,
       "tp2": null,
       "atr14": 0.9717,
-      "min_sl_buffer": 1.7668,
+      "min_sl_buffer": 1.7673,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "虽回落至 154.6 观察区，但 4H 刚失守 MA20/MA60 且活跃持仓超限，等待 4H 重新站稳 155.0 再评估。"
+      "rationale": "09:03 弹至 154.89 正测试 155.00 右侧收复线，但 4H 尚未收盘站稳且存量仓位未清，坚持右侧确认原则不提前抢跑。"
     },
     "XAUUSDT": {
       "rank": 3,
       "win_rate_tier": "B",
-      "direction": "空头极度延伸（创五周新低，双下轨外禁追空）",
+      "direction": "空头极度延伸（反抽 3555 即现 4H 派发，暂观望）",
       "confidence": 0.67,
-      "catalyst": "US10Y 5.064%（12月3日来新高）+ DXY 106.772 双杀，市场静待美联储纪要指引 2027 路径。",
-      "volume_signal": "12-29 放量 1.14x 跌 1.71% 收 3547.66（低 3543.71），1D 实体穿下轨且 4H 连续下轨外，全周期位于 MA20/MA60 下方，OI +1.25%、费率 +0.0144%。",
-      "divergence_note": "空头趋势最完整但已远离 4H MA20(3613.52) 并连续运行在日/4H 双下轨之外，追空极易遭纪要前后反抽洗盘。",
+      "catalyst": "US10Y 5.064% + DXY 106.772 双杀，市场静待美联储纪要指引 2027 路径。",
+      "volume_signal": "09:03 反抽至 3555.04 即在 4H 出现『放量滞涨派发』（量比 0.95x/预估 1.66x），仍全周期位于 MA20/MA60 下方。",
+      "divergence_note": "空头趋势完整但已运行在双下轨外叠加纪要窗口，不追空也不左侧抄底。",
       "entry_zone": "仅观察",
       "target": "3500 / 3613（整数支撑与 4H MA20 反抽压制）",
       "rr": "N/A（禁开新仓）",
@@ -210,7 +210,7 @@
       "tp1": null,
       "tp2": null,
       "atr14": 10.6028,
-      "min_sl_buffer": 22.9995,
+      "min_sl_buffer": 23.0143,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
       "rationale": "双下轨外极度超卖叠加美联储纪要窗口与并发上限，既不追空也不左侧抄底。"
@@ -218,13 +218,13 @@
     "GOOGLUSDT": {
       "rank": 4,
       "win_rate_tier": "B-",
-      "direction": "关键位观望（贴脸 1D MA60 283.70，严禁追空）",
+      "direction": "关键位观望（285.07 暂守 1D MA60 283.70，严禁追空）",
       "confidence": 0.62,
-      "catalyst": "高利率与云信用黄灯升温（34分）压制大型科技，隔夜随大盘收跌 2.12%。",
-      "volume_signal": "12-29 收 284.48（低 283.80，量 0.66x），4H 放量 1.35x 实体穿下轨且连续下轨外，但 1D 仍刚好站在 MA60(283.70) 与 MA20(281.26) 上方。",
-      "divergence_note": "4H 破位极凶但距 1D MA60 仅 0.27% 空间，周线空头动能衰减，门口追空盈亏比极差。",
+      "catalyst": "圣诞节测试环境代码失窃情绪冲击+高利率压制，但核心业务未受损。",
+      "volume_signal": "09:03 自 284.48 温和反抽至 285.07，暂守住 1D MA60(283.70) 与 1D MA20(281.26) 支撑。",
+      "divergence_note": "4H 破位与日线 MA60 支撑贴脸背离，等日线收盘确认方向。",
       "entry_zone": "仅观察",
-      "target": "283.70 / 281.26（1D MA60 与 MA20 防线）",
+      "target": "283.70 / 288.00（1D MA60 防线与 4H MA20 反抽位）",
       "rr": "N/A（禁开新仓）",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
@@ -236,19 +236,19 @@
       "tp1": null,
       "tp2": null,
       "atr14": 1.0102,
-      "min_sl_buffer": 2.0843,
+      "min_sl_buffer": 2.0854,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "严格执行 MA60 关键位门控：紧贴 1D MA60(283.70) 禁追空，待日线明确收破或放量企稳再看。"
+      "rationale": "09:03 反抽至 285.07 暂守 1D MA60(283.70) 铁板，印证了不追空也不在地板全清现货的判断；维持观望。"
     },
     "ANTUSDT": {
       "rank": 5,
       "win_rate_tier": "B-",
-      "direction": "高位急跌观望（4H 连续下轨外，不追空不接刀）",
+      "direction": "高位急跌观望（151.13 仍处 4H 下轨外，不追空不接刀）",
       "confidence": 0.6,
-      "catalyst": "无新增实质利好，云信用升温至 34 分压制高位 AI 模型股估值。",
-      "volume_signal": "12-29 冲高 159.66 后暴跌收 151.36（-2.26%，上影 47.7%），4H 0.94x 严格长上影且连续下轨外、跌破 MA20(155.59)/MA60，MACD 空头扩张。",
-      "divergence_note": "从 4W 区间顶部(0.90) 急挫后已处于 4H 连续下轨外，短线超跌但下方 1D MA20(141.88) 尚远，左右均难下手。",
+      "catalyst": "无新增实质利好，云信用维持 34 分压制高位 AI 模型股估值。",
+      "volume_signal": "09:03 报 151.13，续压在 4H MA20(155.59)/MA60 下方与布林下轨外，MACD 空头扩张。",
+      "divergence_note": "从 4W 区间顶部(0.90) 急挫后短线超跌，但下方 1D MA20(141.88) 尚远，左右均难下手。",
       "entry_zone": "仅观察",
       "target": "149.59 / 155.59（前低与 4H MA20 反压）",
       "rr": "N/A（禁开新仓）",
@@ -262,21 +262,21 @@
       "tp1": null,
       "tp2": null,
       "atr14": 1.4423,
-      "min_sl_buffer": 2.4662,
+      "min_sl_buffer": 2.4657,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "4H 连续下轨外叠加云信用黄灯升温与并发上限已满，观望企稳或反抽承压。"
+      "rationale": "4H 连续下轨外叠加云信用黄灯与并发上限已满，观望企稳或反抽承压。"
     },
     "ZHONGJIUSDT": {
       "rank": 6,
       "win_rate_tier": "C+",
-      "direction": "长上影派发观望（守 55.60 止损，不追高不加仓）",
+      "direction": "1H 反抽观望（双均线下方禁新多，存量守 55.60/挂 TP1 58.2）",
       "confidence": 0.55,
-      "catalyst": "DSP 紧缺带动 800G/1.6T 渠道现货涨价（已核实），但大客户长单未普涨且 12-29 华宝科技 ETF 净赎回 1000 万份，叠加云信用黄灯 34 分压制。",
-      "volume_signal": "12-29 放量 1.78x 收 55.90（+1.71%，70.8% 严格长上影倒锤子），12-30 早盘续留 81.2% 上影；4H 0.13x 缩量暂守 MA20(55.05) 上方。",
-      "divergence_note": "日线与早盘连续出现 70%–80% 巨长上影，上方套牢与获利盘抛压极重。",
+      "catalyst": "DSP 紧缺带动 800G/1.6T 现货急单涨价 + 宏达电子获认证消息共振，但华宝科技 ETF 净赎回 1000 万份且云信用黄灯 34 分。",
+      "volume_signal": "09:03 1H 切回 UP 反弹至 56.23，伴随宏达电子获头部光模块厂认证消息共振；但仍压在 1D MA20(62.23)/MA60(68.76) 双下方。",
+      "divergence_note": "严禁因 1H 切回 UP 违背大周期规则新开多；反抽仅作为存量前置锁利机会。",
       "entry_zone": "仅观察",
-      "target": "55.05 / 58.69（4H MA20 支撑与前高压力）",
+      "target": "58.20 / 55.60（4H MA60 前置锁利位与移动止损）",
       "rr": "N/A（禁开新仓）",
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
@@ -288,19 +288,19 @@
       "tp1": null,
       "tp2": null,
       "atr14": 0.5839,
-      "min_sl_buffer": 0.9877,
+      "min_sl_buffer": 0.9883,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "存量多单（55.97）严守 55.60 移动止损，云信用黄灯升温+巨长上影下绝不加仓或新开。"
+      "rationale": "存量多单（55.97）守 55.60 止损并提前在 58.0–58.4 挂 TP1 减半锁利，绝不加仓或新开。"
     },
     "NVDAUSDT": {
       "rank": 7,
       "win_rate_tier": "C+",
-      "direction": "缩量弱势观望（失守 4H MA20/MA60+云信用降档）",
+      "direction": "缩量弱势观望（140.17 失守 4H MA20/MA60+节前窗口）",
       "confidence": 0.53,
-      "catalyst": "云信用升温至 34 分压制 AI 硬件链（杠杆上限 <=1.5x），叠加 1 月 1 日 S. 6088 禁令窗口临近。",
-      "volume_signal": "12-29 极缩量 0.35x 跌 1.51% 收 139.98（低 139.59），4H 0.59x 严格长上影并跌破 MA20(141.06) 与 MA60，1D 位于 MA60(152.10) 下方、MA20(134.99) 上方。",
-      "divergence_note": "年末成交量极度萎缩（24h 量比 0.40x），向下破位但缺乏放量确认，易出现假跌破洗盘。",
+      "catalyst": "云信用维持 34 分压制 AI 硬件链（杠杆上限 <=1.5x），叠加 1 月 1 日 S. 6088 禁令窗口临近。",
+      "volume_signal": "09:03 报 140.17，仍压在 4H MA20(141.06) 与 1D MA60(152.10) 下方，年末成交量极度萎缩。",
+      "divergence_note": "缩量弱势缺乏方向确认，等元旦后资金回归再评估。",
       "entry_zone": "仅观察",
       "target": "135.00 / 141.06（1D MA20 与 4H MA20）",
       "rr": "N/A（禁开新仓）",
@@ -314,7 +314,7 @@
       "tp1": null,
       "tp2": null,
       "atr14": 0.7589,
-      "min_sl_buffer": 1.4183,
+      "min_sl_buffer": 1.4187,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
       "rationale": "极度缩量+云信用黄灯降档+节前政策窗口，维持观望。"
@@ -322,11 +322,11 @@
     "UNITREEUSDT": {
       "rank": 8,
       "win_rate_tier": "C",
-      "direction": "缩量弱势观望（4H 流动性枯竭，守 100.20 止损）",
+      "direction": "缩量弱势观望（101.82 守 100.20 止损，不补仓）",
       "confidence": 0.5,
-      "catalyst": "何小鹏看好人形机器人 3–4 年盈利超汽车、元点 M1 下线 5000 台（但依赖人工），但中国高阶足式机器人出口许可新规周二生效构成压制。",
-      "volume_signal": "12-29 跌 2.29% 收 101.81（量 0.94x），4H 量比仅 0.11x 破下轨收回，仍压在 4H MA20(103.43) 与 1D MA60(104.60) 下方，12-30 早盘量比 0.12x。",
-      "divergence_note": "本地风控虽给绿灯但 4H/早盘极度缩量（<0.15x）且均线空头排列，缺乏资金承接。",
+      "catalyst": "何小鹏看好人形机器人 3–4 年盈利超汽车，但中国高阶足式机器人出口许可新规周二生效构成压制。",
+      "volume_signal": "09:03 报 101.82，极度缩量横盘，仍压在 4H MA20(103.43) 与 1D MA60(104.60) 下方。",
+      "divergence_note": "本地风控虽给绿灯但流动性极低且处于 1D MA20/MA60 双下方，禁开新多。",
       "entry_zone": "仅观察",
       "target": "103.43 / 104.60（4H MA20 与 1D MA60 压制）",
       "rr": "N/A（禁开新仓）",
@@ -350,8 +350,8 @@
       "win_rate_tier": "D",
       "direction": "禁开观察（历史断层硬拦截+误映射噪音剔除）",
       "confidence": 0.44,
-      "catalyst": "Top15 第 9 条 BusinessDesk 资讯经核验实为 TEM 股份交易误映射，本标的今日无实质新催化；云信用黄灯 34 分压制 AI 硬件链。",
-      "volume_signal": "12-29 缩量 0.58x 跌 1.62% 收 86.35，位于 1D MA20(88.08) 及 4H MA20(87.03)/MA60(88.06) 下方，4H 双影震荡。",
+      "catalyst": "Top15 第 7 条 BusinessDesk 资讯经核验实为 TEM 股份交易误映射，本标的今日无实质新催化。",
+      "volume_signal": "09:03 报 86.58，位于 1D MA20(88.08) 及 4H MA20(87.03)/MA60(88.06) 下方。",
       "divergence_note": "存在历史价格断层本地硬拦截，严禁绕过。",
       "entry_zone": "仅观察",
       "target": "N/A",
@@ -366,7 +366,7 @@
       "tp1": null,
       "tp2": null,
       "atr14": 0.7904,
-      "min_sl_buffer": 1.3583,
+      "min_sl_buffer": 1.3588,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
       "rationale": "严格遵守本地风控硬拦截（BLOCK_NEW_ENTRIES），并已剔除误映射资讯噪音。"
@@ -374,13 +374,13 @@
     "CXMTUSDT": {
       "rank": 10,
       "win_rate_tier": "D",
-      "direction": "禁开观察（日内曾探 5.363，存量 7x 多单亟需减压）",
+      "direction": "禁开观察（早盘抗跌弹至 5.448，正是 7x 多单减压窗口）",
       "confidence": 0.4,
-      "catalyst": "五角大楼移出 1260H 涉军名单已 PRICED_IN（保留重列机制、未解实体清单）；云信用升温至 34 分继续压制 AI 硬件链。",
-      "volume_signal": "12-29 放量 2.23x 跌 5.57% 收 5.425（盘中最低 5.363，下影 15.8%），全周期压在 4H MA20(5.511) 与 1D MA60(5.825)/MA20(5.853) 下方，12-30 早盘上影 53.8%。",
-      "divergence_note": "利好兑现后持续放量阴跌，虽在 5.363 附近初现弱抵抗，但反弹即遇抛压。",
+      "catalyst": "五角大楼移出 1260H 涉军名单已 PRICED_IN；云信用维持 34 分压制 AI 硬件链。",
+      "volume_signal": "09:03 触发『当日盘中放量抗跌』弹至 5.448，但仍在 1D MA20(5.853)/MA60(5.825) 双下方，属存量 7x 多单减压窗口而非新开买点。",
+      "divergence_note": "大周期处于双均线下方空头趋势，早盘抗跌反抽切勿误判为反转。",
       "entry_zone": "仅观察",
-      "target": "5.48–5.52（存量 7x 多单反抽减仓逃生区）",
+      "target": "5.45–5.52（存量 7x 多单反抽减仓逃生区）",
       "rr": "N/A（禁开新仓）",
       "risk_light": "GRAY",
       "action": "BLOCK_NEW_ENTRIES",
@@ -395,7 +395,7 @@
       "min_sl_buffer": 0.0845,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "平台禁开新仓（GRAY）；针对用户实盘 5.533(7x/强平5.15) 存量多单，隔夜已下探 5.363，强烈建议趁早盘 5.42–5.50 立刻减半降杠杆并严守 5.34 硬止损。"
+      "rationale": "平台禁开新仓（GRAY）；趁早盘放量抗跌弹至 5.448（5.44–5.50 区间）立刻对存量 7x 多单减半降杠杆，余仓死守 5.34 硬止损。"
     }
   },
   "risk_officer_audit": {
@@ -404,6 +404,6 @@
     "veto_count": 0,
     "warning_count": 0,
     "executable_count": 0,
-    "notes": "云算力信用由 26 分进一步升温至 YELLOW(34分)，AI 硬件链（NVDA/ZHONGJI/CXMT/SNDK）严格维持杠杆<=1.5x及预算减半硬门控；活跃手动持仓 4 笔超过 3 笔并发上限，全盘维持 0 新开仓；已核验一手信源并剔除 SNDK 误映射资讯，动态更新 TEM 空单止损下移至 66.15 与 CXMT 7x 多单高危预警。"
+    "notes": "云算力信用维持 YELLOW(34分)；严格遵循 1–3 天波段巡检节奏，不因亚盘 1H 噪点变动大周期计划；活跃手动持仓 4 笔仍超并发上限，全盘维持 0 新开仓，TEM 1–3 天空单波段持有中，SPCX 贴近 155.0 观察线暂未触发，重点提示趁 CXMT 5.448 反抽降杠杆。"
   }
 }
