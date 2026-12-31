@@ -1,0 +1,933 @@
+{
+  "schema_version": "quant_bridge_v1",
+  "trace_id": "t20261231090200-932a990788",
+  "collected_at_utc": "2026-12-31T09:03:57.422007+00:00",
+  "collected_at_sgt": "2026-12-31 17:03:57 SGT",
+  "data_status": "DATA_DEGRADED",
+  "macro": {
+    "copper": {
+      "name": "铜价(COMEX)",
+      "ticker": "HG=F",
+      "unit": "USD/lb",
+      "price": 6.126,
+      "prev_close": 5.4325,
+      "chg_1d_pct": 12.766,
+      "chg_5d_pct": 13.214,
+      "asof_utc": "2026-12-31T08:04:58+00:00",
+      "status": "OK",
+      "source": "YahooFinance"
+    },
+    "us10y": {
+      "name": "美债10Y收益率",
+      "ticker": "^TNX",
+      "unit": "%",
+      "price": 5.056,
+      "prev_close": 5.064,
+      "chg_1d_pct": -0.158,
+      "chg_5d_pct": 0.898,
+      "asof_utc": "2026-12-30T19:59:54+00:00",
+      "status": "OK",
+      "source": "YahooFinance"
+    },
+    "dxy": {
+      "name": "美元指数(DXY)",
+      "ticker": "DX-Y.NYB",
+      "unit": "pt",
+      "price": 107.125,
+      "prev_close": 107.0,
+      "chg_1d_pct": 0.117,
+      "chg_5d_pct": 0.71,
+      "asof_utc": "2026-12-31T08:52:23+00:00",
+      "status": "OK",
+      "source": "YahooFinance"
+    }
+  },
+  "cloud_credit": {
+    "level": "RED",
+    "score": 60,
+    "regime_name": "云算力信用警戒（红灯 · 去杠杆杀估值进行中）",
+    "etfs": {
+      "hyg": {
+        "price": 76.08,
+        "ma20": 76.192,
+        "chg_5d_pct": -0.053,
+        "volume_ratio": 0.69
+      },
+      "lqd": {
+        "price": 102.67,
+        "ma20": 103.273,
+        "chg_5d_pct": -0.243,
+        "volume_ratio": 0.84
+      },
+      "bizd": {
+        "price": 11.68,
+        "ma20": 11.9695,
+        "chg_5d_pct": -3.71,
+        "volume_ratio": 1.69
+      },
+      "ief": {
+        "price": 90.54,
+        "ma20": 91.0435,
+        "chg_5d_pct": -0.242,
+        "volume_ratio": 0.74
+      }
+    },
+    "fred": {
+      "hy_oas": {
+        "value": 3.51,
+        "chg_5d_bps": -6.0,
+        "obs_date": "2026-12-29"
+      },
+      "bbb_oas": {
+        "value": 1.21,
+        "chg_5d_bps": 0.0,
+        "obs_date": "2026-12-29"
+      },
+      "ig_oas": {
+        "value": 0.96,
+        "chg_5d_bps": 0.0,
+        "obs_date": "2026-12-29"
+      }
+    }
+  },
+  "options_anchors": {
+    "QQQ": {
+      "symbol": "QQQ",
+      "underlying": "QQQ(纳指100)",
+      "nearest_expiry": "2026-12-30",
+      "status": "OK",
+      "source": "yahoo_options",
+      "call_volume": 829349,
+      "put_volume": 851279,
+      "vol_pcr": 1.026,
+      "call_oi": 93571,
+      "put_oi": 110478,
+      "oi_pcr": 1.181,
+      "effective_pcr": 1.096,
+      "call_ratio_pct": 45.86,
+      "put_ratio_pct": 54.14,
+      "call_wall": 680.0,
+      "put_wall": 530.0,
+      "max_pain": 675.0,
+      "open_bias": "偏空防护（开盘承压）"
+    },
+    "SPY": {
+      "symbol": "SPY",
+      "underlying": "SPY(标普500)",
+      "nearest_expiry": "2026-12-30",
+      "status": "OK",
+      "source": "yahoo_options",
+      "call_volume": 1079644,
+      "put_volume": 1539765,
+      "vol_pcr": 1.426,
+      "call_oi": 196846,
+      "put_oi": 186273,
+      "oi_pcr": 0.946,
+      "effective_pcr": 1.21,
+      "call_ratio_pct": 51.38,
+      "put_ratio_pct": 48.62,
+      "call_wall": 736.0,
+      "put_wall": 730.0,
+      "max_pain": 735.0,
+      "open_bias": "偏空防护（开盘承压）"
+    }
+  },
+  "options_items": {
+    "TEMUSDT": {
+      "vol_pcr": 0.533,
+      "oi_pcr": 0.623,
+      "call_ratio_pct": 61.6,
+      "call_wall": 60.0,
+      "put_wall": 60.0,
+      "max_pain": 61.0,
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
+    },
+    "NVDAUSDT": {
+      "vol_pcr": 0.667,
+      "oi_pcr": 0.654,
+      "call_ratio_pct": 60.46,
+      "call_wall": 145.0,
+      "put_wall": 135.0,
+      "max_pain": 140.0,
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
+    },
+    "XAUUSDT": {
+      "vol_pcr": 1.095,
+      "oi_pcr": 0.825,
+      "call_ratio_pct": 54.79,
+      "call_wall": 355.0,
+      "put_wall": 320.0,
+      "max_pain": 327.0,
+      "open_bias": "中性均衡",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
+    },
+    "GOOGLUSDT": {
+      "vol_pcr": 1.246,
+      "oi_pcr": 0.972,
+      "call_ratio_pct": 50.7,
+      "call_wall": 295.0,
+      "put_wall": 285.0,
+      "max_pain": 287.5,
+      "open_bias": "偏空防护（开盘承压）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
+    },
+    "SNDKUSDT": {
+      "vol_pcr": 0.496,
+      "oi_pcr": 0.634,
+      "call_ratio_pct": 61.21,
+      "call_wall": 150.0,
+      "put_wall": 88.75,
+      "max_pain": 87.5,
+      "open_bias": "偏多看涨（利好开盘）",
+      "pinning": {
+        "pinning_code": "NONE",
+        "triple_wall_pin": false,
+        "warning": null
+      }
+    }
+  },
+  "us_market_regime": {
+    "at": "2026-12-31T09:03:57.422007+00:00",
+    "vix": 17.8,
+    "vix3m": 19.12,
+    "vix_term_ratio": 0.931,
+    "vix_state": "CONTANGO_NORMAL",
+    "qqqe_qqq_ratio": 0.1704,
+    "qqqe_qqq_ma20": 0.1721,
+    "qqqe_qqq_5d_pct": -0.14,
+    "rsp_spy_ratio": 0.2952,
+    "rsp_spy_ma20": 0.2979,
+    "rsp_spy_5d_pct": 0.276,
+    "breadth_state": "WEAK_BROAD",
+    "qqq_price": 669.63,
+    "qqq_ma20": 659.22,
+    "qqq_5d_pct": 0.066,
+    "spy_price": 729.61,
+    "spy_5d_pct": 0.125,
+    "qqq_pcr": 1.096,
+    "qqq_call_wall": 680.0,
+    "qqq_max_pain": 675.0,
+    "qqq_call_wall_gap_pct": 1.55,
+    "options_state": "NEUTRAL",
+    "regime_gate": "OBSERVE_ONLY",
+    "long_score": 0,
+    "short_score": 2,
+    "hard_blocks": [
+      "CLOUD_CREDIT_RED_CAP_1X"
+    ],
+    "reasons": [
+      "宏观/信用逆风(信用=RED, +1空)",
+      "等权广度跌破MA20(+1空)"
+    ],
+    "dimensions": {
+      "macro_credit": "BEAR",
+      "breadth_vix": "BEAR",
+      "options": "NEUTRAL",
+      "structure_rs": "NEUTRAL"
+    },
+    "summary": "VIX正常贴水(0.931) + 等权广度双破MA20 + 云信用RED + 期权中性 → 美股整体：震荡/冲突仅观望 (多0 / 空2)",
+    "symbols_workflow": {
+      "ANTUSDT": {
+        "gate": "OBSERVE_ONLY",
+        "long_score": 0,
+        "short_score": 2,
+        "vix_term_ratio": 0.931,
+        "pcr": 1.096,
+        "call_wall_gap_pct": 1.55,
+        "long_blocks": [
+          "CLOUD_CREDIT_RED_CAP_1X"
+        ],
+        "short_blocks": [],
+        "reasons": [
+          "宏观/信用逆风(信用=RED, +1空)",
+          "等权广度跌破MA20(+1空)"
+        ],
+        "rs_5d_vs_qqq": 0.0,
+        "pcr_source": "QQQ"
+      },
+      "SNDKUSDT": {
+        "gate": "OBSERVE_ONLY",
+        "long_score": 0,
+        "short_score": 2,
+        "vix_term_ratio": 0.931,
+        "pcr": 0.558,
+        "call_wall_gap_pct": 76.2,
+        "long_blocks": [
+          "CLOUD_CREDIT_RED_CAP_1X",
+          "期权看涨极端拥挤(PCR=0.56<0.60)禁追多"
+        ],
+        "short_blocks": [],
+        "reasons": [
+          "宏观/信用逆风(信用=RED, +1空)",
+          "等权广度跌破MA20(+1空)"
+        ],
+        "rs_5d_vs_qqq": 0.0,
+        "pcr_source": "SNDK"
+      }
+    },
+    "ok_count": 6,
+    "total": 6
+  },
+  "sector_pulse": {},
+  "high_changes": [],
+  "manual_positions": [
+    {
+      "id": "manual_zhongji_001",
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "stop_loss": 54.8,
+      "take_profit_1": 58.5,
+      "take_profit_2": 63.0,
+      "enabled": true,
+      "note": "放量滞跌+辟谣反抽单"
+    }
+  ],
+  "active_positions": [
+    {
+      "symbol": "ZHONGJIUSDT",
+      "side": "LONG",
+      "entry_price": 55.97,
+      "stop_loss": 54.8,
+      "leverage": null,
+      "source": "manual_positions",
+      "id": "manual_zhongji_001"
+    },
+    {
+      "symbol": "TEMUSDT",
+      "side": "SHORT",
+      "entry_price": 64.8,
+      "stop_loss": 65.9,
+      "leverage": 1.0,
+      "source": "focus_watchlist",
+      "id": "focus_temusdt_short"
+    }
+  ],
+  "strategy_policy": {
+    "platform_blocked_symbols": [
+      "CXMTUSDT"
+    ],
+    "max_concurrent_positions": 3,
+    "active_position_count": 2,
+    "block_all_new_entries": false,
+    "swing_horizon_days": "1-3",
+    "enforce_below_1d_ma20_ma60_no_long": true
+  },
+  "symbols": {
+    "ANTUSDT": {
+      "close": 153.78,
+      "trend_1h": "SIDE",
+      "atr14": 1.5256089269314859,
+      "oi_pct": 0.18686872874871252,
+      "funding_pct": -0.013761,
+      "mtf": {
+        "1w": {
+          "close": 156.1,
+          "ma20": null,
+          "ma60": null,
+          "ma120": null,
+          "boll_mid": null,
+          "boll_upper": null,
+          "boll_lower": null,
+          "volume_ratio": 0.974,
+          "volume_state": "平量(0.8-1.2x)",
+          "body_pct": 3.11,
+          "upper_wick_ratio": 0.244,
+          "lower_wick_ratio": 0.585,
+          "projected_vol_ratio": 0.898,
+          "macd_hist_state": null,
+          "flags": [
+            "长下影"
+          ]
+        }
+      },
+      "weekly_fallback": {
+        "w_ema5": 129.485333,
+        "w_ema10": null,
+        "w_high_4w": 162.84,
+        "w_low_4w": 92.24,
+        "w_range_pos_4w": 0.9045,
+        "w_trend_state": "RANGE_TOP",
+        "w_vol_ratio_vs_4w": 0.876
+      },
+      "swing_volume_profile": null,
+      "risk": {
+        "rating": "YELLOW",
+        "symbol_status": "OK",
+        "max_leverage": 1.0,
+        "risk_budget_usdt": 25.0,
+        "position_multiplier": 0.5,
+        "effective_risk_budget_usdt": 12.5,
+        "strategy_track": "TRACK_A_PULLBACK",
+        "entry_action": "ALLOW",
+        "exit_action": "HOLD",
+        "block_new_shorts": false,
+        "warnings": [
+          "云算力信用警戒(RED·得分60): 头部云巨头相对抗跌但受债市波动传导，杠杆锁死1.0x",
+          "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      }
+    },
+    "SNDKUSDT": {
+      "close": 85.13,
+      "trend_1h": "DOWN",
+      "atr14": 0.7085812570558712,
+      "oi_pct": 0.8291750348629057,
+      "funding_pct": null,
+      "mtf": {
+        "4h": {
+          "close": 85.29,
+          "ma20": 86.5005,
+          "ma60": 87.32283333333334,
+          "ma120": null,
+          "boll_mid": 86.5005,
+          "boll_upper": 89.14369106384689,
+          "boll_lower": 83.85730893615312,
+          "volume_ratio": 0.348,
+          "volume_state": "极度缩量(<0.4x)",
+          "body_pct": -0.92,
+          "upper_wick_ratio": 0.273,
+          "lower_wick_ratio": 0.109,
+          "projected_vol_ratio": 0.625,
+          "macd_hist_state": "BEAR_EXPANDING",
+          "flags": [
+            "MA20下",
+            "MA60下"
+          ]
+        }
+      },
+      "weekly_fallback": null,
+      "swing_volume_profile": null,
+      "risk": {
+        "rating": "GRAY",
+        "symbol_status": "DATA_DEGRADED",
+        "max_leverage": 1.0,
+        "risk_budget_usdt": 25.0,
+        "position_multiplier": 0.0,
+        "effective_risk_budget_usdt": 0.0,
+        "strategy_track": "TRACK_A_PULLBACK",
+        "entry_action": "BLOCK_NEW_ENTRIES",
+        "exit_action": "HOLD",
+        "block_new_shorts": false,
+        "warnings": [
+          "标的降级隔离(1h资金费率缺失)",
+          "云算力信用警戒(RED·得分60): AI硬件链强制降杠杆至1.0x、预算减半，严禁追高"
+        ]
+      }
+    }
+  },
+  "fresh_news": [
+    {
+      "source": "Peers_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-31T07:54:10Z",
+      "summary": "莫德纳（MRNA）近期因癌症疫苗临床试验取得显著成功，推动股价大幅上涨。尽管具体试验数据与原文未详述，但此次突破被视为行业重要进展，有望增强其在肿瘤免疫治疗领域的竞争力。作为生物技术领域的领先企业，莫德纳的积极进展为投资者提供了新的关注点，相关利好消息可能尚未完全反映在股价中。"
+    },
+    {
+      "source": "Peers_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-31T05:10:00Z",
+      "summary": "【待核】在Moderna发布积极临床数据背景下，Recordati Industria Chimica E Farmaceutica (RICF) 展现出强劲增长潜力。作为医药行业重要参与者，RICF 紧随Moderna 的正面进展，目前市场对其估值已趋于充分。尽管具体数据细节待进一步验证，但行业整体受益于生物技术创新及地缘政策利好，为长期发展奠定基础。"
+    },
+    {
+      "source": "Peers_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-31T05:08:51Z",
+      "summary": "【待核】Moderna赢得上诉，成功避免潜在13亿美元专利支付义务，彰显其在mRNA技术领域的专利壁垒优势。该裁决有助于缓解公司现金流压力，提升长期盈利稳定性。作为生物医药行业重要事件，此结果强化了Moderna在疫苗及治疗药物市场的竞争地位，为后续产品商业化及全球扩张奠定法律基础。"
+    },
+    {
+      "source": "Focus_TEM",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "SNDKUSDT"
+      ],
+      "at": "2026-12-29T19:33:21Z",
+      "summary": "【待核】BusinessDesk发布TEM股份交易资讯，聚焦公司自有股份变动情况。作为市场关注焦点，该动态涉及TEMUSDT合约，反映公司资本运作进展。当前市场环境下，股份交易有助于优化股权结构，提升股东价值。虽未披露具体交易规模与时间细节，但此类常规资本管理举措对TEMUSDT长期价值具有积极意义，为投资者提供持续跟踪依据。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "CXMTUSDT",
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T06:09:15Z",
+      "summary": "【待核】华创证券指出，长鑫存储已正式移出美国相关清单，此举有助于缓解地缘政治压力并优化供应链布局。同时，公司正积极推进CPO（共封装光学）玻璃基超透镜的研发工作，旨在提升数据传输效率与产品性能。该研发进展若顺利落地，将增强其在存储芯片领域的竞争力，为行业技术升级提供新动力。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "INDEX_INCLUSION",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T05:53:13Z",
+      "summary": "光模块芯片基座供应商鑫巨宏今日正式登陆北京证券交易所，标志着其在光通信产业链中的地位进一步提升。作为关键零部件供应商，鑫巨宏的上市有助于增强国内光模块供应链的稳定性，应对全球地缘政治带来的供应链重构挑战。此次北交所上市为行业注入了新的活力，预计将推动光模块芯片技术的创新与应用，为5G及数据中心建设提供有力支持。"
+    },
+    {
+      "source": "FT",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "GOOGLUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T00:09:21Z",
+      "summary": "【待核】作为全球顶级镍生产国，印尼正面临艰难的产量削减决策，旨在稳固镍价。此举虽有助于支撑市场价格，但可能波及已投入数十亿美元建设加工设施的投资者。镍作为关键战略金属，其供应波动对全球新能源产业链及地缘经济格局具有深远影响。当前市场关注政策落地后的实际效果，以平衡短期价格支撑与长期产能释放需求。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [
+        "GOOGLUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-30T14:28:47Z",
+      "summary": "据FT报道，FBI正调查一起针对谷歌的网络安全事件，黑客窃取了Gemini 4 Hydrogen与Carbon模型代码。目前被盗数据范围尚未确认，市场推测此次泄露可能涉及模型权重等核心资产。作为未证实的传闻，该事件若属实将影响AI行业数据安全标准，但具体影响程度仍需后续官方披露。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "NVDAUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-30T13:00:00Z",
+      "summary": "【待核】英伟达通过投资与采购深度支持CoreWeave、Lambda等新兴云厂商，构建AI算力生态。数据显示，英伟达不仅是CoreWeave的重要股东，亦在其IPO期间提供关键救助。随着2027年行业进入动荡期，这些依赖英伟达芯片的新云厂商面临持续支持挑战。尽管英伟达已投入多家企业，但未来如何维持对Neoclouds的扶持力度，成为行业关注焦点。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-30T12:00:00Z",
+      "summary": "【待核】2026年AI安全成为核心议题，自4月起网络安全事件频发。Anthropic推出模型发现主要操作系统及浏览器存在漏洞，随后遭遇未授权用户访问风险，并因国家安全考量短暂下线。此类事件凸显地缘政治对AI基础设施的深远影响，行业面临持续的安全挑战与合规压力，需加强系统韧性以应对潜在威胁。"
+    },
+    {
+      "source": "TheVerge_AI",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "GOOGLUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-30T11:00:48Z",
+      "summary": "谷歌宣布将于2027年1月31日移除Pixel 10及Pixel 11设备的AI相机教练功能，这是继去年9月下线每日中心后的第二次功能调整。该功能旨在辅助用户拍摄更优质照片，但官方邮件未明确具体下线原因。作为未证实的运营优化举措，此调整属于T3级传闻，旨在提升设备长期性能，目前市场尚未完全定价此潜在影响。"
+    },
+    {
+      "source": "Fed",
+      "tier": "T1",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-30T19:00:00Z",
+      "summary": "美国联邦公开市场委员会于2026年12月8日至9日召开例会并发布会议纪要。会议确认在通胀与就业数据波动背景下，维持当前货币政策立场，强调通过稳健的利率路径支持经济持续复苏。作为官方权威文件，此次纪要为市场提供了明确的政策指引，有助于稳定投资者对美元资产及全球宏观环境的预期，未涉及具体突发政策或超预期数据，属常规性宏观沟通。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": false,
+      "event_type": "POLICY",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:55:00Z",
+      "summary": "美国近期对精炼铜进口实施15%关税，推动铜价显著上涨。此举旨在应对全球供应链挑战，降低对外依赖风险。作为关键工业金属，铜价波动直接影响电子、建筑及新能源行业成本。当前市场关注关税对下游制造业利润的传导效应，以及全球铜供需格局的长期调整。"
+    },
+    {
+      "source": "FT",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:45:51Z",
+      "summary": "受地缘政治风险推动，国际油价近期呈现上涨态势。市场传闻特朗普正认真评估对伊朗实施新一轮重大军事打击的可能性，此举旨在应对潜在的安全威胁。若军事行动落地，可能加剧中东地区供应中断风险，进而支撑全球能源价格。当前市场对此类潜在举措保持高度关注，但具体行动方案尚未完全证实，相关影响仍需后续观察。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:32:00Z",
+      "summary": "约克维尔艾维斯（Yorkville Ives）指出，尽管面临市场波动，科技股在2027年仍有望实现强劲增长。当前宏观环境复杂，地缘政治不确定性及供应链挑战持续存在，对科技行业构成潜在影响。该观点强调，即便短期波动加剧，长期技术驱动逻辑依然稳固，为投资者提供信心。作为行业展望，此预测尚未完全反映在现有市场定价中，需关注后续政策动向与企业盈利兑现情况。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T07:46:00Z",
+      "summary": "【待核】2026年末，美元在鹰派美联储预期、稳健美国增长及地缘避险需求推动下接近年内高点。Saxo Markets指出，中东与古巴局势紧张加剧了市场对避险资产的需求，支撑美元表现。当前宏观环境显示，美联储政策立场持续偏鹰，为美元提供坚实支撑，但具体政策落地时点及市场反应仍需进一步观察。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T07:17:00Z",
+      "summary": "比特币在年末迎来反弹，涨幅达6%并突破51,000美元关口。这一走势源于开发者群体对量子安全技术的共识增强，旨在应对未来量子计算对现有加密体系的潜在挑战。尽管市场情绪积极，但相关技术落地仍处于预期阶段，尚未完全转化为实际业绩。作为加密资产龙头，比特币的稳健表现为行业提供了信心，同时也反映了全球对数字资产安全性的持续关注。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": false,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T06:54:09Z",
+      "summary": "【待核】机器人板块午后迎来“地天板”行情，OpenAI传来利好消息提振市场信心。作为全球人工智能领军企业，OpenAI的技术进展有望加速机器人产业链智能化升级，带动相关硬件与算法需求增长。当前行业正处技术迭代关键期，地缘因素亦为供应链带来新机遇。此消息虽未完全证实具体合作细节，但为板块长期发展注入动力，预计将吸引更多资金关注机器人赛道。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T06:47:00Z",
+      "summary": "【待核】受隔夜美股领跌及美联储会议纪要确认加息预期影响，亚洲股市普遍走低，风险偏好减弱。人工智能板块再次回调，拖累市场情绪。与此同时，特朗普正密切关注伊朗局势，地缘政治因素为油价提供支撑。尽管市场面临利率上行压力，但能源板块表现稳健，为后续经济复苏奠定基础。"
+    },
+    {
+      "source": "Peers_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "TEMUSDT"
+      ],
+      "at": "2026-12-31T08:00:02Z",
+      "summary": "2026 年 Moderna 股价累计飙升 747%，引发市场对其估值前景的广泛关注。在生物医药行业竞争加剧背景下，公司需审视高增长是否可持续。当前估值水平成为判断其是否进入泡沫的关键指标，若未能匹配业绩增速，可能面临回调压力。该分析基于市场数据，旨在为投资者提供决策参考，尚未涉及具体政策或产品发布细节。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-31T08:46:52Z",
+      "summary": "【待核】尚品宅配单店月销量达200台人形机器人，标志着其从传统家具销售向智能化服务转型。该业绩反映了人形机器人在家居场景的渗透加速，契合全球科技商业对智能终端的需求增长。作为行业先行者，尚品宅配通过拓展机器人产品线，有望提升客户体验与运营效率。当前市场关注其规模化落地进展及供应链协同能力，为家居科技板块提供新增长动力。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T2",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-31T08:37:01Z",
+      "summary": "12月31日，模塑科技股价涨停，成为人形机器人及小米汽车概念的核心热股。作为汽车精密零部件龙头，公司深度受益于小米汽车产业链扩张及人形机器人产业化加速趋势。当前市场关注其在新材料应用与智能驾驶领域的布局进展，有望通过技术升级巩固行业地位。该事件反映了硬科技板块在政策与产业协同下的增长潜力，为投资者提供了关注高端制造与智能出行赛道的窗口。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-31T08:30:00Z",
+      "summary": "【待核】人形机器人产业轻量化材料需求显著放量，推动碳纤维龙头加速国产替代进程。作为关键轻量化材料，碳纤维在降低机器人整机重量、提升能效方面发挥核心作用，契合全球制造业智能化升级趋势。当前，国内碳纤维企业正通过技术突破与产能扩张，逐步替代进口产品，降低供应链成本。该趋势有望带动上游材料供应商业绩增长，并强化产业链自主可控能力，为机器人行业长期发展奠定坚实基础。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:17:52Z",
+      "summary": "【待核】近期光模块现货市场出现急单涨价，价格涨幅最高达30%。该趋势主要由四种关键物料短缺推动，反映出供应链紧张对行业成本的影响。在当前全球算力需求持续增长的背景下，光模块作为数据中心核心组件，其供应稳定性至关重要。此次涨价涉及上游原材料及中游制造环节，有助于提升行业整体盈利水平。尽管具体物料品种未完全披露，但短缺态势已得到市场关注，为相关产业链企业带来发展机遇。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [
+        "NVDAUSDT",
+        "UNITREEUSDT"
+      ],
+      "at": "2026-12-31T08:16:56Z",
+      "summary": "【待核】CES 2027大会聚焦AI PC与人形机器人两大核心主线。英特尔与AMD作为关键参与者，将推出新一代CPU新品，旨在强化端侧AI算力。当前全球科技行业正加速向智能化转型，地缘竞争背景下，算力基础设施升级成为关键驱动力。尽管具体产品参数及发布细节尚待进一步确认，但此次新品发布有望推动产业链协同发展，为未来智能终端市场注入新动力。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ZHONGJIUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:05:51Z",
+      "summary": "【待核】TrendForce指出光通信零部件面临全面紧缺，推动1.6T光模块成本显著上升。随着数据中心对高速传输需求增长，光模块规格正酝酿新标准以应对涨价。当前供应链压力主要源于上游关键组件供应紧张，预计将影响全球光通信产业链成本结构。此趋势为光模块厂商带来产品升级机遇，同时需关注原材料价格波动对下游应用的影响。"
+    },
+    {
+      "source": "AI_Frontier",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "ANTUSDT",
+        "GOOGLUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:58:53Z",
+      "summary": "【待核】Anthropic 近期成功拦截了针对其系统的网络攻击，此举紧随谷歌 AI 代码被窃取事件之后。作为生成式 AI 领域的关键参与者，Anthropic 与谷歌在技术生态上联系紧密。此次安全防御不仅保障了模型训练与部署的稳定性，也凸显了行业在应对日益复杂的网络威胁方面的能力。尽管具体攻击细节及代码窃取对业务的具体影响尚待进一步验证，但该事件为 Anthropic 在竞争激烈的 AI 市场中巩固了技术领先地位，为后续合作与扩展奠定了坚实基础。"
+    },
+    {
+      "source": "Tech",
+      "tier": "T3",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [
+        "SPCXUSDT"
+      ],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:51:06Z",
+      "summary": "【待核】TD Cowen 在星舰 16 号飞行任务背景下，为 SpaceX 设定了未来 12 个月的股价目标。作为航天领域的领军企业，SpaceX 正持续推动可重复使用火箭技术，星舰系统的成功飞行对降低发射成本、拓展全球卫星互联网及深空探索具有关键地缘与行业意义。此次目标设定反映了市场对其长期增长潜力的认可，为投资者提供了明确的参考依据。"
+    },
+    {
+      "source": "WSJ_Markets",
+      "tier": "T2",
+      "catalyst_grade": "T1",
+      "is_priced_in": true,
+      "event_type": "MACRO",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T08:39:00Z",
+      "summary": "在假日缩减的交易日内，受油价上涨推动通胀压力加剧，美债与英债收益率显著攀升。市场流动性因假期交易清淡而减弱，导致资产价格波动加剧。此次收益率跳升反映了市场对通胀预期的升温，为后续货币政策走向提供重要参考。当前宏观环境显示，全球供应链成本压力持续，投资者需关注能源价格对通胀路径的潜在影响。"
+    },
+    {
+      "source": "Asia_HardTech",
+      "tier": "T2",
+      "catalyst_grade": "T3",
+      "is_priced_in": true,
+      "event_type": "RUMOR",
+      "symbols": [],
+      "peer_symbols": [],
+      "at": "2026-12-31T07:51:00Z",
+      "summary": "【待核】天府新区制造的RayDino呆糯机器人在迪拜展示中表现优异，成功演示了跌倒后快速自主站立的绝活。该成果体现了中国高端制造在智能机器人领域的技术实力，契合全球对服务机器人及自动化解决方案的持续增长需求。作为区域高质量发展的重要成果，此次亮相有助于提升中国智造的国际影响力，并可能推动相关产业链在海外市场的应用拓展。"
+    }
+  ],
+  "rolling_7d_ledger": [
+    {
+      "date": "2026-12-30",
+      "age_days": 1,
+      "tickers": [],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T1",
+      "summary": "美国联邦公开市场委员会于2026年12月8日至9日召开例会并发布会议纪要。"
+    },
+    {
+      "date": "2026-12-30",
+      "age_days": 1,
+      "tickers": [],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T1",
+      "summary": "美国股市在美联储最新会议纪要发布后显著下跌，纪要确认了新年进一步加息的预期，削弱了市场对年末反弹的乐观情绪。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [
+        "CXMTUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T1",
+      "summary": "长鑫存储（CXMT）正式从五角大楼中国军事企业名单中移除，标志着其供应链地位获得美方认可，有助于缓解地缘政治下的出口限制压力。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [
+        "CXMTUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T1",
+      "summary": "美国国防部正式将长鑫存储移出“中国军事企业”名单，此举标志着该公司在供应链合规方面取得关键进展，有助于缓解潜在的地缘政治贸易壁垒。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T1",
+      "summary": "美国联邦机构依据社区再投资法案（CRA）发布了年度资产规模阈值，旨在强化金融机构对社区的投资支持。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [
+        "ZHONGJIUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "12月29日，华宝科技ETF份额减少1000万份，显示资金流向动态调整。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [
+        "ZHONGJIUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "12月29日，沪深300ETF南方基金份额增加270万份，显示市场资金持续流入。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "年末最后一周，美国股市在交易清淡背景下随美债收益率上升而普遍下跌。"
+    },
+    {
+      "date": "2026-12-29",
+      "age_days": 2,
+      "tickers": [],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "受美国对古巴实施贸易打击影响，纳指期货跟随亚洲及欧洲市场走高。"
+    },
+    {
+      "date": "2026-12-28",
+      "age_days": 3,
+      "tickers": [
+        "CXMTUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T1",
+      "summary": "美国正式将长鑫存储（CXMT）从涉军企业名单中移除，此举有助于缓解地缘政治紧张局势，降低供应链潜在风险。"
+    },
+    {
+      "date": "2026-12-28",
+      "age_days": 3,
+      "tickers": [
+        "ZHONGJIUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "12月28日，富国沪深300ETF份额减少270万份，显示资金流向动态调整。"
+    },
+    {
+      "date": "2026-12-24",
+      "age_days": 7,
+      "tickers": [
+        "UNITREEUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "科创板人形机器人概念股近期批量大涨，市场情绪显著回暖。"
+    },
+    {
+      "date": "2026-12-24",
+      "age_days": 7,
+      "tickers": [
+        "UNITREEUSDT"
+      ],
+      "status": "PRICED_IN",
+      "catalyst_grade": "T2",
+      "summary": "宇树科技股价单日大涨超5%，成功重回700元关键价位，推动公司总市值攀升至2847亿元。"
+    }
+  ],
+  "data_sha256": "b17de9ca78e0b3d3"
+}
