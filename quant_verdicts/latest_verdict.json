@@ -1,11 +1,11 @@
 {
-  "trace_id": "t20261231120200-5b5a62831b",
-  "issued_at_utc": "2026-12-31T12:57:00Z",
-  "asof_collected_at_sgt": "2026-12-31 20:04:15 SGT",
-  "data_sha256": "1a3676be91e62f05",
+  "trace_id": "t20261231130200-6d50033e7c",
+  "issued_at_utc": "2026-12-31T13:34:00Z",
+  "asof_collected_at_sgt": "2026-12-31 21:04:04 SGT",
+  "data_sha256": "4d25493bda3d4b28",
   "overall_bias": "DEFENSIVE_WAIT",
-  "cloud_market_assessment": "云信用维持 RED（60分），HYG(76.08)、LQD(102.67)、BIZD(11.68，5日-3.71%，量比1.69x)与IEF(90.54)全线位于MA20下方，AI算力链硬性限杠<=1.0x且半仓预算。美股4层框架维持 OBSERVE_ONLY（多0/空2），VIX升至17.82（VIX/VIX3M=0.932），等权广度QQQE/QQQ(0.1704<0.1721)与RSP/SPY(0.2952<0.2979)持续背离，叠加本批次4个标的（ZHONGJIUSDT/TEMUSDT/SPCXUSDT/NVDAUSDT）断流及4个标的资金费率缺失，全局维持防守观望、零新开仓。",
-  "news_sector_summary": "1) 特斯拉与Anthropic协议核实：Business Insider确认马斯克于12月30日在X回应NYT报道时表示，此前因数据争议短暂中断访问已迅速解决，特斯拉已于上周与Anthropic签署长期使用协议（long-term usage agreement），属商业API/模型使用授权而非股权或车载产品整合，对ANTUSDT情绪偏中性偏稳但不构成高位追多催化；2) SpaceX赠股争议：洛杉矶时报与路透确认SpaceX向美国儿童Trump Accounts各划转2股（约$154/股，锁定期至少5年），引发税务与合规讨论，暂不改变SPCXUSDT断流禁开状态；3) 光模块涨价传闻未获核实：800G现货+10%/1.6T+30%缺乏一手权威信源确认，剔除交易依据；中际旭创12月31日3亿元回购与宇树G1-D落地欧洲车厂仍为已核实事实。",
+  "cloud_market_assessment": "云信用维持 RED（60分），HYG(76.08)、LQD(102.67)、BIZD(11.68)与IEF(90.54)全线位于MA20下方，AI算力链硬性限杠<=1.0x且半仓预算。美股4层框架维持 OBSERVE_ONLY（多0/空2），受特朗普权衡对伊朗军事打击推升油价影响，VIX进一步升至18.01（VIX/VIX3M=0.942），等权广度QQQE/QQQ(0.1704<0.1721)与RSP/SPY(0.2952<0.2979)持续背离，DXY微升至107.062。叠加跨年薄流动性及多标的周期数据残缺/断流，全局维持防守观望、零新开仓。",
+  "news_sector_summary": "1) 中东地缘与油价核实：FT与Business Day证实特朗普正考虑对伊朗发动新军事打击，国际油价跳涨近4%，推升通胀预期与VIX至18.01；2) 英伟达封装基板投资核实：KED Global报道英伟达拟向三星电机投资约9万亿韩元（约68亿美元）扩建世宗与釜山FC-BGA基板产能（目标2029年量产），但双方尚未官方确认金额，暂不构成NVDAUSDT追多依据；3) Anthropic集体诉讼核实：Hall Attorneys官网确认12月30日加州北区联邦法院已立案（Boswell et al. v. Anthropic, PBC），指控Claude Desktop内置Umber Finch未经告知扫描设备，构成ANTUSDT新增合规利空；4) 宇树科技资金流核实：证券之星确认宇树科技(688836.SH)12月31日收涨1.92%报676.58元、主力净买入1.69亿元，佐证UNITREEUSDT底部放量承接，严禁追空。",
   "manual_position_reviews": [
     {
       "position_id": "manual_zhongji_001",
@@ -13,9 +13,9 @@
       "side": "LONG",
       "entry_price": 55.97,
       "current_stop_loss": 54.8,
-      "recommendation": "STOP_OUT_OR_REDUCE",
+      "recommendation": "STOP_OUT_NOW",
       "suggested_stop_loss": 52.8,
-      "rationale": "本批次ZHONGJIUSDT行情断流（DATA_DEGRADED），上一批次（19:03 SGT）已跌破54.80原止损至52.96（浮亏约-5.38%）。云信用RED叠加光模块涨价传闻未获一手证实，严禁在断流期撤止损或补仓，维持52.80硬止损底线，若已触发或反弹至54.0-54.5区间应逢高减仓离场。"
+      "rationale": "ZHONGJIUSDT本批次恢复报价并跌至52.71（盘中最低52.55，日内-2.59%、量比1.33x、下影仅2.8%），已正式击穿52.80硬止损底线（浮亏扩至-5.82%）。4H虽现极度缩量(0.19x)倒锤子但1D放量破位且云信用RED，建议立即执行止损离场，严禁逆势补仓。"
     },
     {
       "position_id": "focus_temusdt_short",
@@ -25,7 +25,7 @@
       "current_stop_loss": 65.9,
       "recommendation": "HOLD_WITH_STOP_PROTECTION",
       "suggested_stop_loss": 65.9,
-      "rationale": "TEMUSDT本批次仍处于行情断流（GRAY），期权锚位CallWall 60.0 / MaxPain 61.0未变且大盘广度偏弱，空单结构仍占优。断流期仅禁开新仓不强平健康持仓，维持65.90止损保护即可。"
+      "rationale": "TEMUSDT本批次仍处于行情断流（GRAY），期权锚位CallWall 60.0 / MaxPain 61.0未变且VIX抬升至18.01，空单结构仍占优。维持65.90止损保护持有即可。"
     }
   ],
   "risk_constraints": {
@@ -55,7 +55,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "20:04 SGT 批次行情断流缺失（DATA_DEGRADED/GRAY），硬规禁开新仓；洛杉矶时报关于SpaceX赠股Trump Accounts的争议报道暂不构成交易触发。"
+      "rationale": "21:04 SGT 批次行情持续断流缺失（DATA_DEGRADED/GRAY），硬规禁开新仓。"
     },
     "TEMUSDT": {
       "risk_light": "GRAY",
@@ -71,11 +71,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "20:04 SGT 批次行情持续断流缺失（GRAY），严禁新开仓；现有手动空单按65.90止损保护持有。"
+      "rationale": "21:04 SGT 批次行情持续断流缺失（GRAY），严禁新开仓；已有手动空单维持65.90止损保护。"
     },
     "NVDAUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
+      "risk_light": "YELLOW",
+      "action": "WAIT",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -83,11 +83,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.7395,
+      "min_sl_buffer": 1.38,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "20:04 SGT 批次行情断流缺失（DATA_DEGRADED/GRAY），且云信用RED，硬规禁开新仓。"
+      "rationale": "虽恢复报价至135.61（GRAY->YELLOW，限杠1.0x/预算25U），但1D与4H K线及量价画像全缺失，无法确认中周期趋势与结构止损位，且4D门控为OBSERVE_ONLY(0/2)、云信用RED，降级WAIT。"
     },
     "XAUUSDT": {
       "risk_light": "GRAY",
@@ -99,13 +99,29 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 14.702,
-      "min_sl_buffer": 29.181,
+      "atr14": 14.2026,
+      "min_sl_buffer": 28.423,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "现价3563.99回落且资金费率与4H结构缺失（GRAY），1D仍位于MA20(3652.78)/MA60(3752.49)双下方，硬规禁开新仓。"
+      "rationale": "现价3559.55、资金费率持续缺失（GRAY），4H与1D均位于MA20/MA60双下方，硬规禁开新仓。"
     },
     "ZHONGJIUSDT": {
+      "risk_light": "GRAY",
+      "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
+      "entry_low": null,
+      "entry_high": null,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
+      "atr14": 0.4759,
+      "min_sl_buffer": 0.819,
+      "actual_sl_buffer": null,
+      "sl_buffer_pass": true,
+      "rationale": "恢复报价至52.71但资金费率缺失（GRAY）且云信用RED、1D双均线下放量破位，严禁新开或加仓；存量多单已触发52.80硬止损建议立即离场。"
+    },
+    "CXMTUSDT": {
       "risk_light": "GRAY",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -119,23 +135,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "20:04 SGT 批次行情断流缺失（DATA_DEGRADED/GRAY），严禁新开或加仓；已有手动多单维持52.80硬止损及逢反弹减仓计划。"
-    },
-    "CXMTUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": 0.034,
-      "min_sl_buffer": 0.062,
-      "actual_sl_buffer": null,
-      "sl_buffer_pass": true,
-      "rationale": "平台不支持交易且资金费率缺失（GRAY），现价5.42仍处1D MA20(5.82)/MA60(5.81)双下方，永久禁开新仓。"
+      "rationale": "平台不支持交易且本批次行情缺失（GRAY），永久禁开新仓。"
     },
     "ANTUSDT": {
       "risk_light": "YELLOW",
@@ -147,15 +147,15 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.4911,
-      "min_sl_buffer": 2.543,
+      "atr14": 1.4414,
+      "min_sl_buffer": 2.467,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "风控由GRAY恢复至YELLOW（限杠1.0x/预算25U），但4H刚跌破MA20(153.626)至153.12且日内冲高157.99回落留下72.8%长上影（量比0.39x），周线处4周区间顶部(0.9045)，叠加美股OBSERVE_ONLY与云信用RED，不宜追多；下方紧邻4H MA60(152.763)支撑亦不适合追空，降级WAIT观望。"
+      "rationale": "现价进一步回落至152.54，已下破4H MA60(152.763)且日内上影67.2%，叠加Umber Finch隐私集体诉讼立案利空与美股OBSERVE_ONLY、云信用RED，严禁追多；1D仍处MA20(143.89)上方亦不宜在4H MA60贴脸位追空，维持WAIT。"
     },
     "GOOGLUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
+      "risk_light": "YELLOW",
+      "action": "WAIT",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -163,14 +163,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.8232,
-      "min_sl_buffer": 1.794,
+      "atr14": 0.8125,
+      "min_sl_buffer": 1.778,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "资金费率与4H结构缺失（GRAY），现价279.56处于1D MA20/MA60双下方且1H偏空，硬规禁开新仓。"
+      "rationale": "虽恢复黄灯(ALLOW，限杠1.0x/预算25U)且4D门控ALLOW_SHORT(0/3)，但1D K线与量价画像缺失，且现价279.54紧贴4H布林下轨(278.74，缩量0.58x)、周线空头动能衰减，跨年薄流动性下于下轨贴脸追空盈亏比极差，降级WAIT等反抽283-285或日线恢复后再评估。"
     },
     "SNDKUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "RED",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -179,11 +179,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.6875,
-      "min_sl_buffer": 1.202,
+      "atr14": 0.6736,
+      "min_sl_buffer": 1.18,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "资金费率与1D结构缺失（GRAY），现价85.42位于4H MA20(86.455)/MA60(87.203)下方且云信用RED，硬规禁开新仓。"
+      "rationale": "风控由GRAY转为RED硬拦截（云信用RED叠加1W历史价格断层待核及1D倒锤子74.2%长上影压制），现价85.05，硬规禁开新仓。"
     },
     "UNITREEUSDT": {
       "risk_light": "GREEN",
@@ -195,11 +195,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.6133,
-      "min_sl_buffer": 1.123,
+      "atr14": 0.5732,
+      "min_sl_buffer": 1.063,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "风控由GRAY恢复至GREEN，但1D处于MA20(107.22)/MA60(104.63)双下方硬规禁开新多；同时现价101.55处于4周区间底部(0.1664)且日内放量1.59x反弹+2.40%触发ABSORPTION_SUPPORT与LIVE_VOL_SURGE_HOLD，4H MACD多头扩张贴近MA20(101.745)，底部放量承接期严禁逆势追空，降级WAIT。"
+      "rationale": "1D仍处MA20(107.22)/MA60(104.63)双下方硬规禁开新多；现价101.57处4周区间底部(0.1664)，日内放量1.47x反弹+2.42%触发ABSORPTION_SUPPORT且A股688836.SH主力净流入1.69亿元，4H MACD多头扩张，严禁底部逆势追空，维持WAIT。"
     }
   }
 }
