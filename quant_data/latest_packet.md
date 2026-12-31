@@ -1,6 +1,6 @@
 # 观澜量化实采数据包 · `t20261231110200-0506ba0ccf`
 - **采集时间**：`2026-12-31 19:03:59 SGT` (`2026-12-31T11:03:59.050950+00:00`)
-- **数据指纹**：`de96dcda63bb6e60`｜状态：`DATA_DEGRADED`
+- **数据指纹**：`a67499a4f6888878`｜状态：`DATA_DEGRADED`
 - **云算力信用**：`RED (60分)`
 - **美股整体多空（us_market_regime）**：`OBSERVE_ONLY` (多0 / 空2)｜VIX比 `0.924` (CONTANGO_NORMAL)｜广度 `WEAK_BROAD`｜QQQ期权 `NEUTRAL`｜硬拦截：`CLOUD_CREDIT_RED_CAP_1X`
 - **宏观三剑客**：copper=6.0875 / us10y=5.056 / dxy=107.03
@@ -77,7 +77,7 @@
   "trace_id": "t20261231110200-0506ba0ccf",
   "issued_at_utc": "2026-12-31T11:03:59.050950+00:00",
   "asof_collected_at_sgt": "2026-12-31 19:03:59 SGT",
-  "data_sha256": "de96dcda63bb6e60",
+  "data_sha256": "a67499a4f6888878",
   "overall_bias": "一句话大白话总研判",
   "cloud_market_assessment": "云算力信用点评",
   "news_sector_summary": {
