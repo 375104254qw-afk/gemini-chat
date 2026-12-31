@@ -1,48 +1,48 @@
 {
-  "trace_id": "t20261231040200-7bd3e04198",
-  "issued_at_utc": "2026-12-31T04:03:49.393240+00:00",
-  "asof_collected_at_sgt": "2026-12-31 12:03:49 SGT",
-  "data_sha256": "0ceb567d1deb8b0c",
+  "trace_id": "t20261231060201-ee559c7ffe",
+  "issued_at_utc": "2026-12-31T06:04:21.127001+00:00",
+  "asof_collected_at_sgt": "2026-12-31 14:04:21 SGT",
+  "data_sha256": "12050de6d8571269",
   "data_status": "DATA_DEGRADED",
-  "overall_bias": "SYSTEM_DATA_OUTAGE_ALL_10_GRAY_BLOCK_NEW_ENTRIES",
-  "cloud_market_assessment": "云算力信用维持 RED (60分，去杠杆杀估值进行中)，BIZD 维持 11.68（5日 -3.71%，放量 1.69x，低于 MA20 11.9695），HYG(76.08) 与 LQD(102.67) 仍在 MA20 下方。宏观面出现两项重要变化：其一，DXY 再度站上 107 关口至 107.014；其二，COMEX 铜价在年终薄流动性下飙升 +12.31% 至 6.101 美元/磅（经 Trading Economics 一手交叉核验确为真实暴涨，金属板块普现年终逼空）。但本批次核心风控事件为交易所行情采集全面断流（symbols 为空，全部 10/10 标的降级为 GRAY），触发独立风险官零绕过硬红线：全员 10/10 BLOCK_NEW_ENTRIES。",
+  "overall_bias": "SYSTEM_DATA_OUTAGE_3RD_HOUR_ALL_10_GRAY_BLOCK_NEW_ENTRIES",
+  "cloud_market_assessment": "云算力信用维持 RED (60分，去杠杆杀估值进行中)，BIZD 维持 11.68（5日 -3.71%，低于 MA20 11.9695），DXY 进一步走高至 107.04，US10Y 5.056%。宏观商品面爆发两大重磅冲击：其一，美国对精炼铜加征 15% 关税落地，推动 COMEX 铜价单日狂飙 +18.23% 至 6.423 美元/磅；其二，特朗普评估恢复对伊朗军事打击引发霍尔木兹海峡断供担忧，布伦特/WTI 原油亚盘大涨超 3%（分别至 $86.71 / $78.51），推升再通胀与美联储加息预期。同时本地采集端已连续第 3 小时（12:03/13:03/14:04 SGT）出现 symbols 与 sector_pulse 为空，10/10 标的继续执行 GRAY 硬拦截，0 新开仓。",
   "news_sector_summary": {
     "bullish_sectors": [
-      "工业金属与贵金属年终逼空（一手核查 Trading Economics 证实：COMEX 铜价 12 月 31 日真实暴涨逾 12%–16% 冲破 6.10–6.32 美元/磅，白银、铂金与黄金同步走强，非 Yahoo 报价错误）",
-      "生物医药专利壁垒（一手核查 Fierce Pharma / Endpoints News 证实：美国联邦巡回上诉法院于 12 月 29 日裁定 Moderna 适用第 1498 条政府承包商豁免，免除最高 13 亿美元对 Arbutus/Roivant 的潜在专利赔付）",
-      "光模块与国产硬科技（北交所光模块芯片基座企业鑫巨宏首日大涨 173%，D-Link 推出 800G 光模块新品）"
+      "工业金属与原油地缘溢价（一手核查证实：美国对精炼铜加征 15% 关税引爆 COMEX 铜价飙升至 6.423 美元/磅、+18.23%；特朗普评估重启对伊朗军事打击推动布伦特原油涨超 3% 至 $86.71）",
+      "光模块与国产人形机器人（中际旭创昨日获融资买入超 12 亿元、鑫巨宏北交所上市大涨 173%；A 股人形机器人午后延续活跃，宁波东力/征和工业涨停、吉利宣布规划 EvaBot）",
+      "特斯拉与 Anthropic 合作（马斯克确认双方数据争议已解决并签署新合作协议，利好 ANTUSDT 商业落地预期）"
     ],
     "bearish_sectors": [
-      "全市场行情数据断流与云算力信用 RED(60分)（12:03 SGT 批次 10/10 标的全面缺失降级 GRAY；BIZD 5日 -3.71%；DXY 重回 107.014 压制风险资产估值）",
-      "SpaceX 与 Anthropic 合作摩擦余波（一手核查 TNW / Anadolu 证实：马斯克公开反驳 NYT 报道，称系其主动切断 Claude 访问以防数据权属争议，并透露特斯拉已与 Anthropic 签署长期协议；但 Anthropic 作为 SpaceX 最大算力租户在 2027 年初拥有 90 天退出条款，仍需跟踪）",
-      "期权大盘情绪偏空防护（QQQ effective_pcr 1.096、SPY effective_pcr 1.21，开盘承压防护为主）"
+      "本地采集端连续 3 小时断流 + 云信用 RED(60分)（14:04 SGT 批次 symbols 为空、sector_pulse 为空，10/10 标的维持 GRAY 封锁；DXY 升至 107.04）",
+      "AI 板块估值退潮与空头反扑（一手核查 FT / Breakout Point 证实：受 AI 板块回撤影响，2026 年全球对冲基金创 2022 年以来最弱表现，激进空头机构则录得 2022 年以来最佳战绩）",
+      "再通胀与地缘升级风险（油价 +3% 与铜关税暴涨叠加鹰派美联储纪要，强化 2027 年初高利率压制科技股估值）"
     ],
-    "takeaway": "12:03 SGT 批次遭遇全市场合约行情断流（10/10 标的均落入 GRAY 隔离），叠加云信用 RED(60分) 与 DXY 重回 107.014，按硬风控铁律必须 100% 禁开新仓。宏观面唯一值得留意的是 COMEX 铜价真实暴涨至 6.101（+12.31%），印证 2026 收官日薄流动性下金属板块正在上演极端空头挤压，切勿逆势操作。"
+    "takeaway": "14:04 SGT 批次为连续第 3 小时行情采集断流（10/10 GRAY），叠加美国 15% 精炼铜关税引爆铜价 +18.23%、特朗普评估打击伊朗推升油价 +3%、以及对冲基金 AI 撤退与云信用 RED(60分) 的宏观逆风，继续维持 100% 禁开新仓（BLOCK_NEW_ENTRIES），并建议立即重启排查本地行情采集进程。"
   },
   "prev_day_review": {
-    "summary": "11:04 批次坚持全员空仓并警示薄流动性逼空与数据风险再次奏效：本小时金属市场爆发铜价 +12.31% 极端脉冲，同时合约行情源出现全线断流，空仓状态完全免疫断流与滑点冲击。",
-    "improvements": "1. 严守『DATA_DEGRADED / GRAY 零绕过』红线，绝不沿用上一小时旧价盲开新仓；2. 立即检查本地行情采集进程与交易所 API 连通性，确保下一批次 10 标的实时快照恢复。"
+    "summary": "连续空仓策略再次避开了铜关税暴涨（+18.23%）与伊美地缘油价异动（+3%）叠加采集断流的极端风险窗口。",
+    "improvements": "1. 交易所本身在线，但本地 quant_workbench 采集端已连续 3 小时（12:03/13:03/14:04 SGT）输出空 symbols 及空 sector_pulse，请尽快检查采集脚本日志与交易所 API 限流/代理配置；2. 严格维持 GRAY 零绕过红线，绝不凭旧快照开新仓。"
   },
   "divergence_analysis": [
     {
       "symbol": "XAUUSDT",
-      "signal": "行情断流降级 GRAY；宏观面 DXY 重回 107.014 与 COMEX 铜价飙升 +12.31% 至 6.101 形成剧烈金属逼空背离",
-      "interpretation": "薄流动性下商品金属空头踩踏剧烈且缺少实时报价，强制 BLOCK_NEW_ENTRIES。"
+      "signal": "采集断流 GRAY；美国 15% 铜关税推升铜价 +18.23%、伊美地缘推升油价 +3%，但 DXY 升至 107.04",
+      "interpretation": "地缘避险与强美元/高利率剧烈拉扯且采集断流，强制 BLOCK_NEW_ENTRIES。"
     },
     {
-      "symbol": "SPCXUSDT",
-      "signal": "行情断流降级 GRAY；马斯克反驳 NYT 蒸馏报道并披露特斯拉与 Anthropic 签新约，但 Anthropic 2027 年初有 90 天算力租约退出权",
-      "interpretation": "消息面多空交织且无实时行情，强制 BLOCK_NEW_ENTRIES。"
-    },
-    {
-      "symbol": "TEMUSDT",
-      "signal": "刚于 11:04 恢复 YELLOW 后本小时随全市场断流再次降级 GRAY；同行 Moderna 胜诉免除 13 亿美元赔付提振医药情绪",
-      "interpretation": "GRAY 硬性拦截，存量手动空单依赖交易所端硬止损保护。"
+      "symbol": "ANTUSDT",
+      "signal": "采集断流 GRAY；马斯克确认数据争议已解决、特斯拉与 Anthropic 达成合作，但云信用 RED(60分) 与对冲基金减持 AI 形成压制",
+      "interpretation": "基本面缓和但采集断流，待恢复后重新评估。"
     },
     {
       "symbol": "ZHONGJIUSDT",
-      "signal": "行情断流降级 GRAY（11:04 曾触发 +0.0512% 高费率多头拥挤预警）",
-      "interpretation": "断流期间严禁加仓或手动盲目操作，务必确认交易所端硬止损单有效。"
+      "signal": "采集断流 GRAY；中际旭创获融资买入超 12 亿元与鑫巨宏上市大涨，但高费率与云信用 RED(60分) 压制仍在",
+      "interpretation": "断流期间严禁加仓，存量多单继续以交易所端硬止损防护。"
+    },
+    {
+      "symbol": "TEMUSDT",
+      "signal": "采集断流 GRAY；同行 Moderna 胜诉利好延续，但缺乏实时报价",
+      "interpretation": "存量空单依赖交易所端 65.60 硬止损保护，不盲目操作。"
     }
   ],
   "manual_position_reviews": [
@@ -55,7 +55,7 @@
       "unrealized_pnl_pct": null,
       "action": "DATA_OUTAGE_KEEP_EXCHANGE_HARD_STOP_OR_EXIT_ON_BOUNCE",
       "stop_loss": 53.2,
-      "rationale": "12:03 SGT 批次全市场行情断流（无实时报价，上一已知 11:04 现价 54.21、费率高企至 +0.0512%）。若此前已止损请继续空仓；若手动多单仍在，请直接在交易所客户端确认 53.20 硬止损单生效，并在行情恢复后借反抽 54.60–55.00 平仓离场过节，严禁在断流期补仓。"
+      "rationale": "14:04 SGT 采集端连续第 3 小时断流（无系统快照）。若手动多单仍在，请直接在交易所客户端盯紧 53.20 硬止损，并在盘面反抽 54.60–55.00 区域择机离场过节，严禁在断流期补仓。"
     },
     {
       "position_id": "focus_temusdt_short",
@@ -66,14 +66,14 @@
       "unrealized_pnl_pct": null,
       "action": "DATA_OUTAGE_KEEP_EXCHANGE_HARD_STOP_OR_EXIT_PRE_HOLIDAY",
       "stop_loss": 65.6,
-      "rationale": "12:03 SGT 批次全市场行情断流（上一已知 11:04 现价 65.09，贴近 1D MA60 支撑 64.82）。若已止损保持空仓；若空单仍存，请直接在交易所确认 65.60 硬止损单生效，并择机在 64.80–65.10 附近平本/微损离场避开假期跳空。"
+      "rationale": "14:04 SGT 采集端连续第 3 小时断流。若空单仍存，请直接在交易所确认 65.60 硬止损生效，并择机在 64.80–65.10 附近平本/微损离场，规避假期地缘与宏观跳空。"
     }
   ],
   "risk_constraints": {
     "max_concurrent_positions": 0,
     "global_risk_budget_usdt": 0.0,
     "ai_chain_max_leverage": 1.0,
-    "event_lockout": "EXCHANGE_FEED_OUTAGE_ALL_10_GRAY_AND_CLOUD_CREDIT_RED_60",
+    "event_lockout": "EXCHANGE_FEED_OUTAGE_3RD_HOUR_ALL_10_GRAY_AND_IRAN_OIL_COPPER_TARIFF_SHOCK",
     "platform_blocked_symbols": [
       "CXMTUSDT"
     ],
@@ -112,11 +112,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流降级 GRAY；云信用维持 RED(60分)；马斯克披露特斯拉与 Anthropic 签新约",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；马斯克确认争议解决、特斯拉与 Anthropic 达成合作；云信用 RED(60分)",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
-      "second_order_check": "待行情恢复后重新评估 148–150 回踩机会。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
+      "second_order_check": "待采集恢复后重新评估 148–150 回踩机会。"
     },
     "SPCXUSDT": {
       "rank": 2,
@@ -139,11 +139,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流降级 GRAY；马斯克反驳 NYT 蒸馏报道，但 Anthropic 2027 年初有 90 天算力租约退出条款",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；马斯克称与 Anthropic 争议已解决；Rocket Lab 全年运营创新高",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
-      "second_order_check": "消息面存在双向博弈，断流期严禁交易。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
+      "second_order_check": "待采集恢复与节后观察方向。"
     },
     "TEMUSDT": {
       "rank": 3,
@@ -166,10 +166,10 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流再次降级 GRAY；同行 Moderna 赢得联邦巡回法院上诉免除最高 13 亿美元赔付",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；同行 Moderna 上诉胜诉免除 13 亿美元赔付持续发酵",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
       "second_order_check": "存量空单请直接以交易所端 65.60 硬止损防护。"
     },
     "GOOGLUSDT": {
@@ -193,11 +193,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流降级 GRAY；云信用 RED(60分) + 期权 vol_pcr 1.246 偏空防护",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；云信用 RED(60分) + 期权 vol_pcr 1.246 偏空防护 + 对冲基金 AI 减仓",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
-      "second_order_check": "待行情恢复及节后观察 281–284.5 突破方向。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
+      "second_order_check": "待采集恢复及节后观察 281–284.5 突破方向。"
     },
     "XAUUSDT": {
       "rank": 5,
@@ -220,11 +220,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流降级 GRAY；DXY 重回 107.014 但 COMEX 铜价暴涨 +12.31% 触发金属普现年终逼空",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；伊美地缘推升油价 +3%、美国 15% 铜关税推升铜价 +18.23%，DXY 升至 107.04",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
-      "second_order_check": "极端薄流动性金属波动剧烈，断流期严禁触碰。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
+      "second_order_check": "商品与地缘波动剧烈，断流期严禁触碰。"
     },
     "UNITREEUSDT": {
       "rank": 6,
@@ -247,11 +247,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流降级 GRAY；A 股人形机器人板块（宁波华翔等）午盘延续涨停热度",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；A 股人形机器人宁波东力/征和工业涨停、吉利规划 EvaBot",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
-      "second_order_check": "待行情恢复后复核 1D 双均线压制状态。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
+      "second_order_check": "待采集恢复后复核 1D 双均线压制状态。"
     },
     "ZHONGJIUSDT": {
       "rank": 7,
@@ -274,10 +274,10 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流降级 GRAY；云信用 RED(60分)；北交所鑫巨宏上市大涨 173%，但上小时费率高企至 +0.0512%",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；中际旭创昨日获融资买入超 12 亿元、鑫巨宏上市大涨 173%；云信用 RED(60分)",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
       "second_order_check": "存量多单请在交易所端守紧 53.20 硬止损，逢反抽离场。"
     },
     "NVDAUSDT": {
@@ -301,10 +301,10 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流由 RED 降级 GRAY；云信用 RED(60分) + BIZD 5日 -3.71%",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；云信用 RED(60分) + 激进空头狙击 AI 估值退潮",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
       "second_order_check": "双重封锁，严禁任何方向开仓。"
     },
     "SNDKUSDT": {
@@ -328,10 +328,10 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12:03 行情断流由 RED 降级 GRAY；云信用 RED(60分) + 2028 存储盈利预期下调压制",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "连续第 3 小时采集断流（GRAY）；云信用 RED(60分) + 存储周期 2028 预期下调",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
       "second_order_check": "双重封锁，严禁任何方向开仓。"
     },
     "CXMTUSDT": {
@@ -355,21 +355,21 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "平台永久禁开（GRAY）+ 12:03 行情断流",
-      "volume_signal": "12:03 SGT 批次全市场行情接口断流（symbols 为空），无实时量价/OI/费率快照",
+      "catalyst": "平台永久禁开（GRAY）+ 连续第 3 小时采集断流",
+      "volume_signal": "连续第 3 小时（12:03/13:03/14:04 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；待下一批次行情恢复后再评估。",
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
       "second_order_check": "永久不可交易标的。"
     }
   },
   "risk_officer_audit": {
     "status": "APPROVED",
-    "audited_at_utc": "2026-12-31T05:05:00+00:00",
+    "audited_at_utc": "2026-12-31T06:57:00+00:00",
     "auditor": "quant-risk-officer",
     "executable_count": 0,
     "red_team_required": false,
     "veto_count": 0,
     "warning_count": 0,
-    "summary": "硬门禁全量通过：trace_id/asof/data_sha256 严格一致；12:03 SGT 批次全市场行情断流（symbols 为空），10/10 标的严格执行 GRAY 零绕过封锁（杠杆=0、预算=0、BLOCK_NEW_ENTRIES）；叠加云信用 RED(60分) 与铜价 +12.31% 年终薄流动性剧震，维持 0 新开仓。"
+    "summary": "硬门禁全量通过：trace_id/asof/data_sha256 严格一致；14:04 SGT 批次连续第 3 小时全市场行情断流（symbols 为空），10/10 标的严格执行 GRAY 零绕过封锁（杠杆=0、预算=0、BLOCK_NEW_ENTRIES）；叠加美国 15% 铜关税、伊美地缘油价 +3% 与云信用 RED(60分)，维持 0 新开仓。"
   }
 }
