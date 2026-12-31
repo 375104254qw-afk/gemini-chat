@@ -1,49 +1,48 @@
 {
-  "trace_id": "t20261231070200-209c42d2e3",
-  "issued_at_utc": "2026-12-31T07:03:27.821899+00:00",
-  "asof_collected_at_sgt": "2026-12-31 15:03:27 SGT",
-  "data_sha256": "99cafae14c00e7cf",
+  "trace_id": "t20261231080200-365c7c3dd2",
+  "issued_at_utc": "2026-12-31T08:03:46.596543+00:00",
+  "asof_collected_at_sgt": "2026-12-31 16:03:46 SGT",
+  "data_sha256": "54b4689638dba72f",
   "data_status": "DATA_DEGRADED",
-  "overall_bias": "SYSTEM_DATA_OUTAGE_4TH_HOUR_AND_US_REGIME_OBSERVE_ONLY_ALL_10_GRAY",
-  "cloud_market_assessment": "云算力信用维持 RED (60分，去杠杆杀估值进行中)，BIZD 维持 11.68（5日 -3.71%，低于 MA20 11.9695），DXY 进一步微升至 107.057，US10Y 5.056%，COMEX 铜价自 6.423 高位小幅回吐至 6.313 美元/磅（单日仍涨 +16.21%）。本批次全新上线的美股 4 维共振门控（us_market_regime）正式出数：VIX 16.82 / VIX3M 19.12（比值 0.880，正常贴水），但等权广度 QQQE/QQQ(0.1704 < MA20 0.1721) 与 RSP/SPY(0.2952 < MA20 0.2979) 双破均线（WEAK_BROAD），叠加云信用 RED 与 QQQ 期权中性（PCR 1.096），美股整体定性为 OBSERVE_ONLY（多0 / 空2）。同时本地采集端已连续第 4 小时（12:03/13:03/14:04/15:03 SGT）出现 symbols 为空，10/10 标的继续执行 GRAY 硬拦截，0 新开仓。",
+  "overall_bias": "SYSTEM_DATA_OUTAGE_5TH_HOUR_DXY_107_16_AND_US_REGIME_OBSERVE_ONLY",
+  "cloud_market_assessment": "云算力信用维持 RED (60分，去杠杆杀估值进行中)，BIZD 维持 11.68（5日 -3.71%）。美元指数 DXY 进一步冲高至 107.164（单日 +0.153% / 5日 +0.746%），受鹰派美联储预期与古巴/中东避险需求推动逼近年内高点；US10Y 维持 5.056%，COMEX 铜价自高位缓步回落至 6.272 美元/磅（单日仍涨 +15.45%）。美股 4 维共振门控（us_market_regime）维持 OBSERVE_ONLY（多0 / 空2，VIX比 0.880，等权广度双破 MA20，云信用 RED）。同时本地采集端已连续第 5 小时（12:03–16:03 SGT）出现 symbols 为空，10/10 标的继续执行 GRAY 硬拦截，0 新开仓。",
   "news_sector_summary": {
     "bullish_sectors": [
-      "AI 芯片先进封装基板扩产（一手核查 KED Global 证实：英伟达拟向三星电机世宗与釜山工厂投资约 9 万亿韩元/68 亿美元扩建 AI 芯片基板产能，预计 2027 年 1 月签约，强化 NVDA 长期供应链壁垒）",
-      "人形机器人商业化加速（一手核查 Moomoo 证实：OpenAI 投资的 1X 正式交付首批家用人形机器人 NEO，引爆 A 股机器人板块走强，五洲新春涨超 8%、拓普集团与绿的谐波涨超 6%）",
-      "生物医药专利落地（一手核查 Fierce Pharma / Nasdaq 证实：美国联邦巡回上诉法院裁定 Moderna 适用第 1498(a) 条款免除 13 亿美元 Arbutus/Genevant 赔付，股价跳涨约 7%）",
-      "光模块 1.6T 供给偏紧（上游 3nm DSP 预计 Q4 至 1Q27 涨价约 20%、InP 衬底年涨约 50%，叠加鑫巨宏北交所上市，支撑光通信景气度）"
+      "AI 存储与半导体设备扩产（一手核查 MLQ.ai / TradingView 证实：SK 海力士披露向 ASML 采购 69.4 亿美元 DUV 光刻机，覆盖 2027–2028 年龙仁新厂 HBM 与 1c DRAM 扩产，叠加 3 月 EUV 订单全年对 ASML 承诺总额达 21.26 万亿韩元）",
+      "加密风险偏好年末局部修复（一手核查 Investing.com 证实：受开发者量子安全共识消息催化，BTC 亚盘一度反弹 5.8% 突破 $51,600，但全年仍累跌约 42%）",
+      "人形机器人与光通信硬科技（A 股机器人零部件集体走强、中国人形机器人走进欧洲车厂探访；1.6T 光模块上游偏紧与鑫巨宏北交所上市支撑板块热度）"
     ],
     "bearish_sectors": [
-      "本地采集端连续 4 小时断流 + 美股 4 维门控 OBSERVE_ONLY（15:03 SGT 批次 symbols 仍为空，10/10 标的 GRAY 封锁；美股等权广度双破 MA20，多0/空2）",
-      "高利率 + 强美元 + 云信用 RED(60分)（US10Y 5.056%、DXY 升至 107.057，叠加美联储纪要偏鹰与伊美地缘推升油价，继续压制科技估值与黄金）",
-      "本地快讯代码误配风险（提示：本地摘要将 002164 涨停误标为中际旭创，实为宁波东力，中际旭创代码为 300308，研判已剔除该噪声）"
+      "本地采集端连续 5 小时断流 + 美股 4 维门控 OBSERVE_ONLY（16:03 SGT 批次 symbols 仍为空，10/10 标的 GRAY 封锁；美股等权广度双破 MA20，多0/空2）",
+      "强美元（DXY 107.164）+ 高美债（US10Y 5.056%）+ 云信用 RED(60分)（Saxo Bank 指出古巴与中东局势叠加鹰派美联储持续推升美元避险买盘，压制黄金与高估值科技）",
+      "本地快讯代码误配未清除（提示：本批次摘要仍含将 002164 涨停误标为中际旭创的噪声，实为宁波东力，研判已剔除）"
     ],
-    "takeaway": "15:03 SGT 批次新增美股 4 维共振模块（OBSERVE_ONLY，多0/空2，等权广度双破 MA20）且 sector_pulse 恢复，但 10 个标的实时行情（symbols）已连续第 4 小时断流（DATA_DEGRADED）。尽管英伟达 68 亿美元投资三星电机基板、OpenAI 系 1X 交付首批人形机器人 NEO 与 Moderna 胜诉构成行业亮点，在采集断流与云信用 RED(60分) 双重锁死下，维持 100% 禁开新仓。"
+    "takeaway": "16:03 SGT 批次采集端进入连续第 5 小时断流（symbols 为空），同时美元指数加速抬升至 107.164，美股 4 维门控维持 OBSERVE_ONLY（多0/空2）与云信用 RED(60分)。尽管 SK 海力士 69.4 亿美元 ASML DUV 订单印证 AI 存储扩产周期、BTC 反弹突破 $51,000，在断流与宏观逆风下继续维持 100% 禁开新仓。"
   },
   "prev_day_review": {
-    "summary": "新上线的 us_market_regime 4 维共振门控（多0/空2，等权广度双破 MA20，OBSERVE_ONLY）从独立维度印证了此前连续空仓观望的正确性。",
-    "improvements": "1. 本地采集端 symbols 已连续 4 小时（12:03/13:03/14:04/15:03 SGT）为空，而 us_market_regime 与 sector_pulse 均已正常输出，说明仅交易所永续合约行情抓取模块异常，请重点检查该子模块的 API/代理/超时日志；2. 修正了本地快讯将 002164（宁波东力）误标为中际旭创（300308）的实体映射误差。"
+    "summary": "DXY 进一步升破 107.16 叠加采集端第 5 小时断流，继续验证维持 10/10 GRAY 禁开新仓的纪律价值。",
+    "improvements": "1. 本地采集端 symbols 已连续 5 小时（12:03–16:03 SGT）为空，而 us_market_regime、macro 与 sector_pulse 均正常更新，请立即检查合约行情抓取子模块的交易所接口连接/代理状态；2. 建议在本地新闻管道中修复股票代码实体映射（002164 为宁波东力，中际旭创为 300308）。"
   },
   "divergence_analysis": [
     {
+      "symbol": "XAUUSDT",
+      "signal": "采集断流 GRAY；DXY 升破 107.164 + US10Y 5.056% 持续施压无息资产，尽管中东/古巴地缘升温",
+      "interpretation": "强美元与地缘避险剧烈拉扯且断流，强制 BLOCK_NEW_ENTRIES。"
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "signal": "采集断流 GRAY；SK 海力士 69.4 亿美元采购 ASML DUV 确认 HBM/DRAM 扩产周期，但云信用 RED(60分) + 美股广度偏弱",
+      "interpretation": "产业链景气度获验证但系统断流与信用红灯双重锁死，禁开新仓。"
+    },
+    {
       "symbol": "NVDAUSDT",
-      "signal": "采集断流 GRAY；KED Global 证实英伟达拟 68 亿美元投资三星电机扩产基板，但云信用 RED(60分) + 美股等权广度双破 MA20",
-      "interpretation": "产业链长期强利好与短期信用/广度逆风及断流冲突，强制 BLOCK_NEW_ENTRIES。"
+      "signal": "采集断流 GRAY；Bloomberg 关注 CoreWeave 2027 波动风险，与英伟达 68 亿美元基板扩产形成多空对冲",
+      "interpretation": "新云信用链承压（RED 60分）且采集断流，维持观望。"
     },
     {
       "symbol": "TEMUSDT",
-      "signal": "采集断流 GRAY；Fierce Pharma 证实同行 Moderna 胜诉免赔 13 亿美元大涨 7%，生物医药情绪偏暖",
-      "interpretation": "对存量空单构成板块情绪逆风，继续严格依赖交易所端 65.60 硬止损并择机节前离场。"
-    },
-    {
-      "symbol": "UNITREEUSDT",
-      "signal": "采集断流 GRAY；OpenAI 投资的 1X 交付首批家用人形机器人 NEO，A 股机器人零部件集体大涨",
-      "interpretation": "情绪催化强劲但断流无法核验实时盘口与双均线压制，严禁盲追。"
-    },
-    {
-      "symbol": "ZHONGJIUSDT",
-      "signal": "采集断流 GRAY；1.6T 光模块上游 DSP/InP 偏紧支撑涨价逻辑，剔除 002164（宁波东力）误标噪声",
-      "interpretation": "断流期间严禁加仓，存量多单继续守紧交易所端 53.20 硬止损。"
+      "signal": "采集断流 GRAY；同行 Moderna 胜诉与肿瘤疫苗进展持续提振生物医药板块情绪",
+      "interpretation": "存量空单守紧交易所端 65.60 硬止损，择机节前离场。"
     }
   ],
   "manual_position_reviews": [
@@ -56,7 +55,7 @@
       "unrealized_pnl_pct": null,
       "action": "DATA_OUTAGE_KEEP_EXCHANGE_HARD_STOP_OR_EXIT_ON_BOUNCE",
       "stop_loss": 53.2,
-      "rationale": "15:03 SGT 采集端连续第 4 小时断流（注意：快讯中 002164 涨停实为宁波东力而非中际旭创 300308）。若手动多单仍在，请直接在交易所客户端盯紧 53.20 硬止损，反抽 54.60–55.00 区间优先减仓/离场，严禁补仓。"
+      "rationale": "16:03 SGT 采集端连续第 5 小时断流（请忽略快讯中将 002164 宁波东力误标为中际旭创的噪声）。若手动多单仍在，请守紧交易所端 53.20 硬止损，反抽 54.60–55.00 区间优先减仓/离场，严禁补仓。"
     },
     {
       "position_id": "focus_temusdt_short",
@@ -67,14 +66,14 @@
       "unrealized_pnl_pct": null,
       "action": "DATA_OUTAGE_KEEP_EXCHANGE_HARD_STOP_OR_EXIT_PRE_HOLIDAY",
       "stop_loss": 65.6,
-      "rationale": "15:03 SGT 采集端连续第 4 小时断流，且同行 Moderna 专利胜诉大涨 7% 提振生物医药情绪。若空单仍存，请确认交易所端 65.60 硬止损生效，并在 64.80–65.10 附近择机平保/落袋离场，避免假期跳空。"
+      "rationale": "16:03 SGT 采集端连续第 5 小时断流，且同行 Moderna 利好持续发酵。若空单仍存，请确认交易所端 65.60 硬止损生效，并在 64.80–65.10 附近择机平保离场过节。"
     }
   ],
   "risk_constraints": {
     "max_concurrent_positions": 0,
     "global_risk_budget_usdt": 0.0,
     "ai_chain_max_leverage": 1.0,
-    "event_lockout": "EXCHANGE_FEED_OUTAGE_4TH_HOUR_ALL_10_GRAY_AND_US_REGIME_OBSERVE_ONLY",
+    "event_lockout": "EXCHANGE_FEED_OUTAGE_5TH_HOUR_DXY_107_16_AND_US_REGIME_OBSERVE_ONLY",
     "platform_blocked_symbols": [
       "CXMTUSDT"
     ],
@@ -113,13 +112,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；KED Global 证实英伟达拟 68 亿美元投资三星电机基板扩产；云信用 RED(60分) + 美股 4 维 OBSERVE_ONLY",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；Bloomberg 关注 CoreWeave 2027 波动风险 + 云信用 RED(60分) + 美股 4 维 OBSERVE_ONLY",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "长期供应链强利好，待采集恢复且信用/广度转暖后再评估。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "待采集恢复且云信用/美股广度转暖后再评估。"
     },
-    "ANTUSDT": {
+    "SNDKUSDT": {
       "rank": 2,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -140,13 +139,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；特斯拉与 Anthropic 争议解决并合作；云信用 RED(60分) + 美股广度偏弱",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；SK 海力士 69.4 亿美元采购 ASML DUV 印证存储扩产，但云信用 RED(60分)",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "待采集恢复后重新评估回踩机会。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "双重封锁，待采集恢复后评估。"
     },
-    "UNITREEUSDT": {
+    "ANTUSDT": {
       "rank": 3,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -167,13 +166,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；OpenAI 系 1X 交付首批人形机器人 NEO，A 股机器人零部件集体走强",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；云信用 RED(60分) + 美股广度偏弱 + DXY 升破 107.16",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "板块情绪偏强但断流无法核验盘口与 1D 双均线压制，禁追。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "待采集恢复后重新评估回踩机会。"
     },
-    "SPCXUSDT": {
+    "UNITREEUSDT": {
       "rank": 4,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -194,13 +193,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；美股 4 维门控 OBSERVE_ONLY（多0/空2）",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；A 股机器人零部件走强、中国人形机器人走进欧洲车厂探访",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "待采集恢复与节后观察方向。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "断流无法核验实时盘口与 1D 双均线压制，禁追。"
     },
-    "TEMUSDT": {
+    "SPCXUSDT": {
       "rank": 5,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -221,13 +220,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；Fierce Pharma 证实同行 Moderna 胜诉免赔 13 亿美元大涨 7%",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；美股 4 维门控 OBSERVE_ONLY（多0/空2）",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "存量空单守紧交易所端 65.60 硬止损，择机节前离场。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "待采集恢复与节后观察方向。"
     },
-    "GOOGLUSDT": {
+    "TEMUSDT": {
       "rank": 6,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -248,13 +247,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；期权 vol_pcr 1.246 偏空防护 + 美股等权广度双破 MA20 + 云信用 RED(60分)",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；同行 Moderna 胜诉与肿瘤疫苗进展持续发酵",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "待采集恢复及节后观察方向。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "存量空单守紧交易所端 65.60 硬止损，择机节前离场。"
     },
-    "XAUUSDT": {
+    "GOOGLUSDT": {
       "rank": 7,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -275,13 +274,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；DXY 升至 107.057 + US10Y 5.056% 压制，COMEX 铜回吐至 6.313（+16.21%）",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；期权 vol_pcr 1.246 偏空防护 + 美股等权广度双破 MA20 + 云信用 RED(60分)",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "地缘避险与强美元/高利率博弈剧烈，断流期严禁触碰。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "待采集恢复及节后观察方向。"
     },
-    "ZHONGJIUSDT": {
+    "XAUUSDT": {
       "rank": 8,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -302,13 +301,13 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；1.6T 光模块上游 DSP/InP 偏紧、鑫巨宏上市；已剔除 002164（宁波东力）误标噪声",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；DXY 冲高至 107.164 + US10Y 5.056% 压制无息资产，COMEX 铜缓回至 6.272",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "存量多单守紧交易所端 53.20 硬止损，逢反抽减仓离场。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "强美元与地缘避险博弈剧烈，断流期严禁触碰。"
     },
-    "SNDKUSDT": {
+    "ZHONGJIUSDT": {
       "rank": 9,
       "win_rate_tier": "BLOCKED",
       "risk_light": "GRAY",
@@ -329,11 +328,11 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "连续第 4 小时采集断流（GRAY）；云信用 RED(60分) + 美股 4 维门控 OBSERVE_ONLY",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "连续第 5 小时采集断流（GRAY）；1.6T 光模块上游偏紧；已剔除 002164（宁波东力）误标噪声",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
-      "second_order_check": "双重封锁，严禁任何方向开仓。"
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
+      "second_order_check": "存量多单守紧交易所端 53.20 硬止损，逢反抽减仓离场。"
     },
     "CXMTUSDT": {
       "rank": 10,
@@ -356,21 +355,21 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "平台永久禁开（GRAY）+ 连续第 4 小时采集断流",
-      "volume_signal": "连续第 4 小时（12:03/13:03/14:04/15:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
+      "catalyst": "平台永久禁开（GRAY）+ 连续第 5 小时采集断流（同行 SK 海力士 69.4 亿美元 DUV 订单）",
+      "volume_signal": "连续第 5 小时（12:03/13:03/14:04/15:03/16:03 SGT）采集端 symbols 为空，无实时量价/OI/费率快照",
       "divergence_note": "数据降级隔离（GRAY），严禁在无实时报价与 ATR14 条件下盲开新仓",
-      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集进程。",
+      "rationale": "本批次 10/10 标的行情数据持续缺失，强制触发 GRAY 断流硬性拦截（BLOCK_NEW_ENTRIES）；请重启/排查本地合约采集子模块。",
       "second_order_check": "永久不可交易标的。"
     }
   },
   "risk_officer_audit": {
     "status": "APPROVED",
-    "audited_at_utc": "2026-12-31T07:13:00+00:00",
+    "audited_at_utc": "2026-12-31T08:17:00+00:00",
     "auditor": "quant-risk-officer",
     "executable_count": 0,
     "red_team_required": false,
     "veto_count": 0,
     "warning_count": 0,
-    "summary": "硬门禁全量通过：trace_id/asof/data_sha256 严格一致；15:03 SGT 批次连续第 4 小时行情采集断流（symbols 为空），叠加新上线美股 4 维共振门控 OBSERVE_ONLY（多0/空2、等权广度双破 MA20）及云信用 RED(60分)，10/10 标的严格执行 GRAY 零绕过封锁（杠杆=0、预算=0、BLOCK_NEW_ENTRIES），维持 0 新开仓。"
+    "summary": "硬门禁全量通过：trace_id/asof/data_sha256 严格一致；16:03 SGT 批次连续第 5 小时行情采集断流（symbols 为空），叠加 DXY 升破 107.164、美股 4 维共振门控 OBSERVE_ONLY（多0/空2）与云信用 RED(60分)，10/10 标的严格执行 GRAY 零绕过封锁（杠杆=0、预算=0、BLOCK_NEW_ENTRIES），维持 0 新开仓。"
   }
 }
