@@ -1,13 +1,13 @@
 {
-  "trace_id": "t20261231090200-932a990788",
-  "issued_at_utc": "2026-12-31T09:58:00+00:00",
-  "asof_collected_at_sgt": "2026-12-31 17:03:57 SGT",
-  "data_sha256": "acc73a4e163d2522",
-  "overall_bias": "全线防守观望（0可执行新单）：本地采集部分恢复（ANTUSDT恢复黄灯、SNDKUSDT灰灯，其余8标仍DATA_DEGRADED断流）；宏观突发伊朗打击传闻推升布油破88美元、实时美债10Y冲破5.1%，叠加工业铜15%进口关税落地、VIX升至17.8与云信用RED(60分)，美股4维门控维持OBSERVE_ONLY(多0/空2)，唯一黄灯标的ANTUSDT缺失1D/4H结构且处4周高位(0.90分位)，严禁勉强开仓。",
-  "cloud_market_assessment": "云算力信用维持RED警戒（得分60）：BIZD 5日放量下跌3.71%（量比1.69x），HYG(76.08)、LQD(102.67)、IEF(90.54)全线位于MA20下方，叠加实时10Y美债收益率因伊朗油价冲击突破5.1%与DXY 107.125高位，债市贴现率与去杠杆压力再度升级。AI算力链硬门禁维持最高1.0x杠杆且预算减半，未见信用企稳前严禁追多高估值云与硬件标的。",
+  "trace_id": "t20261231100200-c39fab1622",
+  "issued_at_utc": "2026-12-31T10:56:10+00:00",
+  "asof_collected_at_sgt": "2026-12-31 18:03:47 SGT",
+  "data_sha256": "9fb8c78be3131970",
+  "overall_bias": "全线防守观望（0可执行新单）：本批次9/10标的恢复报价，但8只因1H费率缺失或断流处于GRAY隔离、SNDKUSDT降级为RED拦截；宏观面美债10Y盘中破5.1%、布油受伊朗打击风险维持高位、铜15%进口关税落地、云信用维持RED(60分)且美股4维门控为OBSERVE_ONLY(多0/空2)。唯一黄灯标的XAUUSDT虽允许空头赛道，但日线放量+1.23%反抽且4H MACD多头扩张叠加地缘避险缺口风险，主动降级为WAIT观望。",
+  "cloud_market_assessment": "云算力信用维持RED警戒（得分60）：HYG(76.08)、LQD(102.67)、BIZD(11.68，5日放量跌3.71%/量比1.69x)、IEF(90.54)全线位于MA20下方，叠加实时10Y美债收益率突破5.1%与DXY 106.918高位，高估值AI算力与硬件链持续承压。系统硬门禁维持AI硬件链最高1.0x杠杆且预算减半，未见信用企稳前严禁追多。",
   "news_sector_summary": {
-    "macro_and_geopolitics": "1) 白宫正式宣布自2027年1月1日起对精炼铜进口征收15%关税（2028年升至30%），直接引爆COMEX铜飙涨12.77%至6.126美元/磅，属关税套利错配而非纯粹需求拉动；2) 据NYT与CNBC报道，特朗普正评估对伊朗实施新一轮重大军事打击，布伦特原油跳涨超4%至88美元附近，实时10Y美债收益率冲破5.1%（高于数据包昨日收盘5.056%），VIX从16.82升至17.80（VIX/VIX3M=0.931），假日清淡交投下通胀与地缘避险双重抽血；3) 比特币因核心开发者抗量子方案合流（Waystone让步并发布3份BIP草案含SHRINCS）叠加GENIUS稳定币规则落地，反弹近7%重返51,000美元上方。",
-    "sector_and_symbols": "1) AI安全分化：谷歌已向SEC证实12月24-25日Gemini 4 Hydrogen/Carbon代码遭窃，而路透报道Anthropic成功拦截同期黑客攻击且无模型/代码外泄，ANTUSDT基本面相对抗跌但受云信用RED压制；2) SpaceX：TD Cowen在星舰16号双回收后重申买入与224美元目标价，但做空机构Jim Chanos质疑其1.75万亿美元估值；3) 光模块与存储：鑫巨宏登陆北交所、光模块现货急单涨价及1.6T物料紧缺支撑ZHONGJIUSDT产业逻辑；长鑫存储移出清单利好已充分计价（且CXMTUSDT平台禁开）。"
+    "macro_and_geopolitics": "1) 特朗普对精炼铜15%进口关税（2027年1月生效、2028年升至30%）持续主导COMEX铜高位(6.1245，+12.74%)；2) 伊朗军事打击风险推升油价与通胀预期，假日清淡流动性下美债10Y盘中冲破5.1%、美股期货与债市承压，VIX维持17.64（VIX/VIX3M=0.923），DXY小幅回落至106.918；3) 比特币因抗量子方案合流维持反弹，但未扭转美股整体OBSERVE_ONLY(多0/空2)格局。",
+    "sector_and_symbols": "1) 光模块回购验证：中际旭创(03308.HK/300308.SZ)12月31日披露当日斥资约3.00亿元回购82.29万股A股（12月累计16次回购共9.62亿元），基本面托底但合约盘面仍放量下探53.20；2) 芯片内部分化：近20个交易日博通(AVGO)逆势大涨15.2%而英伟达(NVDA)跌12.8%、SOXX跌4.9%，定制XPU分流叙事压制NVDAUSDT；3) 存储资本开支：SK海力士宣布斥资9.31万亿韩元（约70亿美元）向ASML采购DUV光刻机（至2028年底交付），印证AI内存需求，但2027年1月1日美对华芯片设备出口管制新规生效在即；4) 医药与期权结构：TEMUSDT新触发CALL_WALL_OVERHEAD_PINNING（CallWall 60.0/MaxPain 61.0均低于现价64.91），提示卖Call压顶与向下磁吸。"
   },
   "manual_position_reviews": [
     {
@@ -16,9 +16,9 @@
       "side": "LONG",
       "entry_price": 55.97,
       "current_stop_loss": 54.8,
-      "recommended_stop_loss": 53.2,
-      "action": "HOLD_WITH_STOP_ADJUSTMENT",
-      "comment": "本批次ZHONGJIUSDT实时行情仍断流(GRAY)，但光模块物料紧缺涨价与鑫巨宏北交所上市支撑基本面。维持原有风控建议：现有止损54.80距入场55.97过近，易在跨年清淡波动中被扫，建议将结构硬止损放宽至53.20（前低53.18下方留缓冲）以保护持仓，不加仓，若放量反弹至58.50附近分批止盈。"
+      "recommended_stop_loss": 52.8,
+      "action": "STOP_OUT_OR_REDUCE",
+      "comment": "高危预警：ZHONGJIUSDT恢复报价后已跌至53.20（4H收53.01、盘中最低探至52.83，1H下跌、4H MACD空头扩张且处1D MA20 61.91/MA60 68.27双下方），既定止损54.80与此前建议的53.20防线均已触及/击穿。虽公司今日实施约3亿元A股回购且1D触发放量吸收信号，但在云信用RED与跨年清淡流动性下严禁逆势补仓或死扛：若尚未触发54.80离场，建议趁反抽53.80-54.50先减仓至少一半，剩余仓位以52.80（今日盘中低点下方）作为最后硬止损，跌破无条件清仓。"
     },
     {
       "id": "focus_temusdt_short",
@@ -26,9 +26,9 @@
       "side": "SHORT",
       "entry_price": 64.8,
       "current_stop_loss": 65.9,
-      "recommended_stop_loss": 65.6,
-      "action": "HOLD_TIGHT_DEFENSE",
-      "comment": "本批次TEMUSDT行情仍断流(GRAY)，期权维持偏多看涨(vol_pcr=0.533, call_ratio=61.6%，CallWall/PutWall均在60.0下方，MaxPain=61.0)，且医药同行Moderna癌症疫苗临床及专利上诉胜诉持续偏暖。空单逆势风险偏高，建议止损下移收紧至65.60严控上行风险，若回踩62.0-63.0区间优先减仓落袋，绝不扛单。"
+      "recommended_stop_loss": 65.9,
+      "action": "HOLD_WITH_STOP_PROTECTION",
+      "comment": "本批次TEMUSDT恢复报价64.91（1H DOWN，4H位于MA20 65.29/MA60 66.77双下方，1D现59.8%长上影），且期权新触发CALL_WALL_OVERHEAD_PINNING警报（CallWall 60.0与MaxPain 61.0均低于现价，61.6%高Call占比实为卖Call压顶与向下磁吸，逻辑由偏多反转为利空）。因现价贴近1D MA60支撑(64.82，距0.14%)且4H空头动能衰减，建议保留现有65.90止损（高于4H MA20且满足1.5x ATR14+0.2%缓冲），继续持有观察64.82是否有效跌破，下看61.50-63.00区间分批止盈。"
     }
   ],
   "risk_constraints": {
@@ -43,10 +43,10 @@
     ],
     "risk_officer_signoff": "APPROVED",
     "executable_signal_count": 0,
-    "notes": "9/10标的处于DATA_DEGRADED/GRAY硬拦截；唯一黄灯标的ANTUSDT因缺失1D/4H结构、处于4周0.90高位且受美股OBSERVE_ONLY(0/2)与云信用RED(1.0x上限)叠加伊朗油价/美债破5.1%冲击，主动降级为WAIT观望。"
+    "notes": "8/10标的处于GRAY隔离（ANTUSDT断流，其余7只缺1H费率），SNDKUSDT处于RED拦截；唯一黄灯XAUUSDT受1D双均线下方禁多、日内放量+1.23%反抽与4H多头扩张及伊朗地缘跳空风险制约，主动降级为WAIT观望。"
   },
   "symbols": {
-    "ANTUSDT": {
+    "XAUUSDT": {
       "risk_light": "YELLOW",
       "action": "WAIT",
       "max_leverage": 0.0,
@@ -56,14 +56,14 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.5256,
-      "min_sl_buffer": 2.596,
+      "atr14": 14.6437,
+      "min_sl_buffer": 29.11,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "本批次恢复实时报价153.78（1H横盘SIDE，ATR14=1.526，OI+0.19%，费率-0.0138%），独立风控评级由GRAY转YELLOW（云信用RED锁死1.0x上限、有效预算12.5 USDT）。虽Anthropic成功拦截黑客攻击相对谷歌更具韧性，但数据包完全缺失1D与4H均线结构及量价画像，周线降级处于4周箱体90%高位(RANGE_TOP)，且美股4维门控为OBSERVE_ONLY(多0/空2)、实时美债10Y破5.1%。严格遵循缺结构不开仓原则，维持WAIT观望，待1D/4H数据恢复且回踩确认支撑再评估。"
+      "rationale": "本批次由GRAY恢复为YELLOW（现价3572.42，1H横盘SIDE，ATR14=14.644，OI+0.244%，费率+0.00225%，允许最高2.0x/预算50 USDT）。但1D处于MA20(3652.78)与MA60(3752.49)双下方触发严格禁多红线；空头方向上，今日盘中放量1.63x反抽+1.23%且触发日线放量吸收与盘中抗跌，4H MACD多头扩张(现价3570.06逼近4H MA20 3575.41)，叠加美伊军事打击传闻与跨年清淡流动性随时存在向上跳空风险，盈亏比不佳，主动降级为WAIT观望。"
     },
     "SNDKUSDT": {
-      "risk_light": "GRAY",
+      "risk_light": "RED",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
@@ -72,75 +72,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.7086,
-      "min_sl_buffer": 1.233,
+      "atr14": 0.7283,
+      "min_sl_buffer": 1.264,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "实时现价85.13（1H下跌DOWN，4H位于MA20 86.50与MA60 87.32双下方且MACD空头扩张、缩量0.35x），但1h资金费率缺失触发DATA_DEGRADED灰灯隔离，同时1W/1D结构缺失、SNDK期权PCR=0.558<0.60触发极端看涨拥挤禁追多硬门禁，叠加云信用RED，严禁新开仓。"
-    },
-    "SPCXUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
-      "actual_sl_buffer": null,
-      "sl_buffer_pass": true,
-      "rationale": "实时行情与1W/1D/4H/1H快照缺失（DATA_DEGRADED灰灯零绕过）。消息面多空交织：TD Cowen维持买入及224美元目标价，但做空机构质疑1.75万亿美元估值且美股整体处于OBSERVE_ONLY，严禁开仓。"
-    },
-    "TEMUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
-      "actual_sl_buffer": null,
-      "sl_buffer_pass": true,
-      "rationale": "实时行情快照缺失（DATA_DEGRADED灰灯禁开新仓）。期权vol_pcr=0.533偏多且医药同行Moderna利好频繁，仅按手动持仓复核管理现有64.80空单（建议止损收紧至65.60）。"
-    },
-    "NVDAUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
-      "actual_sl_buffer": null,
-      "sl_buffer_pass": true,
-      "rationale": "实时行情快照缺失（DATA_DEGRADED灰灯禁开新仓）。云信用RED(60分)对AI硬件链形成硬压制，叠加美债10Y破5.1%，严禁盲开。"
-    },
-    "XAUUSDT": {
-      "risk_light": "GRAY",
-      "action": "BLOCK_NEW_ENTRIES",
-      "max_leverage": 0.0,
-      "risk_budget_usdt": 0.0,
-      "entry_low": null,
-      "entry_high": null,
-      "stop_loss": null,
-      "tp1": null,
-      "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
-      "actual_sl_buffer": null,
-      "sl_buffer_pass": true,
-      "rationale": "实时行情快照缺失（DATA_DEGRADED灰灯禁开新仓）。虽伊朗地缘局势升温支撑避险预期，但DXY 107.125与实时美债10Y冲破5.1%对无息黄金形成高利率压制，期权中性均衡(vol_pcr=1.095)，等待数据恢复与右侧突破信号。"
+      "rationale": "本批次由GRAY转为RED硬拦截（现价85.64，1H下跌DOWN，ATR14=0.728，OI+0.15%，费率+0.00527%）。虽1D出现74.2%长上影倒锤子且4H位于MA20(86.50)/MA60(87.32)双下方、MACD空头扩张，但叠加云信用RED(60分)红色拦截、历史价格面值断层待核以及期权vol_pcr=0.496<0.60极端拥挤，严禁新开仓。"
     },
     "ZHONGJIUSDT": {
       "risk_light": "GRAY",
@@ -152,13 +88,13 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.519,
+      "min_sl_buffer": 0.885,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "实时行情快照缺失（DATA_DEGRADED灰灯禁开新仓）。光模块急单涨价与上游物料紧缺构成产业支撑，仅维护现有55.97多单（建议止损放宽至53.20），不新开仓。"
+      "rationale": "本批次恢复报价53.20（1H下跌DOWN，ATR14=0.519，OI-0.222%，4H收53.01且MACD空头扩张，1D位于MA20 61.91/MA60 68.27双下方），但1H资金费率缺失触发DATA_DEGRADED灰灯隔离，叠加云信用RED，严禁新开仓（存量手动多单见专项止损复核）。"
     },
-    "CXMTUSDT": {
+    "TEMUSDT": {
       "risk_light": "GRAY",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -168,11 +104,43 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.3632,
+      "min_sl_buffer": 0.675,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "平台明确不支持交易（UNTRADABLE）且实时行情断流，永久禁开新仓；移出清单利好已计价。"
+      "rationale": "本批次恢复报价64.91（1H下跌DOWN，ATR14=0.363，OI 0.0%，4H位于MA20 65.29/MA60 66.77双下方，1D贴近MA60 64.82支撑且新触发期权CALL_WALL_OVERHEAD_PINNING向下磁吸），但1H资金费率缺失触发DATA_DEGRADED灰灯隔离，严禁新开仓（存量空单继续按65.90止损保护管理）。"
+    },
+    "SPCXUSDT": {
+      "risk_light": "GRAY",
+      "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
+      "entry_low": null,
+      "entry_high": null,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
+      "atr14": 0.8247,
+      "min_sl_buffer": 1.541,
+      "actual_sl_buffer": null,
+      "sl_buffer_pass": true,
+      "rationale": "本批次恢复报价151.80（1H横盘SIDE，ATR14=0.825，OI-0.064%，1D温和放量1.38x收跌2.48%至150.80并新出现下穿MA20 151.80信号，日周方向冲突），但1H资金费率缺失触发DATA_DEGRADED灰灯隔离，严禁新开仓。"
+    },
+    "NVDAUSDT": {
+      "risk_light": "GRAY",
+      "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
+      "entry_low": null,
+      "entry_high": null,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
+      "atr14": 0.805,
+      "min_sl_buffer": 1.48,
+      "actual_sl_buffer": null,
+      "sl_buffer_pass": true,
+      "rationale": "本批次恢复报价136.22（1H下跌DOWN，ATR14=0.805，OI-0.058%，1D缩量收跌2.69%逼近MA20 135.56且远低于MA60 150.94，4H MACD空头扩张），叠加工业层面博通XPU分流压制与云信用RED，且1H资金费率缺失触发DATA_DEGRADED灰灯隔离，严禁新开仓。"
     },
     "GOOGLUSDT": {
       "risk_light": "GRAY",
@@ -184,13 +152,45 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.8511,
+      "min_sl_buffer": 1.837,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "实时行情快照缺失（DATA_DEGRADED灰灯禁开新仓）。基本面承压于Gemini 4代码失窃安全事件与FBI调查，期权偏空防护(vol_pcr=1.246)，叠加工业云信用RED，严禁抄底。"
+      "rationale": "本批次恢复报价280.20（1H下跌DOWN，ATR14=0.851，OI+0.043%，1D处于MA20 281.86/MA60 283.66双下方且期权vol_pcr=1.246偏空防护，Gemini 4代码失窃事件余波未消），叠加云信用RED与1H资金费率缺失触发DATA_DEGRADED灰灯隔离，严禁新开仓。"
+    },
+    "CXMTUSDT": {
+      "risk_light": "GRAY",
+      "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
+      "entry_low": null,
+      "entry_high": null,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
+      "atr14": 0.0366,
+      "min_sl_buffer": 0.066,
+      "actual_sl_buffer": null,
+      "sl_buffer_pass": true,
+      "rationale": "平台永久不可交易标的（现价5.431，1H横盘SIDE，OI-1.98%，1D位于MA20 5.82/MA60 5.81双下方），叠加1H资金费率缺失与云信用RED，永久禁开新仓。"
     },
     "UNITREEUSDT": {
+      "risk_light": "GRAY",
+      "action": "BLOCK_NEW_ENTRIES",
+      "max_leverage": 0.0,
+      "risk_budget_usdt": 0.0,
+      "entry_low": null,
+      "entry_high": null,
+      "stop_loss": null,
+      "tp1": null,
+      "tp2": null,
+      "atr14": 0.6895,
+      "min_sl_buffer": 1.238,
+      "actual_sl_buffer": null,
+      "sl_buffer_pass": true,
+      "rationale": "本批次恢复报价101.63（1H横盘SIDE，ATR14=0.690，OI-0.179%，1D处于MA20 107.22/MA60 104.63双下方但盘中放量1.89x触发吸收抗跌），但1H资金费率缺失触发DATA_DEGRADED灰灯隔离，严禁新开仓。"
+    },
+    "ANTUSDT": {
       "risk_light": "GRAY",
       "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
@@ -204,7 +204,7 @@
       "min_sl_buffer": null,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "实时行情快照缺失（DATA_DEGRADED灰灯禁开新仓）。虽A股人形机器人产业链催化活跃，但在数据断流及假日低流动性下严禁盲目开仓。"
+      "rationale": "本批次由YELLOW回退至GRAY（数据包缺失ANTUSDT实时与多周期数据，触发DATA_DEGRADED断流隔离），同时AI前沿快讯显示其大涨90%后遭评级下调与微软竞争升温，严禁在无报价状态下开仓。"
     }
   }
 }
