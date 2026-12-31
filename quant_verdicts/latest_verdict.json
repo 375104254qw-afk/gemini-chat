@@ -1,54 +1,54 @@
 {
-  "trace_id": "t20261231000500-929ff67ef9",
-  "issued_at_utc": "2026-12-31T00:05:57.783818+00:00",
-  "asof_collected_at_sgt": "2026-12-31 08:05:57 SGT",
-  "data_sha256": "a427b4726cde4bbe",
+  "trace_id": "t20261231020200-e5ea986cd7",
+  "issued_at_utc": "2026-12-31T02:03:31.889562+00:00",
+  "asof_collected_at_sgt": "2026-12-31 10:03:31 SGT",
+  "data_sha256": "d3a42956218987fb",
   "data_status": "DATA_DEGRADED",
-  "overall_bias": "DEFENSIVE_YEAR_END_POST_HAWKISH_FOMC",
-  "cloud_market_assessment": "云算力信用监控在 2026-12-31 早盘维持 RED (60分，去杠杆杀估值进行中)，叠加凌晨美联储 12 月 8–9 日 FOMC 纪要正式落地偏鹰（几乎所有官员支持 2027 年进一步加息，个别官员对通胀停滞时加息 50bp 持开放态度），美元指数 DXY 冲高至 106.981 逼近 107 关口，US10Y 维持 5.056% 高位。全部 10 标的虽恢复采集，但 NVDA/SNDK 双 RED、TEM/CXMT 双 GRAY（4/10 硬性封锁），且今日为 2026 年收官交易日，节前薄流动性叠加元旦休市跳空风险，全市场维持 10/10 BLOCK_NEW_ENTRIES（零新开仓），守住现金过节。",
+  "overall_bias": "DEFENSIVE_YEAR_END_DXY_107_BREAKOUT_NO_NEW_ENTRIES",
+  "cloud_market_assessment": "云算力信用维持 RED (60分，去杠杆杀估值进行中) 且底层私募信贷进一步走弱：BIZD 放量 1.62x 下探至 11.68（5日 -2.99%，显著低于 MA20 11.999），HYG(76.08) 与 LQD(102.67) 同步破位。宏观面美元指数 DXY 正式突破 107 整数关口至 107.007（逼近美日联合汇市干预警戒区），US10Y 维持 5.056%。亚洲盘虽现多只标的放量抗跌反抽（XAU/UNITREE/ZHONGJI/CXMT 触发 12 项高危变化），但均处 1D MA20/MA60 双下方（硬规禁开新多），且 ANT 冲高 157.99 后留 67.2% 长上影派发、NVDA/SNDK/TEM/CXMT 4/10 标的硬性封锁；2026 收官日薄流动性下维持 10/10 BLOCK_NEW_ENTRIES。",
   "news_sector_summary": {
     "bullish_sectors": [
-      "美元与高利率资产（FOMC 纪要确认 2027 年进一步加息路径，DXY 逼近 107 创 22 个月高位）",
-      "Anthropic 生态相对抗跌（SpaceX 蒸馏争议以 Anthropic 获得审计权且保留算力合作收尾，ANT 12-30 逆势收涨 +1.86% 留 49.4% 下影）",
-      "工业金属/铜（Copper 5.509 维持高位韧性）"
+      "美元指数突破 107（DXY 107.007，受鹰派 FOMC 纪要支撑，但需防美日联合汇市干预突发反向扫损）",
+      "人形机器人情绪修复（何小鹏证实预计 3–4 年内机器人利润超汽车主业、IRON 2027 年 1 月量产，带动 A 股概念股涨停及 UNITREE 盘中放量反弹至 101.02）",
+      "工业金属/铜（Copper 5.488 维持相对韧性）"
     ],
     "bearish_sectors": [
-      "AI 算力与半导体硬件（云信用维持 RED 60分；NVDA -2.69% 与 SNDK 74.2% 长上影倒锤子双双 RED 禁开；Neoclouds 2027 年资本开支与盈利可持续性承压）",
-      "Google / AI 安全（FT 报道 FBI 调查 Gemini 4 Hydrogen/Carbon 代码失窃案，已由 Alphabet SEC Form 8-K Item 1.05 证实，GOOGL 下穿 1D MA60）",
-      "太空商业 / SpaceX 关联（NYT 曝光 SpaceX 工程师暗中用 Claude 蒸馏训练 Grok，虽马斯克称已迅速和解并恢复访问，SPCX 仍放量 1.38x 收跌 -2.48% 下穿 1D MA20）",
-      "贵金属/黄金（强势美元与鹰派 FOMC 压制，XAU 连续收于布林下轨外，早盘下探 3520.15）"
+      "AI 算力与私募信贷（BIZD 放量 1.62x 跌至 11.68；NVDA/SNDK 维持 RED 禁开；Neoclouds 2027 盈利隐忧）",
+      "加密与网络安全（一手核查证实：NSA/ONCD/CISA 联合确认 OpenAI 与 Anthropic 未发布模型发现 DSA/旧版 DH/ECC P-256/Ed25519 数学弱点，NIST 将停批期限提前至 2027 年底，但 RSA 暂不在即时风险名单且无在野攻击）",
+      "Google / AI 安全（FBI 调查 Gemini 4 Hydrogen/Carbon 代码失窃、Alphabet 8-K 已披露，GOOGL 贴 1D MA20 弱势横盘）",
+      "贵金属/黄金（DXY 破 107 压制，1D 连续下轨外且处 MA20/MA60 双下方，亚洲盘虽反抽 3537.65 仍属空头深水区）"
     ],
-    "takeaway": "FOMC 鹰派纪要落地叠加云信用 RED(60分) 与 DXY 逼近 107，彻底浇灭年末反弹情绪。一手核查显示 SpaceX 与 Anthropic 的模型蒸馏风波实为谈判和解（Anthropic 获得审计权，双方巨额算力协议未破裂，特斯拉与部分 SpaceX 工程师权限已恢复），这解释了 ANT 逆势拉回 4H 双均线而 SPCX 破 1D MA20 的分化；但收官日薄流动性下既不追高 4W 0.90 高位的 ANT，也不在 1D 下轨外追空 XAU/UNITREE，保持零新仓过节。"
+    "takeaway": "10:03 SGT 盘面呈现典型的『年终薄流动性反抽+多空双杀』格局：DXY 正式站上 107.007 叠加日本财务省/汇官严厉口头警告，使节前汇市干预风险陡增；同时 NSA/NIST 正式点名 AI 发现 P-256/Ed25519 等加密算法弱点并提前 2027 年底弃用时间表（非传闻）。虽然亚洲盘 XAU、UNITREE、ZHONGJI 触发放量抗跌吸收，但全数位于 1D 双均线下方严禁开新多，而 ANT 冲高 157.99 回落留 67.2% 上影也验证了此前不追高的纪律，继续全员空仓观望。"
   },
   "prev_day_review": {
-    "summary": "00:03 批次在 FOMC 纪要前坚持 10/10 BLOCK_NEW_ENTRIES 并对 ZHONGJI 下达立即止损指令的决策完全正确：纪要偏鹰落地后，NVDA(-2.69%)、SPCX(-2.48%)、ZHONGJI(-3.35%，最低探 53.23)、UNITREE(-2.62%) 与 XAU(低 3520.15) 均再度下挫，SNDK 亦冲高 89.71 后暴跌收出 74.2% 倒锤子。",
-    "improvements": "1. 坚持在重大宏观事件（FOMC）及年终收官薄流动性窗口零新仓，避免隔夜跳空与假突破扫损；2. 对『生态脱钩』类二级快讯坚持一手核查（如 SpaceX/Anthropic 实际达成审计权和解而非全面断交），精准解释盘面强弱分化。"
+    "summary": "08:05 批次坚持 10/10 BLOCK_NEW_ENTRIES、拒绝追多 4W 顶部 ANT 与追空下轨外 SPCX/XAU/UNITREE 再次被盘面验证：ANT 冲高 157.99 后迅速回落留 67.2% 巨长上影，SPCX 直接反抽回 151.94（站回 1D MA20），XAU 从 3515.54 急拉至 3541.0，UNITREE 急拉 +1.90% 至 101.02。",
+    "improvements": "1. 严格遵守『1D MA20/MA60 双下方禁开新多』与『下轨外放量吸收禁追空』双向红线，不被亚洲盘薄流动性反抽诱导开仓；2. 紧盯 DXY 107 关口的美日汇市干预尾部风险，节前绝不持有高杠杆隔夜头寸。"
   },
   "divergence_analysis": [
     {
       "symbol": "ANTUSDT",
-      "signal": "逆势强分化：12-30 收 +1.86%（1.08x，下影 49.4%），4H 重上 MA20+MA60（现价 154.16）",
-      "interpretation": "Anthropic 在蒸馏风波中获审计权且核心算力合约未断，资金逆势回流；但处 4W 0.90 区间顶部且受云信用 RED 限杠 1.0x，收官日禁追高。"
-    },
-    {
-      "symbol": "SPCXUSDT",
-      "signal": "放量破位：12-30 收 -2.48%（1.38x），下穿 1D MA20(151.8) 至 150.8",
-      "interpretation": "蒸馏丑闻叠加鹰派 FOMC 压制估值；但马斯克已称和解恢复权限且临近元旦休市，150.8 距 1D MA20 仅 0.66%，收官日不追空。"
-    },
-    {
-      "symbol": "SNDKUSDT",
-      "signal": "极端诱多派发：冲高 89.71 回落收 85.58，上影 74.2% 严格倒锤子，风险灯 RED 禁开",
-      "interpretation": "1D MA20(88.16) 上方抛压极重，RED 硬性封锁，节后观察是否回测破低。"
+      "signal": "高位巨长上影派发：12-31 盘中冲高 157.99 后回落至 155.22/155.47，上影高达 67.2%，OI -0.91%",
+      "interpretation": "4W 分位 0.90 阻力区抛压集中涌现，验证 08:05 严禁追多的判断；云信用 RED 下维持观望。"
     },
     {
       "symbol": "ZHONGJIUSDT",
-      "signal": "恐慌下杀后微弱承接：12-30 探 53.23 收 54.02(-3.35%, 1.45x)，风险灯回 YELLOW 且现 ABSORPTION_SUPPORT + MACD_MOMENTUM_TURN",
-      "interpretation": "虽有短线承接信号，但 1D MA20(61.91) 与 MA60(68.27) 远在上方且云信用 RED，不可盲目抄底。"
+      "signal": "盘中冲高回落+散户抄底拥挤：12-31 冲 54.72 回落至 54.00（上影 61.7%，预估量 2.54x），OI 激增 +4.49%，费率转正 +0.018%",
+      "interpretation": "虽现放量滞跌承接，但多头杠杆迅速拥挤且上影 61.7% 显示抛压沉重，1D 双均线下禁开新多，存量多单逢反抽离场。"
+    },
+    {
+      "symbol": "UNITREEUSDT",
+      "signal": "事件驱动放量反抽：受何小鹏 3–4 年机器人利润超汽车表态及 A 股概念股涨停刺激，12-31 放量 2.93x 涨 1.90% 至 100.13/101.02，OI +3.36%",
+      "interpretation": "触发 4H 放量滞跌承接+放量滞涨派发并存，且仍处 1D MA20(107.22)/MA60(104.63) 双下方，硬规禁开新多。"
     },
     {
       "symbol": "XAUUSDT",
-      "signal": "连续下轨外超卖：早盘探 3520.15 后留 62.6% 下影收 3527.05",
-      "interpretation": "DXY 逼近 107 压制趋势，但连续下轨外+长下影极易触发空头回补反抽，双向均无安全盈亏比。"
+      "signal": "下轨外放量抗跌反抽：探低 3515.54 后放量 1.58x 拉回 3537.65（下影 43.0%，OI +1.26%）",
+      "interpretation": "DXY 破 107 背景下黄金现短线空头回补吸收，但 1D 仍处双均线下方且 4H 留 68.7% 上影，多空双向禁追。"
+    },
+    {
+      "symbol": "CXMTUSDT",
+      "signal": "空头回补急拉：OI 骤降 -6.18%，12-31 放量 3.45x 反弹 +1.90% 至 5.407",
+      "interpretation": "前期极端负费率空头集中平仓引发反抽，平台永久 GRAY 禁开，印证负费率防逼空机制有效。"
     }
   ],
   "manual_position_reviews": [
@@ -57,29 +57,29 @@
       "symbol": "ZHONGJIUSDT",
       "side": "LONG",
       "entry_price": 55.97,
-      "current_price": 54.02,
-      "unrealized_pnl_pct": -3.48,
+      "current_price": 54.0,
+      "unrealized_pnl_pct": -3.52,
       "action": "STAY_FLAT_AFTER_STOP_OR_EXIT_ON_BOUNCE",
       "stop_loss": 53.2,
-      "rationale": "12-30 日内最低已下探 53.23，深幅击穿前设 53.85 硬止损。若已按前批指令止损离场，务必保持空仓——尽管风险灯回 YELLOW 并出现 ABSORPTION_SUPPORT，但云信用仍处 RED(60分) 且 1D MA20(61.91) 压制遥远，严禁在收官日急于回补。若手动仓位仍未平仓，建议借早盘承接反抽至 54.80–55.20 一线减仓/清仓过节，最后防线死守 53.20（前低 53.23 下方）。"
+      "rationale": "12-30 低点 53.23 及今日低点 53.78 均已击穿原 53.85 硬止损；今日盘中虽一度冲高 54.72，但迅速回落至 54.00 并留出 61.7% 长上影，同时 OI 激增 +4.49%、费率跳升至 +0.018% 显示抄底杠杆偏挤。若已止损请继续空仓严禁回补；若手动仓位仍在，务必借任何反抽至 54.60–55.00 一线平仓离场过节，底线死守 53.20。"
     },
     {
       "position_id": "focus_temusdt_short",
       "symbol": "TEMUSDT",
       "side": "SHORT",
       "entry_price": 64.8,
-      "current_price": 64.89,
-      "unrealized_pnl_pct": -0.14,
+      "current_price": 64.86,
+      "unrealized_pnl_pct": -0.09,
       "action": "STAY_FLAT_OR_CLOSE_AT_BREAKEVEN_GRAY_BLOCK",
       "stop_loss": 65.5,
-      "rationale": "TEMUSDT 现价已回落至 64.89（贴近开仓价 64.80 与 1D MA60 支撑 64.82），且系统风险灯已转为 GRAY 禁开。若此前冲高 67.11 时已止损出局，保持空仓严禁重新开空；若手动空单仍存，当前几乎平本且标的已转 GRAY、贴脸 1D MA60 支撑，建议即刻在 64.80–64.95 平仓离场落袋安全过节，硬止损收紧至 65.50。"
+      "rationale": "现价 64.86 与开仓成本 64.80 几乎持平，且因 1h OI 缺失维持 GRAY 禁开，并紧贴 1D MA60 支撑 64.82（距 0.06%）。若已止损保持空仓；若空单仍存，建议即刻在 64.80–64.90 平本离场过节，硬止损 65.50。"
     }
   ],
   "risk_constraints": {
     "max_concurrent_positions": 0,
     "global_risk_budget_usdt": 0.0,
     "ai_chain_max_leverage": 1.0,
-    "event_lockout": "YEAR_END_THIN_LIQUIDITY_AND_CLOUD_CREDIT_RED_60_POST_FOMC",
+    "event_lockout": "YEAR_END_THIN_LIQUIDITY_DXY_107_FX_INTERVENTION_RISK_AND_CLOUD_CREDIT_RED_60",
     "platform_blocked_symbols": [
       "CXMTUSDT"
     ],
@@ -97,7 +97,7 @@
       "risk_light": "YELLOW",
       "action": "BLOCK_NEW_ENTRIES",
       "direction": "NEUTRAL",
-      "confidence": 0.4,
+      "confidence": 0.35,
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -108,15 +108,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 2.001261,
+      "min_sl_buffer": 3.312831,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "Anthropic 在 SpaceX 蒸馏风波中获审计权且巨额算力协议未破裂，12-30 逆势收涨 +1.86%",
-      "volume_signal": "12-30 量比 1.08x，下影 49.4%，4H 重上 MA20+MA60",
-      "divergence_note": "全场最强逆势品种，但处 4W 分位 0.90 区间顶部且远离 1D MA20(143.9) 逾 7%",
-      "rationale": "云信用维持 RED(60分) 锁死 AI 链 1.0x 杠杆，收官日严禁在 4W 0.90 高位追多；列为节后第一观察标的，回踩 146–148 企稳再评估。",
-      "second_order_check": "若节后云信用退出 RED 且 DXY 见顶回落，ANT 具备板块领涨弹性。"
+      "catalyst": "云信用 RED(60分) 锁死 1.0x；盘中冲高 157.99 遇阻回落至 155.47",
+      "volume_signal": "12-31 盘中预估量 1.03x，上影高达 67.2%，OI -0.91%",
+      "divergence_note": "4W 0.90 区间顶部出现明显获利了结长上影，多头追高性价比极差",
+      "rationale": "继续列为节后首选多头观察标的，但收官日严禁追高；等节后回踩 148–150 企稳且云信用缓和再评估。",
+      "second_order_check": "云信用 BIZD 跌至 11.68 新低，AI 巨头短线难独善其身。"
     },
     "SPCXUSDT": {
       "rank": 2,
@@ -135,15 +135,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 1.137355,
+      "min_sl_buffer": 2.009912,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "NYT 报道 SpaceX 用 Claude 蒸馏训练 Grok，虽已和解但引发估值与合规担忧；FOMC 偏鹰",
-      "volume_signal": "12-30 放量 1.38x 收跌 -2.48%，有效下穿 1D MA20(151.8) 至 150.8",
-      "divergence_note": "短期破位明确，但距 1D MA20 仅 0.66%，收官薄流动性下易现反抽洗盘",
-      "rationale": "不追收官日盘中空单；节后若反抽 151.8–153.0 受阻且放量转弱，再择机布局向 1W MA20(145.2) 的波段空单。",
-      "second_order_check": "马斯克已澄清与 Anthropic 争议解决并恢复权限，警惕情绪修复引发的短线逼空。"
+      "catalyst": "盘中反抽 +0.82% 重回 1D MA20(151.80) 附近；SpaceX/Anthropic 蒸馏风波已和解但仍有合规余波",
+      "volume_signal": "12-31 盘中量 0.96x，24h 量比 1.481x，OI +0.12%",
+      "divergence_note": "日线与周线方向冲突（1W MA20 145.2 支撑 vs 4H 宽上影压制），现价卡在 1D MA20 枢轴位",
+      "rationale": "收官日薄流动性在 1D MA20 附近双向扫损风险高；等节后看 152.5–153.5 承压或放量站稳 154 再选边。",
+      "second_order_check": "此前拒绝在 150.8 追空成功避开本轮反抽。"
     },
     "GOOGLUSDT": {
       "rank": 3,
@@ -162,15 +162,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.986983,
+      "min_sl_buffer": 2.044695,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "FT 报道 FBI 调查 Gemini 4 Hydrogen/Carbon 代码失窃（8-K 已实锤）；FOMC 偏鹰 + 云信用 RED",
-      "volume_signal": "12-30 跌破 1D MA60(283.7) 收双影，现价 282.36 紧贴 1D MA20(281.9)",
-      "divergence_note": "夹在 1D MA20(281.9) 与 MA60(283.7) 窄幅区间，距离支撑仅 0.16%",
-      "rationale": "紧贴 1D MA20 支撑位禁止门口追空，上方又有 MA60 与 8-K 泄密压制不可做多，观望等节后有效破 281 或收回 284 再定。",
-      "second_order_check": "后续关注模型权重是否外泄的官方更新及 1 月初机构重新配置方向。"
+      "catalyst": "FBI 调查 Gemini 4 Hydrogen/Carbon 代码失窃（8-K 实锤）；云信用 RED 锁死 1.0x",
+      "volume_signal": "12-31 盘中极度缩量 0.40x (-0.07%)，OI +0.17%，费率 +0.0199%",
+      "divergence_note": "紧贴 1D MA60 压力 283.7（距 0.55% 禁追多）与 1D MA20 支撑 281.86（距 0.09% 禁追空）",
+      "rationale": "夹在双均线 0.6% 极窄缝隙且交投冷清，严禁提前押注；等节后有效跌破 281 或收回 284 再决策。",
+      "second_order_check": "期权 vol_pcr 1.246 仍偏空防护，关注模型权重外泄进展。"
     },
     "XAUUSDT": {
       "rank": 4,
@@ -189,17 +189,17 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 13.133164,
+      "min_sl_buffer": 26.775047,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "FOMC 偏鹰确认 2027 年进一步加息，DXY 冲高 106.981 逼近 107 压制黄金",
-      "volume_signal": "连续收于 1D 下轨外，早盘下探 3520.15 后拉出 62.6% 下影",
-      "divergence_note": "趋势完全在 1D MA20(3653)/MA60(3752) 下方，但短线严重偏离均线且现长下影",
-      "rationale": "下轨外长下影严禁追空，双均线下严禁抄底；等待节后反抽 3560–3580 遇阻再评估顺势空单。",
-      "second_order_check": "DXY 107 整数关口存在获利了结可能，谨防黄金借美元回踩暴力反抽。"
+      "catalyst": "DXY 突破 107.007 压制，但亚洲盘触 3515.54 后放量反抽至 3537.65；警惕美日汇市干预风险",
+      "volume_signal": "12-31 盘中预估量 1.58x，下影 43.0%，触发 ABSORPTION_SUPPORT + LIVE_VOL_SURGE_HOLD，OI +1.26%",
+      "divergence_note": "1D 处于 MA20(3652.78)/MA60(3752.49) 双下方（硬规禁开新多），但下轨外放量吸收禁追空",
+      "rationale": "多空均受硬规则限制；等节后反抽 3560–3580 遇阻且 DXY 方向明朗后再评估顺势空单。",
+      "second_order_check": "若美日突发干预压低美元，黄金短线极易出现剧烈逼空拉升。"
     },
-    "ZHONGJIUSDT": {
+    "UNITREEUSDT": {
       "rank": 5,
       "win_rate_tier": "OBSERVE_ONLY",
       "risk_light": "YELLOW",
@@ -216,17 +216,17 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.532488,
+      "min_sl_buffer": 0.998992,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "12-30 放量下探 53.23 后收 54.02(-3.35%)，风险灯由 RED 回 YELLOW；云信用仍 RED(60分)",
-      "volume_signal": "12-30 量比 1.45x，触发 ABSORPTION_SUPPORT + MACD_MOMENTUM_TURN",
-      "divergence_note": "短线现承接信号但 1D MA20(61.91)/MA60(68.27) 远在上方，仍属空头深水区",
-      "rationale": "云信用 RED 下不抢左侧反弹；静待节后缩量确认 53.20 底部不破且云信用缓和后再评估。",
-      "second_order_check": "首要纪律仍是确保原有手动多单严格执行风控，不被单根下影诱多加仓。"
+      "catalyst": "何小鹏称 3–4 年内机器人利润超汽车主业、IRON 明年 1 月量产，带动 A 股板块涨停与盘中急拉",
+      "volume_signal": "12-31 盘中预估量 2.93x 涨 +1.90% 至 101.02，OI 激增 +3.36%，费率 +0.012%",
+      "divergence_note": "4H 同时触发放量滞跌承接与放量滞涨派发，且仍处 1D MA20(107.22)/MA60(104.63) 双下方禁开新多",
+      "rationale": "情绪反抽但未改日线空头结构，硬规禁开新多且放量急拉中不宜逆势摸顶空，保持观望。",
+      "second_order_check": "关注节后能否站稳 1W EMA10(101.13) 上方。"
     },
-    "UNITREEUSDT": {
+    "ZHONGJIUSDT": {
       "rank": 6,
       "win_rate_tier": "OBSERVE_ONLY",
       "risk_light": "YELLOW",
@@ -243,15 +243,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.501895,
+      "min_sl_buffer": 0.860843,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "本批恢复数据采集；受鹰派 FOMC 与风险偏好收缩拖累，12-30 收跌 -2.62%",
-      "volume_signal": "1D 破下轨后收回至 99.14，4W 分位 0.17 处于低位弱势区间",
-      "divergence_note": "处于 1W EMA5(105.7)/EMA10(101.1) 与 1D MA20(107.2)/MA60(104.6) 全面压制下方，但短线刚破下轨收回",
-      "rationale": "下方已现下轨收回不宜追空，上方多重均线压制不宜抄底，节前观望。",
-      "second_order_check": "关注节后能否重回 101.1 上方，否则反抽 101–103 遇阻偏向弱势延续。"
+      "catalyst": "云信用 RED(60分) 锁死 1.0x；盘中冲高 54.72 回落至 54.00",
+      "volume_signal": "12-31 盘中预估量 2.54x，上影 61.7%，OI 激增 +4.49%，费率 +0.018%",
+      "divergence_note": "1D MA20(61.91)/MA60(68.27) 双下方硬规禁开新多，且短线抄底杠杆拥挤+长上影承压",
+      "rationale": "严禁开新仓；仅作原有手动多单的反抽离场管理。",
+      "second_order_check": "需待 OI 回落去杠杆且云信用退出 RED 后再评估中线底部。"
     },
     "NVDAUSDT": {
       "rank": 7,
@@ -270,15 +270,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.891438,
+      "min_sl_buffer": 1.610796,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "系统风险灯维持 RED 硬性禁开；云信用 RED(60分) + Neoclouds 2027 盈利隐忧 + FOMC 偏鹰",
-      "volume_signal": "12-30 收跌 -2.69% 至 136.22，逼近 1D MA20(135.6)",
-      "divergence_note": "作为 AI 算力核心锚处于 RED 封锁，135.6 一线为关键多空分水岭",
-      "rationale": "RED 硬性禁开新仓；密切观察节后 1D MA20(135.6) 能否守住，以判断整个 AI 硬件链是否开启二次下杀。",
-      "second_order_check": "NVDA 未摆脱 RED 前，整个 AI 硬件链均保持高度防御。"
+      "catalyst": "系统风险灯维持 RED 硬性禁开；云信用 RED(60分) + BIZD 跌至 11.68",
+      "volume_signal": "12-31 盘中微涨 +0.35% 至 136.71，OI -0.98%，费率 +0.0182%",
+      "divergence_note": "4H 留 63.7% 长上影，现价紧贴 1D MA20(135.56) 支撑上方",
+      "rationale": "RED 硬性禁开新仓；节后紧盯 1D MA20(135.56) 多空分水岭。",
+      "second_order_check": "作为 AI 硬件总锚，NVDA 解除 RED 前板块全面防御。"
     },
     "SNDKUSDT": {
       "rank": 8,
@@ -297,15 +297,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.822067,
+      "min_sl_buffer": 1.40504,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "本批恢复数据采集但风险灯升至 RED 禁开（注：资讯 #4 为 TEM 误标，已剔除干扰）",
-      "volume_signal": "12-30 冲高 89.71 后暴跌收 85.58，上影 74.2% 严格倒锤子，位于 1D MA20(88.16) 下方",
-      "divergence_note": "高位长上影派发形态极强，叠加 RED 封锁",
-      "rationale": "RED 硬性禁开新仓；保留倒锤子派发结构作为节后重点空头观察样本。",
-      "second_order_check": "已过滤 BusinessDesk 关于 TEM 股份交易的错标噪音，避免基本面误判。"
+      "catalyst": "系统风险灯维持 RED 硬性禁开 + 历史价格断层警告；12-30 留 74.2% 倒锤子",
+      "volume_signal": "12-31 盘中缩量 0.41x (+0.27%)，OI +1.11%，费率偏高 +0.0281%",
+      "divergence_note": "1D 与 4H 均现严格长上影压制，叠加高正费率与 RED 封锁",
+      "rationale": "RED 硬性禁开新仓；已剔除 TEM 错标资讯干扰。",
+      "second_order_check": "节后待解除 RED 再评估倒锤子下方破位机会。"
     },
     "TEMUSDT": {
       "rank": 9,
@@ -324,15 +324,15 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.504838,
+      "min_sl_buffer": 0.886977,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "系统风险灯降级 GRAY 禁开；期权 CallWall(60.0)/MaxPain(61.0) 持续下方钉扎",
-      "volume_signal": "12-30 留 59.8% 上影回落至 64.89，紧贴 1D MA60(64.82)",
-      "divergence_note": "GRAY 封锁 + 贴脸 1D MA60 支撑双重约束",
-      "rationale": "GRAY 硬性禁开新仓；手动存量空单建议借平本机会离场，严禁隔年赌方向。",
-      "second_order_check": "节后待恢复正常评级后再评估 1D MA60(64.82) 与 MA20(63.62) 支撑得失。"
+      "catalyst": "1h OI 缺失触发 GRAY 数据降级隔离；期权 CallWall(60.0)/MaxPain(61.0) 下方钉扎",
+      "volume_signal": "12-31 盘中极缩量 0.38x (-0.15%)，下影 48.6%，贴脸 1D MA60(64.82) 仅距 0.06%",
+      "divergence_note": "GRAY 封锁 + 贴脸 MA60 支撑双重约束",
+      "rationale": "GRAY 硬性禁开新仓；存量手动空单建议平本离场过节。",
+      "second_order_check": "待节后 OI 数据恢复正常再重新评估。"
     },
     "CXMTUSDT": {
       "rank": 10,
@@ -351,25 +351,25 @@
       "tp2": null,
       "target": null,
       "rr": null,
-      "atr14": null,
-      "min_sl_buffer": null,
+      "atr14": 0.040281,
+      "min_sl_buffer": 0.071236,
       "actual_sl_buffer": null,
       "sl_buffer_pass": null,
-      "catalyst": "平台永久禁开（GRAY）；12-30 收跌 -2.01%(1.16x)，资金费率已由极端负值回升至 0%",
-      "volume_signal": "12-30 量比 1.16x，4W 分位 0.10 处于下降趋势（1D MA20 5.817 / MA60 5.81）",
-      "divergence_note": "资金费率归零缓解短线逼空风险，但平台永久禁开红线不可逾越",
-      "rationale": "平台永久禁开，严禁任何方向交易。",
-      "second_order_check": "虽有移出涉军名单与 2028 年 HBM 需求预期背景，但在平台解禁前仅作行业景气度参考。"
+      "catalyst": "平台永久禁开（GRAY）；前期极端负费率空头集中平仓引发盘中反弹 +1.90%",
+      "volume_signal": "12-31 盘中预估量 3.45x，OI 骤降 -6.18%，费率回 0%",
+      "divergence_note": "典型空头回补反抽，1D 仍处 MA20(5.817)/MA60(5.81) 双下方",
+      "rationale": "平台永久禁开，严禁任何方向开仓。",
+      "second_order_check": "仅作国产存储产业链情绪观察参考。"
     }
   },
   "risk_officer_audit": {
     "status": "APPROVED",
-    "audited_at_utc": "2026-12-31T00:09:00+00:00",
+    "audited_at_utc": "2026-12-31T02:14:00+00:00",
     "auditor": "quant-risk-officer",
     "executable_count": 0,
     "red_team_required": false,
     "veto_count": 0,
     "warning_count": 0,
-    "summary": "硬门禁全量通过：元数据与 trace_id/data_sha256 严格一致；云信用 RED(60分) 触发 AI 链 <=1.0x 限杠；RED 标的 NVDAUSDT/SNDKUSDT 及 GRAY 标的 TEMUSDT/CXMTUSDT 全部严格封锁；FOMC 偏鹰落地叠加 DXY 逼近 107 与 2026 年收官薄流动性，全市场保持 0 新开仓；手动持仓 ZHONGJI(破 53.85 探 53.23) 与 TEM(转 GRAY 贴 1D MA60) 均已给出明确离场/空仓风控指令。"
+    "summary": "硬门禁全量通过：trace_id/asof/data_sha256 严格一致；云信用 RED(60分) 且 BIZD 跌至 11.68；NVDA/SNDK(RED) 与 TEM/CXMT(GRAY) 全部封锁；XAU/UNITREE/ZHONGJI 严格执行 1D 双均线下禁新多红线；DXY 破 107 叠加美日汇市干预风险及 2026 收官日薄流动性，维持 0 新开仓。"
   }
 }
