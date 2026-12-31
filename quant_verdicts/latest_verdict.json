@@ -1,10 +1,10 @@
 {
   "trace_id": "t20261231160200-4ca4fde055",
-  "issued_at_utc": "2026-12-31T16:10:00Z",
+  "issued_at_utc": "2026-12-31T16:45:00Z",
   "asof_collected_at_sgt": "2027-01-01 00:03:51 SGT",
   "data_sha256": "17558bfd1364cb18",
   "overall_bias": "DEFENSIVE_WAIT",
-  "cloud_market_assessment": "本批次TECH全量恢复10/10（零错误），但全局状态仍处DATA_DEGRADED且云信用维持RED（55分：HYG 75.905、LQD 102.065、BIZD 11.58五日-4.22%、IEF 89.985），AI算力链硬性限杠<=1.0x。宏观端COMEX铜飙至6.093（+12.16% 1D/+12.60% 5D），美债10Y升至5.181%（+2.47% 1D/+3.04% 5D），DXY走高至107.197。美股4D门控由OBSERVE_ONLY切换为ALLOW_SHORT（多0/空3），VIX升至18.38（VIX/VIX3M=0.921），QQQ(661.28，5日-2.36%)与SPY(722.87，5日-1.58%)走弱且等权广度持续WEAK_BROAD（QQQE/QQQ=0.1707<0.1720，RSP/SPY=0.2952<0.2978）。但2026-12-31到期期权出现极度拥挤对冲：SPY有效PCR飙至1.706（成交PCR 2.223，看跌极端防恐慌反抽），QQQ有效PCR 1.202且现价仅高于1D MA20(658.97) 0.35%提示慎追单。10标的中4个硬拦截（NVDA/ZHONGJI/SNDK为RED、CXMT为GRAY），其余6个YELLOW标的均存在贴近1D MA20慎追单、日周逆势冲突、盘中逆势放量拉升或已有存量空单不宜加仓等瑕疵，叠加全局DATA_DEGRADED，全局维持防守观望、零新开仓。",
+  "cloud_market_assessment": "本批次TECH全量恢复10/10（零错误），但全局状态仍处DATA_DEGRADED且云信用维持RED（55分：HYG 75.905、LQD 102.065、BIZD 11.58五日-4.22%、IEF 89.985），AI算力链硬性限杠<=1.0x。宏观端COMEX铜飙至6.093（+12.16% 1D/+12.60% 5D），美债10Y升至5.181%（+2.47% 1D/+3.04% 5D），DXY走高至107.197。美股4D门控由OBSERVE_ONLY切换为ALLOW_SHORT（多0/空3），VIX升至18.38（VIX/VIX3M=0.921），QQQ(661.28，5日-2.36%)与SPY(722.87，5日-1.58%)走弱且等权广度持续WEAK_BROAD（QQQE/QQQ=0.1707<0.1720，RSP/SPY=0.2952<0.2978）。但2026-12-31到期期权出现极度拥挤对冲：SPY有效PCR飙至1.706（成交PCR 2.223，看跌极端防恐慌反抽），QQQ有效PCR 1.202且现价仅高于1D MA20(658.97) 0.35%提示慎追单。10标的中4个硬拦截（NVDA/ZHONGJI/SNDK为RED、CXMT为GRAY），其余6个YELLOW标的均存在贴近1D MA20慎追单、日周逆势冲突、盘中逆势放量拉升等瑕疵，叠加全局DATA_DEGRADED，全局维持防守观望、零新开仓。",
   "news_sector_summary": "1) 武汉光模块800G+出口增超100倍核实：央视财经、湖北日报及IT之家证实系武汉龙头（如华工正源Q1海外销售额同比增13974%的低基数高增+整机柜化采购趋势），2026年前三季度集成电路与电脑零附件出口高增；但此前TrendForce证实2026Q4三英寸InP磷化铟基板涨至1600美元/片（3.56倍），CSP长约短期难提价仍挤压模组代工毛利，属行业景气佐证而非ZHONGJIUSDT即时反转催化；2) 云深处科技IPO核实：中国经营报、爱施德公告及财联社证实云深处科技科创板IPO已获受理，且12月30日与自变量机器人签署工业巡检合作协议，对具身智能板块构成情绪催化，但不改UNITREEUSDT日线双均线下硬规禁多；3) 存续利空未消：SpaceX与Anthropic蒸馏争议及1205亿美元算力合作解约风险继续发酵，ANTUSDT日内跌幅扩大至-6.27%下探145.18。",
   "manual_position_reviews": [
     {
@@ -16,16 +16,6 @@
       "recommendation": "STOP_OUT_NOW",
       "suggested_stop_loss": 52.8,
       "rationale": "ZHONGJIUSDT现价52.15（日内-3.54%、盘中低见51.66、量比1.29x），浮亏-6.83%且维持RED硬拦截（日线偏离MA20达-15.8%）。武汉光模块出口高增系区域龙头低基数效应，不改变上游磷化铟涨价挤压短期毛利与空头趋势，强烈维持立即止损离场、严禁逆势补仓。"
-    },
-    {
-      "position_id": "focus_temusdt_short",
-      "symbol": "TEMUSDT",
-      "side": "SHORT",
-      "entry_price": 64.8,
-      "current_stop_loss": 65.9,
-      "recommendation": "HOLD_WITH_STOP_PROTECTION",
-      "suggested_stop_loss": 64.8,
-      "rationale": "TEMUSDT已恢复全量报价并跌至63.67（1h放量3.44x、4H跌破布林下轨63.73且12-31实时-2.40%），存量空单浮盈+1.74%，期权触发60.0三墙钉住（TRIPLE_WALL_PIN）向下牵引。建议将止损由65.90下移至64.80保本位（距现价1.13 > 最小止损缓冲0.895），锁定零风险利润并继续博弈60.0目标位，严禁在贴近1D MA20处加仓。"
     }
   ],
   "risk_constraints": {
@@ -71,7 +61,7 @@
       "min_sl_buffer": 0.895,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "由GRAY恢复至YELLOW(ALLOW，限杠2.0x/预算50U)，现价63.67放量破位且期权60.0三墙钉住，4D门控ALLOW_SHORT(0/3)；但账户已持有64.80空单（建议推保本止损持有），且系统预警贴近1D MA20(0.08%<1.5%)慎追单叠加全局DATA_DEGRADED，不再新开加仓，设为WAIT。"
+      "rationale": "由GRAY恢复至YELLOW(ALLOW，限杠2.0x/预算50U)，原手动空单已平仓落袋；现价63.67虽放量破位且期权60.0三墙钉住，但系统预警贴近1D MA20(0.08%<1.5%)慎追单叠加全局DATA_DEGRADED与SPY看跌PCR极端防反抽，不追空，设为WAIT。"
     },
     "NVDAUSDT": {
       "risk_light": "RED",
