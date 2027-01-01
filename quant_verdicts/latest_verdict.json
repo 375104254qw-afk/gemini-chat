@@ -1,11 +1,11 @@
 {
-  "trace_id": "t20261231160200-4ca4fde055",
-  "issued_at_utc": "2026-12-31T16:45:00Z",
-  "asof_collected_at_sgt": "2027-01-01 00:03:51 SGT",
-  "data_sha256": "17558bfd1364cb18",
+  "trace_id": "t20270101003253-9accf1690a",
+  "issued_at_utc": "2027-01-01T00:58:00Z",
+  "asof_collected_at_sgt": "2027-01-01 08:35:51 SGT",
+  "data_sha256": "f1ef507cc5da4804",
   "overall_bias": "DEFENSIVE_WAIT",
-  "cloud_market_assessment": "本批次TECH全量恢复10/10（零错误），但全局状态仍处DATA_DEGRADED且云信用维持RED（55分：HYG 75.905、LQD 102.065、BIZD 11.58五日-4.22%、IEF 89.985），AI算力链硬性限杠<=1.0x。宏观端COMEX铜飙至6.093（+12.16% 1D/+12.60% 5D），美债10Y升至5.181%（+2.47% 1D/+3.04% 5D），DXY走高至107.197。美股4D门控由OBSERVE_ONLY切换为ALLOW_SHORT（多0/空3），VIX升至18.38（VIX/VIX3M=0.921），QQQ(661.28，5日-2.36%)与SPY(722.87，5日-1.58%)走弱且等权广度持续WEAK_BROAD（QQQE/QQQ=0.1707<0.1720，RSP/SPY=0.2952<0.2978）。但2026-12-31到期期权出现极度拥挤对冲：SPY有效PCR飙至1.706（成交PCR 2.223，看跌极端防恐慌反抽），QQQ有效PCR 1.202且现价仅高于1D MA20(658.97) 0.35%提示慎追单。10标的中4个硬拦截（NVDA/ZHONGJI/SNDK为RED、CXMT为GRAY），其余6个YELLOW标的均存在贴近1D MA20慎追单、日周逆势冲突、盘中逆势放量拉升等瑕疵，叠加全局DATA_DEGRADED，全局维持防守观望、零新开仓。",
-  "news_sector_summary": "1) 武汉光模块800G+出口增超100倍核实：央视财经、湖北日报及IT之家证实系武汉龙头（如华工正源Q1海外销售额同比增13974%的低基数高增+整机柜化采购趋势），2026年前三季度集成电路与电脑零附件出口高增；但此前TrendForce证实2026Q4三英寸InP磷化铟基板涨至1600美元/片（3.56倍），CSP长约短期难提价仍挤压模组代工毛利，属行业景气佐证而非ZHONGJIUSDT即时反转催化；2) 云深处科技IPO核实：中国经营报、爱施德公告及财联社证实云深处科技科创板IPO已获受理，且12月30日与自变量机器人签署工业巡检合作协议，对具身智能板块构成情绪催化，但不改UNITREEUSDT日线双均线下硬规禁多；3) 存续利空未消：SpaceX与Anthropic蒸馏争议及1205亿美元算力合作解约风险继续发酵，ANTUSDT日内跌幅扩大至-6.27%下探145.18。",
+  "cloud_market_assessment": "2027年元旦全球主定价市场（US/CN/GLOBAL_GOLD）全线休市，叠加TEMUSDT 1h OI缺失导致全局维持DATA_DEGRADED，10个标的触发全量硬拦截（8个RED、2个GRAY），强制零新开仓。宏观与信用端压力进一步升级：云算力信用维持RED且风险分由55升至67分（HYG 75.58、LQD 101.57、BIZD 11.71五日-3.14%、IEF 89.62全线低于MA20），AI算力链杠杆硬性锁死<=1.0x；美债10Y收益率突破5.20%（+2.85% 1D/+3.42% 5D），COMEX铜受关税冲击维持6.026高位（+10.93% 1D），DXY升至107.447。美股2026年收官日连跌4天（标普-0.87%、纳指-0.96%），4D门控维持ALLOW_SHORT（多0/空3：VIX 17.69/VIX3M 19.80=0.893、等权广度持续WEAK_BROAD、QQQ PCR 1.202、SPY有效PCR达1.706看跌极端防节后反抽）。节日期间严禁无主市场流动性下开新仓，静待1月2日美股恢复交易后重新验证方向。",
+  "news_sector_summary": "1) 地缘与宏观核实（WSJ/CNN/Nasdaq/TipRanks）：特朗普与幕僚在海湖庄园权衡对伊朗新一轮军事打击（尚未拍板），叠加铜关税冲击与12月FOMC纪要偏鹰（18位官员中17位预计2027年至少加息50bps），12月31日布伦特原油单日飙升+7.1%至约90美元（全年+48%），美股四连跌收官，标普2026年涨幅6.14%创2022年来最弱，黄金借避险情绪反抽+1.69%至3586.68；2) Anthropic与Google圣诞黑客事件纠偏（Alphabet SEC文件/Mashable/WeRSM）：本地摘要将两起事件混为一谈——一手信源证实Google于12月29日披露圣诞期间因员工凭证漏洞被窃取Gemini 4 Hydrogen与Carbon代码副本（无篡改或客户数据泄露），而Anthropic CEO Dario Amodei证实公司虽遭同一波攻击但成功抵御未被攻破；但叠加此前SpaceX蒸馏与合作争议，ANTUSDT 12月31日仍放量重挫-7.03%失守1D MA20；3) 半导体与出口管制核实（Cryptopolitan/TradingView）：SK海力士12月27日率先量产8层HBM4E并宣布未来两年斥资69亿美元采购ASML DUV设备，但美国更严格的对华先进AI芯片出口限制于2027年1月1日正式生效成为法律，压制NVDAUSDT与算力硬件情绪；4) 具身智能与生物医药核实（快科技/电子工程专辑/TradingView）：特斯拉12月31日发布Optimus Gen 3踢球演示视频，东方电热回应的智元入股温擎智控实为2026年10月旧闻落地；Moderna凭黑色素瘤mRNA疫苗FDA优先审评及12月30日联邦巡回法院专利胜诉（免付13亿美元）2026年暴涨745%-765%，但高估值引发获利回吐且UBS/美银维持中性。",
   "manual_position_reviews": [
     {
       "position_id": "manual_zhongji_001",
@@ -15,25 +15,26 @@
       "current_stop_loss": 54.8,
       "recommendation": "STOP_OUT_NOW",
       "suggested_stop_loss": 52.8,
-      "rationale": "ZHONGJIUSDT现价52.15（日内-3.54%、盘中低见51.66、量比1.29x），浮亏-6.83%且维持RED硬拦截（日线偏离MA20达-15.8%）。武汉光模块出口高增系区域龙头低基数效应，不改变上游磷化铟涨价挤压短期毛利与空头趋势，强烈维持立即止损离场、严禁逆势补仓。"
+      "rationale": "ZHONGJIUSDT 12月31日收跌-3.59%至52.07（盘中低见51.66，浮亏扩至-6.97%），已明确击穿预设止损位54.80（偏离-4.98%）且处于1D MA20(61.27)/MA60(67.69)双下方（偏离MA20达-15.0%）。尽管12月31日A500ETF广发净增2.58亿份，但云信用RED(67分)升级且美股光模块/Neocloud普跌、上游磷化铟涨价压制短期毛利，原反抽逻辑已证伪。维持立即止损离场，严禁逆势补仓；待元旦后观察50-51支撑与放量企稳信号再评估中长线重置。"
     }
   ],
   "risk_constraints": {
-    "global_data_status": "DATA_DEGRADED",
-    "cloud_credit_level": "RED",
-    "max_leverage_cap": 2.0,
-    "ai_cloud_leverage_cap": 1.0,
-    "min_sl_rule": ">= 1.5 * ATR14 + 0.2% slippage",
+    "max_leverage_global": 2.0,
+    "min_sl_atr_multiple": 1.5,
+    "sl_slippage_buffer_pct": 0.2,
     "max_concurrent_positions": 3,
-    "max_same_dir_per_bucket": 2,
-    "max_bucket_budget_usdt": 80.0,
-    "executable_signal_count": 0,
-    "risk_officer_status": "APPROVED"
+    "active_position_count": 1,
+    "platform_blocked_symbols": [
+      "CXMTUSDT"
+    ],
+    "cloud_credit_level": "RED",
+    "cloud_credit_score": 67,
+    "block_all_new_entries": true
   },
   "symbols": {
     "SPCXUSDT": {
-      "risk_light": "YELLOW",
-      "action": "WAIT",
+      "risk_light": "RED",
+      "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -41,15 +42,15 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.0448,
-      "min_sl_buffer": 1.868,
+      "atr14": 1.0266,
+      "min_sl_buffer": 1.846,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "由GRAY恢复至YELLOW(ALLOW，限杠2.0x/预算35U)，现价150.13虽失守1D MA20(151.80)且4H放量2.01x滞涨派发、4D门控ALLOW_SHORT(0/3)，但周线仍居1W MA20(145.18)上方构成日周逆势冲突，系统预警贴近1D MA20(1.10%<1.5%)慎追单，叠加全局DATA_DEGRADED与SPY看跌PCR极端(1.706)防反抽，维持WAIT。"
+      "rationale": "美国元旦休市触发RED硬拦截禁开新仓。12月31日收涨+1.54%至153.12重新站上1D MA20(152.26)且5日相对QQQ走强(+0.76%)，系10标的中少数保持1D/1W多头结构的品种；但现价贴脸4H MA60压力(154.08，距0.63%)且4D门控受云信用RED压制仍为ALLOW_SHORT(多1/空3)，严禁节日期间追单，待1月2日开盘观察154.1突破或回踩150.8承接。"
     },
     "TEMUSDT": {
-      "risk_light": "YELLOW",
-      "action": "WAIT",
+      "risk_light": "GRAY",
+      "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -57,11 +58,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.5118,
-      "min_sl_buffer": 0.895,
+      "atr14": 0.4604,
+      "min_sl_buffer": 0.819,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "由GRAY恢复至YELLOW(ALLOW，限杠2.0x/预算50U)，原手动空单已平仓落袋；现价63.67虽放量破位且期权60.0三墙钉住，但系统预警贴近1D MA20(0.08%<1.5%)慎追单叠加全局DATA_DEGRADED与SPY看跌PCR极端防反抽，不追空，设为WAIT。"
+      "rationale": "1h OI缺失触发DATA_DEGRADED/GRAY隔离，叠加美国元旦休市，硬规禁开新仓（原64.80手动空单已平仓落袋）。12月31日收跌-1.15%至64.21下穿1D MA60(64.71)，期权仍存60.0三墙钉住(TRIPLE_WALL_PIN)与看涨拥挤(PCR=0.58<0.60禁追多)，节后待OI恢复及反抽64.7-65.2遇阻再评估波段机会。"
     },
     "NVDAUSDT": {
       "risk_light": "RED",
@@ -73,15 +74,15 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.8777,
-      "min_sl_buffer": 1.587,
+      "atr14": 0.7808,
+      "min_sl_buffer": 1.441,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "报价恢复但现价135.47回落破位1D MA20(135.56)且4H放量1.78x长上影(51.8%)滞涨派发，评级由GRAY直接转RED硬拦截，叠加云信用RED(55分)，硬规禁开新仓。"
+      "rationale": "美国元旦休市叠加云信用RED(67分)升级及4H严格长上影(69.9%)，触发RED硬拦截禁开新仓。12月31日收跌-1.06%至134.78失守1D MA20(135.90)并处于1D双均线下方(5日弱于QQQ -2.96%)，叠加2027年1月1日美国对华先进AI芯片出口新规生效，节后仍维持禁开新多、逢反抽138.9(4H MA20/60)再评估。"
     },
     "XAUUSDT": {
-      "risk_light": "YELLOW",
-      "action": "WAIT",
+      "risk_light": "RED",
+      "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -89,11 +90,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 16.0301,
-      "min_sl_buffer": 31.2,
+      "atr14": 12.5646,
+      "min_sl_buffer": 26.02,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "由GRAY恢复至YELLOW(ALLOW，限杠2.0x/预算50U)，现价3577.47虽处于1D MA20(3652.78)/MA60(3752.49)双下方硬规禁开新多，但今日实时放量1.92x拉升+1.35%（高见3600.24）且4H放量2.26x上穿MA20(3572.80)、MACD多头扩张，严禁逆盘中放量阳线追空，维持WAIT。"
+      "rationale": "全球黄金市场元旦休市触发RED硬拦截禁开新仓。受特朗普权衡打击伊朗消息提振，12月31日温和放量(1.49x)反弹+1.69%至3586.68并触发1D放量滞跌承接；但日线仍处MA20(3645.59)/MA60(3747.15)双下方硬规禁新多，且贴脸4H MA60压力(3610.11，距0.65%)叠加美债10Y升至5.20%压制，待节后观察3610-3645阻力区表现。"
     },
     "ZHONGJIUSDT": {
       "risk_light": "RED",
@@ -105,11 +106,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.5286,
-      "min_sl_buffer": 0.897,
+      "atr14": 0.3929,
+      "min_sl_buffer": 0.694,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "维持RED硬拦截，现价52.15（日内-3.54%，偏离1D MA20达-15.8%），叠加云信用RED(55分)与1D双均线下禁多硬规，严禁新开或补仓；存量多单维持立即止损。"
+      "rationale": "A股元旦休市叠加云信用RED(67分)与日线偏离MA20达-15.0%超跌预警，触发RED硬拦截禁开新仓。12月31日续跌-3.59%至52.07且4D门控满空(0/4，5日弱于QQQ -2.58%)，1D双均线下硬规禁新多；存量55.97多单已深破54.80止损，维持立即止损建议。"
     },
     "CXMTUSDT": {
       "risk_light": "GRAY",
@@ -121,15 +122,15 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.0366,
-      "min_sl_buffer": 0.066,
+      "atr14": 0.0306,
+      "min_sl_buffer": 0.057,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "平台不支持交易标的（永久GRAY硬拦截），现价5.391处于1D双均线下方。"
+      "rationale": "平台永久不可交易标的（GRAY硬拦截）且叠加A股元旦休市与云信用RED(67分)。12月31日虽收涨+1.41%至5.389但留50.8%长上影且仍处1D MA20(5.789)/MA60(5.794)双下方，仅作行业观察。"
     },
     "ANTUSDT": {
-      "risk_light": "YELLOW",
-      "action": "WAIT",
+      "risk_light": "RED",
+      "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -137,15 +138,15 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.9271,
-      "min_sl_buffer": 3.181,
+      "atr14": 1.7529,
+      "min_sl_buffer": 2.916,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "受SpaceX蒸馏争议与1205亿美元合作解约风险冲击，日内放量重挫-6.27%至145.18（低见143.99，4H放量2.50x跌破布林下轨147.85与MA60 152.84，OI -2.96%）；现价已贴近1D MA20支撑(143.89，偏离仅0.90%<1.5%预警慎追单)且1H横盘，急跌后追空盈亏比极差亦禁抄底，维持WAIT。"
+      "rationale": "美国元旦休市叠加云信用RED(67分)锁死1.0x，触发RED硬拦截禁开新仓。受圣诞黑客攻击未遂 headlines（经核实Anthropic未遭攻破，系Google两款Gemini模型代码被窃）及SpaceX算力合作纠纷余波冲击，12月31日放量重挫-7.03%至143.33并下穿1D MA20(145.00，5日大幅跑输QQQ -6.00%)，4H连续破下轨轨外超卖，节后严禁追空亦禁盲目抄底，静待145-152反抽测试。"
     },
     "GOOGLUSDT": {
-      "risk_light": "YELLOW",
-      "action": "WAIT",
+      "risk_light": "RED",
+      "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -153,11 +154,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 1.0092,
-      "min_sl_buffer": 2.075,
+      "atr14": 1.0127,
+      "min_sl_buffer": 2.081,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "现价280.36（4H放量1.68x现63.2%上影倒锤子，MACD空头缩窄），虽4D门控ALLOW_SHORT(1/3)且1D双均线下禁多，但系统预警贴近1D MA20(0.53%<1.5%)慎追单及日周逆势冲突，且紧贴期权MaxPain/PutWall 280.0强支撑位，叠加密集对冲盘防反抽，维持WAIT。"
+      "rationale": "美国元旦休市叠加云信用RED(67分)及4H严格长上影(57.3%)，触发RED硬拦截禁开新仓。12月31日收跌-0.47%至281.04失守1D MA20(282.40)与MA60(283.61)双均线（硬规禁新多），虽盘中留58%长下影并获期权MaxPain/PutWall 280.0强支撑，但受Gemini 4代码失窃披露及高利率压制，节后观察280得失与283.6压力。"
     },
     "SNDKUSDT": {
       "risk_light": "RED",
@@ -169,15 +170,15 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.8613,
-      "min_sl_buffer": 1.461,
+      "atr14": 0.7774,
+      "min_sl_buffer": 1.333,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "维持RED硬拦截，现价84.72（日内-1.20%，4H放量2.20x滞涨派发），叠加云信用RED(55分)与1W历史断层，硬规禁开新仓。"
+      "rationale": "美国元旦休市、云信用RED(67分)与1W历史价格断层待核多重触发RED硬拦截禁开新仓。12月31日续跌-2.23%至83.68且4H留57.5%长上影，虽4D门控为OBSERVE_ONLY(0/2)，但在断层核清与信用回暖前维持严格观望。"
     },
     "UNITREEUSDT": {
-      "risk_light": "YELLOW",
-      "action": "WAIT",
+      "risk_light": "RED",
+      "action": "BLOCK_NEW_ENTRIES",
       "max_leverage": 0.0,
       "risk_budget_usdt": 0.0,
       "entry_low": null,
@@ -185,11 +186,11 @@
       "stop_loss": null,
       "tp1": null,
       "tp2": null,
-      "atr14": 0.5328,
-      "min_sl_buffer": 1.002,
+      "atr14": 0.3971,
+      "min_sl_buffer": 0.799,
       "actual_sl_buffer": null,
       "sl_buffer_pass": true,
-      "rationale": "评级由GREEN转为YELLOW(ALLOW，限杠2.0x/预算50U)，1D仍处MA20(107.22)/MA60(104.63)双下方硬规禁多；现价101.35仍居4周区间底部(0.1664)且受云深处IPO催化今日放量1.25x上涨+2.18%（4H MACD多头扩张），严禁在区间底部逆放量反弹追空，维持WAIT。"
+      "rationale": "A股元旦休市触发RED硬拦截禁开新仓。受特斯拉Optimus Gen 3演示与云深处IPO受理等板块催化，12月31日收涨+2.38%至101.50并站上4H MA20(101.37)；但1D仍处MA20(106.72)/MA60(104.70)双下方（硬规禁新多）且留30.3%上影，4周分位仍处底部(0.166)，节后严禁追多亦禁底部追空，观察4H MA60(103.29)遇阻表现。"
     }
   }
 }
