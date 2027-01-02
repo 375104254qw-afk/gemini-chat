@@ -1,9 +1,28 @@
 {
-  "schema_version": "quant_bridge_v1",
+  "schema_version": "quant_bridge_v2",
   "trace_id": "t20270102053000-29548cb483",
   "collected_at_utc": "2027-01-02T05:31:16.096071+00:00",
   "collected_at_sgt": "2027-01-02 13:31:16 SGT",
   "data_status": "DATA_DEGRADED",
+  "data_health": {
+    "market_feed_status": "OK",
+    "news_feed_status": "DATA_DEGRADED",
+    "degraded_sources": [
+      "Geopolitics:STALE",
+      "Asia:STALE"
+    ],
+    "cloud_credit_is_holiday_cache": false,
+    "fred_lag_days": 3
+  },
+  "review_feedback_compact": {
+    "XAU空 D5": "3/3 (100%)",
+    "共振多 D5": "0/3 (0%)",
+    "布林刺穿多 D5": "0/2 (0%)",
+    "布林刺穿空 D5": "2/2 (100%)",
+    "总体 D1": "3/13 (23%)",
+    "总体 D3": "4/12 (33%)",
+    "总体 D5": "4/10 (40%)"
+  },
   "macro": {
     "copper": {
       "name": "铜价(COMEX)",
@@ -46,6 +65,9 @@
     "level": "RED",
     "score": 67,
     "regime_name": "云算力信用警戒（红灯 · 去杠杆杀估值进行中）",
+    "is_holiday_cache": false,
+    "etf_trade_date": "2026-12-31",
+    "fred_lag_days": 3,
     "etfs": {
       "hyg": {
         "price": 75.58,
@@ -134,72 +156,132 @@
   },
   "options_items": {
     "TEMUSDT": {
+      "is_etf_proxy": false,
+      "underlying_price": null,
       "vol_pcr": 4.172,
       "oi_pcr": 0.821,
       "call_ratio_pct": 54.93,
       "call_wall": 60.0,
       "put_wall": 65.0,
       "max_pain": 65.0,
+      "spot_equivalent_walls": {
+        "put_wall": null,
+        "max_pain": null,
+        "call_wall": null
+      },
       "open_bias": "看跌极端（防恐慌反抽）",
       "pinning": {
         "pinning_code": "NONE",
         "triple_wall_pin": false,
+        "spot_scale": null,
+        "call_wall_spot_equiv": null,
+        "put_wall_spot_equiv": null,
+        "max_pain_spot_equiv": null,
+        "unit_unverified": false,
         "warning": null
       }
     },
     "NVDAUSDT": {
+      "is_etf_proxy": false,
+      "underlying_price": null,
       "vol_pcr": 0.637,
       "oi_pcr": 0.471,
       "call_ratio_pct": 67.99,
       "call_wall": 140.0,
       "put_wall": 135.0,
       "max_pain": 137.0,
+      "spot_equivalent_walls": {
+        "put_wall": null,
+        "max_pain": null,
+        "call_wall": null
+      },
       "open_bias": "偏多看涨（利好开盘）",
       "pinning": {
         "pinning_code": "NONE",
         "triple_wall_pin": false,
+        "spot_scale": null,
+        "call_wall_spot_equiv": null,
+        "put_wall_spot_equiv": null,
+        "max_pain_spot_equiv": null,
+        "unit_unverified": false,
         "warning": null
       }
     },
     "XAUUSDT": {
+      "is_etf_proxy": false,
+      "underlying_price": null,
       "vol_pcr": 1.109,
       "oi_pcr": 0.642,
       "call_ratio_pct": 60.9,
       "call_wall": 334.0,
       "put_wall": 323.0,
       "max_pain": 329.0,
+      "spot_equivalent_walls": {
+        "put_wall": null,
+        "max_pain": null,
+        "call_wall": null
+      },
       "open_bias": "中性均衡",
       "pinning": {
-        "pinning_code": "CALL_WALL_OVERHEAD_PINNING",
+        "pinning_code": "UNIT_UNVERIFIED",
         "triple_wall_pin": false,
-        "warning": "警惕看涨占比虚高陷阱：CallWall(334.0)/MaxPain(329.0)均低于现价(3565.34)，偏向卖Call压顶与向下磁吸，切勿误判为看多买盘"
+        "spot_scale": null,
+        "call_wall_spot_equiv": null,
+        "put_wall_spot_equiv": null,
+        "max_pain_spot_equiv": null,
+        "unit_unverified": true,
+        "warning": "ETF代理期权缺底层现价(underlying_price)，已屏蔽裸价对比防误报"
       }
     },
     "GOOGLUSDT": {
+      "is_etf_proxy": false,
+      "underlying_price": null,
       "vol_pcr": 0.648,
       "oi_pcr": 0.605,
       "call_ratio_pct": 62.29,
       "call_wall": 300.0,
       "put_wall": 277.5,
       "max_pain": 282.5,
+      "spot_equivalent_walls": {
+        "put_wall": null,
+        "max_pain": null,
+        "call_wall": null
+      },
       "open_bias": "偏多看涨（利好开盘）",
       "pinning": {
         "pinning_code": "NONE",
         "triple_wall_pin": false,
+        "spot_scale": null,
+        "call_wall_spot_equiv": null,
+        "put_wall_spot_equiv": null,
+        "max_pain_spot_equiv": null,
+        "unit_unverified": false,
         "warning": null
       }
     },
     "SNDKUSDT": {
+      "is_etf_proxy": false,
+      "underlying_price": null,
       "vol_pcr": 0.831,
       "oi_pcr": 0.739,
       "call_ratio_pct": 57.5,
       "call_wall": 100.0,
       "put_wall": 65.0,
       "max_pain": 86.5,
+      "spot_equivalent_walls": {
+        "put_wall": null,
+        "max_pain": null,
+        "call_wall": null
+      },
       "open_bias": "中性均衡",
       "pinning": {
         "pinning_code": "NONE",
         "triple_wall_pin": false,
+        "spot_scale": null,
+        "call_wall_spot_equiv": null,
+        "put_wall_spot_equiv": null,
+        "max_pain_spot_equiv": null,
+        "unit_unverified": false,
         "warning": null
       }
     }
@@ -456,7 +538,25 @@
     "ok_count": 6,
     "total": 6
   },
-  "sector_pulse": {},
+  "sector_pulse": {
+    "takeaway": "高利率与强美元环境下，AI硬需求与地缘安全驱动结构性分化，非系统性风险需关注。",
+    "bullish": [
+      "AI算力与硬科技：铜价逆势上涨及人形机器人技术突破，印证AI电网与智能制造的强劲硬需求。",
+      "生物医药：Moderna获法院救济及Tempus AI估值低估，为创新疗法与现金流改善提供长期增长潜力。",
+      "全球基建与能源：美以联合行动及伊朗战略升级，强化中东能源通道安全并优化资源配置。"
+    ],
+    "bearish": [
+      "无息资产：高美债收益率与强美元形成双杀，对黄金及高估值科技板块构成估值压制。",
+      "太空算力：轨道数据中心面临建设与运维成本过高的挑战，可能制约AI算力的大规模部署效率。",
+      "科技安全：谷歌代码遭外部攻击及数据治理非计划行为，凸显科技巨头在资产保护与合规方面的潜在风险。"
+    ],
+    "mixed": [
+      "半导体与供应链：SK海力士搬迁及光模块/PCB板块展现性价比，但具体财务影响与时间表尚待核实。",
+      "地缘政策与通胀：美联储维持稳健利率路径及社区投资新规，在稳定宏观预期的同时需关注政策落地实效。",
+      "人形机器人应用：特斯拉Optimus及杭州智能交通场景落地，但量产进度与商业化成效仍需持续观察。"
+    ],
+    "source": "qwen_local"
+  },
   "high_changes": [],
   "manual_positions": [
     {
@@ -492,6 +592,12 @@
     }
   ],
   "strategy_policy": {
+    "empirical_laws_version": "v3.6_empirical_1y_laws",
+    "macro_regime_compass": {
+      "us10y_tight_threshold": 4.5,
+      "vix_panic_long_threshold": 20.0,
+      "rsi_oversold_spot_threshold": 30.0
+    },
     "platform_blocked_symbols": [
       "CXMTUSDT"
     ],
@@ -677,9 +783,31 @@
         "entry_action": "ALLOW",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "HIGH_BETA_GROWTH",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻",
+          "缩量形态失真"
+        ],
         "warnings": [
           "日线与周线周期方向逆势冲突",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 5.148289,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.419,
+        "upper_wick_ratio_4h": 0.248,
+        "ma_regime": "BETWEEN",
+        "split_clean_since": null,
+        "asset_bucket": "HIGH_BETA_GROWTH",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻",
+          "缩量形态失真"
         ]
       }
     },
@@ -862,9 +990,29 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "HIGH_BETA_GROWTH",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "空头反抽MA20受阻",
+          "缩量形态失真"
+        ],
         "warnings": [
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 2.851363,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.172,
+        "upper_wick_ratio_4h": 0.029,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "HIGH_BETA_GROWTH",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "空头反抽MA20受阻",
+          "缩量形态失真"
         ]
       }
     },
@@ -1043,10 +1191,30 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻"
+        ],
         "warnings": [
           "云算力信用警戒(RED·得分67): AI硬件链强制降杠杆至1.0x、预算减半，严禁追高",
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 6.306354,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.35,
+        "upper_wick_ratio_4h": 0.236,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻"
         ]
       }
     },
@@ -1226,10 +1394,30 @@
         "entry_action": "ALLOW",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "GOLD",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻"
+        ],
         "warnings": [
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈",
           "贴脸4H MA60压力(3607，距1.17%)：严禁门口追多",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 59.781762,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.001,
+        "upper_wick_ratio_4h": 0.002,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "GOLD",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻"
         ]
       }
     },
@@ -1405,10 +1593,28 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "缩量形态失真"
+        ],
         "warnings": [
           "云算力信用警戒(RED·得分67): AI硬件链强制降杠杆至1.0x、预算减半，叠加技术背离/追高风险升级红色拦截",
           "日线偏离MA20达 -15.2%(>15%追高/超跌风险)",
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 3.997927,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.611,
+        "upper_wick_ratio_4h": 0.024,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "缩量形态失真"
         ]
       }
     },
@@ -1591,10 +1797,30 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻"
+        ],
         "warnings": [
           "平台不可交易标的(永久禁开新仓，仅作存量减压/硬止损管理)",
           "云算力信用警戒(RED·得分67): AI硬件链强制降杠杆至1.0x、预算减半，严禁追高",
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 0.237324,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.207,
+        "upper_wick_ratio_4h": 0.36,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻"
         ]
       }
     },
@@ -1774,10 +2000,24 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "CLOUD_GIANTS",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [],
         "warnings": [
           "云算力信用警戒(RED·得分67): 头部云巨头相对抗跌但受债市波动传导，杠杆锁死1.0x",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
         ]
+      },
+      "swing_structure": {
+        "atr14_1d": 8.938607,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.219,
+        "upper_wick_ratio_4h": 0.252,
+        "ma_regime": "PARTIAL",
+        "split_clean_since": null,
+        "asset_bucket": "CLOUD_GIANTS",
+        "signal_channel": "FUTURES",
+        "empirical_flags": []
       }
     },
     "GOOGLUSDT": {
@@ -1954,10 +2194,30 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "CLOUD_GIANTS",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "空头反抽MA20受阻",
+          "缩量形态失真"
+        ],
         "warnings": [
           "云算力信用警戒(RED·得分67): 头部云巨头相对抗跌但受债市波动传导，杠杆锁死1.0x",
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 6.348536,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.352,
+        "upper_wick_ratio_4h": 0.016,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "CLOUD_GIANTS",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "空头反抽MA20受阻",
+          "缩量形态失真"
         ]
       }
     },
@@ -2131,9 +2391,27 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "缩量形态失真"
+        ],
         "warnings": [
           "云算力信用警戒(RED·得分67): AI硬件链强制降杠杆至1.0x、预算减半，叠加技术背离/追高风险升级红色拦截",
           "存在历史价格/面值断层(MA20/BOLL已屏蔽待核)"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 5.476425,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.373,
+        "upper_wick_ratio_4h": 0.136,
+        "ma_regime": "PARTIAL",
+        "split_clean_since": "2026-11-21",
+        "asset_bucket": "AI_HARDWARE",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "缩量形态失真"
         ]
       }
     },
@@ -2321,9 +2599,31 @@
         "entry_action": "BLOCK_NEW_ENTRIES",
         "exit_action": "HOLD",
         "block_new_shorts": false,
+        "asset_bucket": "HIGH_BETA_GROWTH",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻",
+          "缩量形态失真"
+        ],
         "warnings": [
           "处于1D MA20/MA60双下方：禁开新多，反抽仅用于存量减仓/止盈",
           "需预留0.2%滑点与强平缓冲，止损严禁紧于1.5x ATR14"
+        ]
+      },
+      "swing_structure": {
+        "atr14_1d": 5.052492,
+        "swing_min_sl_buffer": null,
+        "upper_wick_ratio_1d": 0.681,
+        "upper_wick_ratio_4h": 0.034,
+        "ma_regime": "BELOW_BOTH",
+        "split_clean_since": null,
+        "asset_bucket": "HIGH_BETA_GROWTH",
+        "signal_channel": "FUTURES",
+        "empirical_flags": [
+          "多头动能衰减",
+          "空头反抽MA20受阻",
+          "缩量形态失真"
         ]
       }
     }
@@ -2331,6 +2631,8 @@
   "fresh_news": [
     {
       "source": "Peers_Frontier",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOVpZRHozQ2xXLTBqMHA4SDNseDlWX2VndUJiNXJRdHpnWllVVU1HcHJEQXViQzFBQ2lJcktnb2tZbmk5RHdTekl1MlRDemhlRC1PcjZtTmNOZkh2dkdsYm1LMXJxWHpxeEV2YkNTc1I4emRkNGN2cV9mS2FVQ1VGOElzLVkzeTlsaGpGTkQxaENjZ2Rld1ZUMy01aDlFUXYwanFleFUtcTl4NW03Y0tDUE9mMVY1ODhDRWFod1dBMXFjMEFCREtTYkViemFwTndxTVE?oc=5",
+      "published_utc": "2027-01-02T01:52:30Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2340,10 +2642,12 @@
         "TEMUSDT"
       ],
       "at": "2027-01-02T01:52:30Z",
-      "summary": "据史蒂夫·魏斯观点，莫德纳（Moderna）未来有望成为全球市值最高的制药公司，但面临礼来（Eli Lilly）的强劲竞争。该预测属于未证实的市场传闻，强调莫德纳在创新疗法领域的长期潜力，同时指出礼来作为行业龙头可能对其估值构成挑战。当前生物医药行业正经历技术驱动的增长，地缘因素亦影响全球供应链布局。此展望尚未完全反映在现有股价中，需关注后续临床进展及商业化落地情况。"
+      "summary": "据史蒂夫·魏斯观点，莫德纳（Moderna）未来有望成为全球市值最高的制药公司，但面临礼来（Eli Lilly）的强劲竞争。该预测属于未证实的市场传闻，强调莫德纳在创新疗法领域的长期潜力，同时指出礼来作为行业龙头可能对其估值构成挑战。当前生物医药行业正经历技术驱动的增长，地缘因素亦影响全球供应链布局。此展望尚未完全反映在现有股价中，需关注后续临床进展及商业化"
     },
     {
       "source": "Focus_TEM",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUV9ISnQzUjkwRzgtUk9JU0p1QTBkWng5NERDOHRGWTVwdzRfOU5lZk9mT2doMm8xRTNxOFVMaHNSYU15bFNlZVMxd1JHNnZKUGtwWlU5emNHMThvaVl0WnBqRXhOT3FFUGRGZVBlZmpoTExwejlESVg2Qzh2dlZNWE4zQTNib2dYc2J6bWdlOVhfSkhOUWI1OFV3enBVc2ltczlTVm9ZdFVKRXdrQUFHSGU3UjVPYVIxNTB5TFJJOXFXQXRTSkpHM2phanRoWlV1U2xmU2dIbVNYZ9IB3wFBVV95cUxNWkJUQnZUdG5rZU9qaEFJMHZEUmh4c3JxNi05ajZnQVVKWEw4U25CUEhBV3pOdm02UlVVdC1Qd3NMd1duLWdqckI4STl0YU9QanBuNEFRd0o5UGZhazhoU3hWUl9tU2NGLUROV2RPVkFFMnpjMFE1QV9Oemo5ZlNzUVc2VURNTnBMNGVUSTJSNmZ1YjlacVowc2xnblNwUS04a244czBRb0o1ZGdFOW9nVllJb0t2ZXRNX05kREpLc0dtdlFILUZtSjVPZlQwTTdUdHdNX0pWWm43bk1xRVhj?oc=5",
+      "published_utc": "2027-01-02T00:13:43Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2357,6 +2661,8 @@
     },
     {
       "source": "Peers_Frontier",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbEN4YTZycXJyVU03UkxnQ2dkSkZPMUZ6MklJZ282dVVyMTdXajU0VmRUbGtkZHZ6U3NaUkV5bEQyTFhyR1Q3TUQ0NHdFRWxjUU55NDdJQjZXV013cWdXdHdNRGwwWUtxVUlNVkN4MmVPU2gwZlk3d1BramRjMTVBZjNOQ0Fmb0ZJWnpEN29QdVp1N3BLUjVSellINWNHRldQRGxIalNsQWVFOVRTYTR2VUoyLURqczR1NklFaFc5bWZWbnhNbHhGMHFWcXl1ZXZBVDdHUU01Y9IB3AFBVV95cUxPV3RWRmpjY20zRXhlSzBSY3hleGFJakM1NFo3YlViYWpKeFAxNW1BdjdhcGh5eVM5NjdfS1RjcnFFR0J5cFVPemZLMGQtclZXUjZUeU41Y1FZYUVGSjNVWWliR3NHX3FEU0lKVTh1T3lWbkNsOXZWQWI0WURJY1N0QXhWdHZmSDEyT3BhVi11dnRHNk1vUDFoYTJkS3F3ZUdTMmhHd0FmdHZWcWpfUnRKY1pxWDRCQk5mOG4tc3NTSUFMandOQmRacllfV2FNVXdTUC1XZEVFZjRoazkt?oc=5",
+      "published_utc": "2027-01-01T21:14:09Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2366,10 +2672,12 @@
         "TEMUSDT"
       ],
       "at": "2027-01-01T21:14:09Z",
-      "summary": "【待核】Moderna (MRNA) 近期获得法院救济，这一进展显著改变了其投资故事。法院的介入可能缓解了公司在专利诉讼或债务重组方面的压力，为后续研发管线推进及商业化落地提供了更稳定的法律环境。尽管具体救济细节及财务影响尚待进一步核实，但此举有助于增强投资者信心，降低潜在法律风险对业务连续性的冲击。在当前生物医药行业竞争加剧及地缘政策多变的背景下，Moderna 若能持续优化产品组合并有效应对市场挑战，有望巩固其行业地位。"
+      "summary": "【待核】Moderna (MRNA) 近期获得法院救济，这一进展显著改变了其投资故事。法院的介入可能缓解了公司在专利诉讼或债务重组方面的压力，为后续研发管线推进及商业化落地提供了更稳定的法律环境。尽管具体救济细节及财务影响尚待进一步核实，但此举有助于增强投资者信心，降低潜在法律风险对业务连续性的冲击。在当前生物医药行业竞争加剧及地缘政策多变的背景下，Mode"
     },
     {
       "source": "FocusInd_TEM",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWdYVkh3QkZNR3h4bXZRdUJDcnFQYVprT0UwVzlaaHJjd2hiMUN2ZnRWaGlTUF9GZW54T0ZSY2l0a05vaGRSQm85MHcyTVBaakJiQkN1eDNNMG1HRENQWDU3R2VNenE5SDdDS3R1UjFUaURUSWpYMTBlcXB3ZWlQTklwelhZd1E?oc=5",
+      "published_utc": "2027-01-01T21:12:52Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2379,10 +2687,12 @@
         "TEMUSDT"
       ],
       "at": "2027-01-01T21:12:52Z",
-      "summary": "【待核】Moderna近期完成1760万股股票出售，发行价格为76美元，当日股价收盘于255.01美元。此次交易涉及金额约133.76亿美元，显示公司在疫苗研发领域的持续融资能力。作为全球mRNA技术领军企业，Moderna在新冠疫情期间表现突出，此次股份出售有助于优化资本结构，支持后续管线研发。当前市场环境下，投资者关注其技术迭代及商业化进展，预计将对行业竞争格局产生积极影响。"
+      "summary": "【待核】Moderna近期完成1760万股股票出售，发行价格为76美元，当日股价收盘于255.01美元。此次交易涉及金额约133.76亿美元，显示公司在疫苗研发领域的持续融资能力。作为全球mRNA技术领军企业，Moderna在新冠疫情期间表现突出，此次股份出售有助于优化资本结构，支持后续管线研发。当前市场环境下，投资者关注其技术迭代及商业化进展，预计将对行业"
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80UTUwS2FqNlJXVElaN21qdG5YekpjemxSV0Jvb0czdWNDTG5xZHpSRDlyN0dwQV9WTzVhWkE1U1d2NGN4eThwMnRROW1CejFWZXlLR2xEekxWaVFUYVhKbnNrSnpTWXNPOHpVRVpBbnM?oc=5",
+      "published_utc": "2027-01-02T03:42:25Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2396,6 +2706,8 @@
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LX2s0UG8wZ2ZzQlEyeHpCa2FpVTZrQ1BoVXBBb2lzbVJaVWVXbTlTZmE2OF9PRFBCTGVIUTMyeDdBamQ5Wm5PM2pCNS15SG5KQzNIV3JrZkxHZmNaRDJKMEdrTXJhUDZGaTZoQjBXUmVHUQ?oc=5",
+      "published_utc": "2027-01-02T03:15:29Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2409,6 +2721,8 @@
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNnRXM2ZlS05JeEdEMU5Ga0xfUnRRWEtmWWhKNWRkT01HRUNqN3Y5bFZmMlhoQWhKZmdadDU2LUdUaXNZTjJuWlNuT3d1Vk40TU4yU1JhWTBHdktKV21SQ3R3YVFYWFlN?oc=5",
+      "published_utc": "2027-01-02T02:48:00Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2422,6 +2736,8 @@
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVhMZDJGOFhhLTFxNjRjRGNYZGR0aFBOMktCQ0R6YnZtVDNHRDhTUU9tVWJiSUdMRUp6dE5iUmZNc1dheTFPN240SEV5d3llMExCRHFLeFk1Q3hLeE9YNVU2c0RmVWZ6YmhNZjhRZHRuRWk1M2tSejhaOXRtcUY1cg?oc=5",
+      "published_utc": "2027-01-02T01:39:48Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2435,6 +2751,8 @@
     },
     {
       "source": "TheVerge_AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published_utc": "2027-01-01T16:56:47Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2444,10 +2762,12 @@
       ],
       "peer_symbols": [],
       "at": "2027-01-01T16:56:47Z",
-      "summary": "【待核】Anthropic 证实，其旗下 Claude 产品在过去两年间，未主动将聊天标题及位置数据发送至第三方防欺诈平台 Sift。公司指出，Sift 无需此类数据，此次数据流转属非计划行为。该声明紧随 Anthropic 移除设备信息收集模块之后，旨在优化数据处理流程。作为 AI 行业重要参与者，此次事件虽未涉及重大财务指标，但体现了公司在数据治理与用户隐私保护方面的审慎态度，为行业合规实践提供参考。"
+      "summary": "【待核】Anthropic 证实，其旗下 Claude 产品在过去两年间，未主动将聊天标题及位置数据发送至第三方防欺诈平台 Sift。公司指出，Sift 无需此类数据，此次数据流转属非计划行为。该声明紧随 Anthropic 移除设备信息收集模块之后，旨在优化数据处理流程。作为 AI 行业重要参与者，此次事件虽未涉及重大财务指标，但体现了公司在数据治理与用户"
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51TDA0Z1JoLWh3RUpfZENPWjVFdkkxTDkxMHUwNlJoTmVhdnJrVzB4eWtORE9rLXVEOE5GbXFaeVgxckcwT1hQamVjMWRxYXVjQ2pRTUlB?oc=5",
+      "published_utc": "2027-01-01T09:13:56Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2457,10 +2777,12 @@
       ],
       "peer_symbols": [],
       "at": "2027-01-01T09:13:56Z",
-      "summary": "【待核】兴证指出，A股市场的光模块与PCB板块仍是全球AI股票中性价比最强的方向。在全球AI算力需求持续爆发的背景下，该领域企业凭借技术优势与成本效益，展现出强劲竞争力。尽管当前市场关注度高，但相关标的估值仍具吸引力，有望在行业竞争中持续受益。此观点为投资者提供了明确的配置方向，强调在AI产业链中重点关注具备核心技术与成本优势的龙头企业，以把握全球AI发展带来的长期投资机会。"
+      "summary": "【待核】兴证指出，A股市场的光模块与PCB板块仍是全球AI股票中性价比最强的方向。在全球AI算力需求持续爆发的背景下，该领域企业凭借技术优势与成本效益，展现出强劲竞争力。尽管当前市场关注度高，但相关标的估值仍具吸引力，有望在行业竞争中持续受益。此观点为投资者提供了明确的配置方向，强调在AI产业链中重点关注具备核心技术与成本优势的龙头企业，以把握全球AI发展带"
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNWpyMS0zclFhd3BPamhLdzVFbHMwM1RTSXZmMHZ1bU5Ed1NNNnJXNVAxaUtWSG96SUstdzZrVXZyQWVzd2tSeUdEeW80X3BaOTNyNld3?oc=5",
+      "published_utc": "2027-01-01T08:30:36Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2474,6 +2796,8 @@
     },
     {
       "source": "Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmlRUXJLejlCeGh6YTFJeUhhajFRM0wya2pleHhSbTVsSlN3clFtV2plS1VVRUwzcmV0eTYzYmdRSEl0dE5VOW1CNGMzcy1iZ0pXOXRHUDJ4S0U0aHYxQ2l4SFN4cHVZQjZpWkgwS2tlQzNvcmYxT3YwS1hRbTNJc0VpYzVlTmFjRXpqR01oUF94MlluWU1mYjdyUWxpRXo2ekJiQzlCcUVYMldEZ2swSGJwc1ZyeGRuMlExcDRXeUw?oc=5",
+      "published_utc": "2027-01-02T04:15:58Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2487,6 +2811,8 @@
     },
     {
       "source": "Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3aFRUVGNmWUxTNnVkOGREdC1Vb0hfNnFpNmpQS2V3c1NEenIzTTBrQzFJTmFPYWRubi14WlZqOXJrNHFiLWEtYmQ1NFNyM2NHTC1Dd1hreVlsOTkyNnMySnZ6QQ?oc=5",
+      "published_utc": "2027-01-02T03:42:58Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2500,6 +2826,8 @@
     },
     {
       "source": "Peers_Semi_AI",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MTmxXSWJoQ3pEVG5lUzhqbmRHVXpkWUpUSVlWSGFYQVRlb0lKVlZ3TW9tdy03aUpjYi1kZFRMMTZiVUV0bGdlVWF6SlluRDVvWVZxSXllQi1PRVgycVFwT2FJTEpCVDV3OUlzQnU4Q21sa2dXaUE?oc=5",
+      "published_utc": "2027-01-02T03:05:00Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2513,6 +2841,8 @@
     },
     {
       "source": "Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX08yZzhOZmlxNE5pU2RGYlVMbmtDV0NzSy1jYTdETjhSam5ZUnF1UmswMkZrUjhkMUluZHJHVzhTakdpd2RZTFNZLVpGNjNSLU4xLTNMbzBiX1RpcFhGdWw0dGRVdGxCRjNMZnllM1RkZk1SQmc?oc=5",
+      "published_utc": "2027-01-02T02:55:00Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2526,6 +2856,8 @@
     },
     {
       "source": "Fed",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_utc": "2026-12-30T19:00:00Z",
       "tier": "T1",
       "catalyst_grade": "T1",
       "is_priced_in": true,
@@ -2537,6 +2869,8 @@
     },
     {
       "source": "Fed",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_utc": "2026-12-29T19:00:00Z",
       "tier": "T1",
       "catalyst_grade": "T1",
       "is_priced_in": true,
@@ -2548,6 +2882,8 @@
     },
     {
       "source": "Breaking_CN_Geopolitics",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeHJLZWVqUTEza0NfZlo3aVhCZFcyeUQ1RGkyVkZieEhYRl9VQ0ExUmpuR3hkbnlmR0JxUGRJRF91U0plQzkzYmxRb3ZhR2h6MlFJeHR1a29wbEtKdVljOU9zaDZOSnVVeUNyTXNEX0lZRlBhU3VTRkdwcTk5eHZpdEhwUVNhWnQ5SENza2dTMTlHTUxENW92bnV6WFJ0NXBtQUxMN2ZqN2ZWTHVJb01KNFhMTVQ2YUo0OFRId1FwX0t2NjgxZVV6UThfZzJJR0txMU42NUx4MnItOUVEVFI2SWg2cldYY1pGSEVZVnpDQkFxRVNnb3RrNUk0b19BaHBweWdtZFo4WlUwRUFoczFRQll6TFAyZw?oc=5",
+      "published_utc": "2027-01-02T03:44:35Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2559,6 +2895,8 @@
     },
     {
       "source": "Breaking_CN_Geopolitics",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12dmRNcE13LVVqWXBKRlpQVU9uUGtzWnRKemhaYW43U2tPTnF3Znk3MVBvLUhIZWVIS0JndktYY2hyZGJfSEN0RFNNTmJpU1F4Q3k0RUg5NG93S1dQWGc?oc=5",
+      "published_utc": "2027-01-02T03:18:39Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2570,6 +2908,8 @@
     },
     {
       "source": "Breaking_War_Macro",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR0xqaTdpYk0zRVZSN2MwYlBlWTByMWZCVTh3NmYyZ3YyZmhpdTBPUk9CbEIybTU4YUdRMHdCZlc3cURHS3Eybm4zbEtuSzZqVHUxdmJFRnplRndFUEJ5VnlCWDlsZDFsdXBQby02SE14dTVDSmR1Yzh0RWJicE5iem9qYWRQbmduVm1CaUlaZTctT2dYN29HOTNSYUFTa0ROTlI4VFNSM25KVUlVTGZBOVFpb0d1S1o4WnE0WA?oc=5",
+      "published_utc": "2027-01-02T03:06:29Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2581,6 +2921,8 @@
     },
     {
       "source": "Breaking_CN_Geopolitics",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Hd05yTmU0UUpKa3VtU1MtUFFPclVNb3hhRDdocEFzWENyR0dhc1o5N01EUjA0R1NGS1hJMGM2cEJiMmZjX1ZrdU1XNVlLV3k4cWxEeXIyelk2NlZPMXhqOGowenM?oc=5",
+      "published_utc": "2027-01-02T02:52:00Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2592,6 +2934,8 @@
     },
     {
       "source": "Breaking_CN_Geopolitics",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SQWRWeFpydEo4eXlMRmlLQXVEQlVpRUZwanYzMk5QOWpkS1Q5blExQm5RbVluSXpoM2hkX1ZqUVZBa1ZzZlJxc21kUzlrWHpxOThpOFZZbXA4MzdrWjZiTHY3elBHSXNQMjVOYXZfQTE3aC1NbjBTcjlycTNsdw?oc=5",
+      "published_utc": "2027-01-02T02:47:50Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2603,6 +2947,8 @@
     },
     {
       "source": "Breaking_CN_Geopolitics",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hHV3JwcGVTcjgyNXU4MG8tQ25ETXRwMk5oRWlRUmVGWFVsdWhzRktlX2l2b2dTZzZ1a242Tm9yTmVpdll1RzM1U2hEckdJVFpHU2RyUUJsUzhYZjExLWNvWjlIbjhTNkM1emszSmg2TVpYaXZzRERBUWF3dWJDU05IbU5NaEEtcHA3WGxsWFVpV19OQjAzTUpTdHlIN3NQU2t3WWVka0o5aEJRc3p1WWhESnBvZw?oc=5",
+      "published_utc": "2027-01-02T02:11:24Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2614,6 +2960,8 @@
     },
     {
       "source": "TheVerge_AI",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published_utc": "2027-01-01T21:08:31Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2621,10 +2969,12 @@
       "symbols": [],
       "peer_symbols": [],
       "at": "2027-01-01T21:08:31Z",
-      "summary": "【待核】Plaud 于 12 月 15 日确认发生网络安全事件，黑客成功访问了部分用户数据，导致录音、转录及 AI 摘要信息可能受损。作为全球领先的独立 AI 录音设备品牌，Plaud 目前拥有超过 300 万用户，总销售额已突破 5 亿美元大关。公司推出 AI 胸针、信用卡式录音设备及新款 AI 耳塞等产品。此次数据泄露虽已确认，但具体受影响用户范围及数据完整性细节仍在进一步核实中，对依赖云端存储的 AI 语音生态构成潜在挑战。"
+      "summary": "【待核】Plaud 于 12 月 15 日确认发生网络安全事件，黑客成功访问了部分用户数据，导致录音、转录及 AI 摘要信息可能受损。作为全球领先的独立 AI 录音设备品牌，Plaud 目前拥有超过 300 万用户，总销售额已突破 5 亿美元大关。公司推出 AI 胸针、信用卡式录音设备及新款 AI 耳塞等产品。此次数据泄露虽已确认，但具体受影响用户范围及数据"
     },
     {
       "source": "Asia_HardTech",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNzl5MW1pQ1Q0NkgtLWp3WlBEQUNlWFlCN2VPQmpSSUs0bk5kT2FDNkw5dGliRzc1NDJRbF9VMUNEcDdlU21XMGJwTllwdUQ2RWdMUXV5b3ZzY3VlSzQtVg?oc=5",
+      "published_utc": "2027-01-02T04:47:54Z",
       "tier": "T2",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2638,6 +2988,8 @@
     },
     {
       "source": "Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDhfMHJSa2tES0tYVnk3YUUxZThOZWNXbHVCRjRwU21GNTE0bm1wQkZMTC1CM3VVZXdHUEpyamhoN2l4M2h6aFI0cnV4Tm9SSWZWS1BVWjI1LVdTQTlLOFFPTS1CR1p1dEx4U2JnVVNiTEZzUkc1Vng3VXhJc0Z5NjM4VFdHN1B4bjBEakZJMjRENk9WeExKME1JeTJiVUpCWWtBTzhGb09nb21Qd1psRV9xaGNKSHJpU1c0SjZ5MGkyallfWWNhVWozUTE0dEhHMjFQYjh4RE52R0xRQWhCZnBoUTZnZkXSAfQBQVVfeXFMUHZCM2ZGd1ZQTDJYQVlCNWZ4dGthYzRFbVJKdHBMVzktcnZJeXVtMzF1SkcxdlFoMHJTZDc2UlpPTGczSndUMkx1WGRYMXN0UnBKTVNKNHpYMlBrY1NPMGppRDFwb1hvbThqUnVNNjA5Q082U1ZUOXBSbjVkcjFabERoN2ZoWVVXM3NrZFltNFlvWkV5b01yWlF5aTQ0M2N2aVVVX0NaM0U5UXZRTTk4SEJhQzktdkI2Q1FpOGJTak43cExmRk9QdHUxbkhnUEw2NjkyX1lHZDVoczh5Yk9IZkctelJ5MWEyN2hoa0tMV1hTYUc5Sw?oc=5",
+      "published_utc": "2027-01-02T05:11:10Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2651,6 +3003,8 @@
     },
     {
       "source": "AI_Frontier",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56aTAySlo1UTZiTDRHcmFEMmZHTnZYdGhOc3lYQWdOUk53dW96NDQ1RUhmRU1kR1RzUnR6dE9xUlFlcjB3YVFCb1lQQ3Y5UVFDNFE4?oc=5",
+      "published_utc": "2027-01-02T05:07:08Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2664,6 +3018,8 @@
     },
     {
       "source": "Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMzVLTk1CVnJaZnQtLVl2aEI0dkU1SWVJUDM0cVRRRHJuTDVaMzJqVE0xZnJFdTMwSXZReFZGQnVIMUVPX2dxRUVrY0swSGdKTmpJ?oc=5",
+      "published_utc": "2027-01-02T04:55:21Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": false,
@@ -2679,6 +3035,8 @@
     },
     {
       "source": "Tech",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51N0w5Y0FJSVMtc1oyR3ZRbGc3ZS1XMEhDVTN2QzRtd045TFZzbldqOWd3Yk9TbjVWallRbkk1a1Zwamh2dlFjSzkyR2R2elRqRy1QRXZjRmdkdUpoSHZXWVlJWlV2cXVXU3YtQm5ZTQ?oc=5",
+      "published_utc": "2027-01-02T04:55:10Z",
       "tier": "T3",
       "catalyst_grade": "T3",
       "is_priced_in": true,
@@ -2692,6 +3050,8 @@
     },
     {
       "source": "Breaking_CN_Geopolitics",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BSVMwS0dRRl92NlpHdnZWb1RtUkg5Y2tSd0xuTExRQXJpT0xoNWtIcnlndGdCN0dHYjQ0TGtRS0hwQ19oVHRXdzhFa1pUNTktUFJaeDdua2M0SWMw?oc=5",
+      "published_utc": "2027-01-02T02:57:03Z",
       "tier": "T2",
       "catalyst_grade": "T2",
       "is_priced_in": false,
@@ -2804,5 +3164,5 @@
       "summary": "美国正式将长鑫存储（CXMT）从涉军企业名单中移除，此举有助于缓解地缘政治紧张局势，降低供应链潜在风险。"
     }
   ],
-  "data_sha256": "4e47650499e2d746"
+  "data_sha256": "34286b021f5685c4"
 }
