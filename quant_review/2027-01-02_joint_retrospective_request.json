@@ -1,0 +1,403 @@
+{
+  "generated_at_sgt": "2027-01-02 11:22:41 SGT",
+  "runs_total": 160,
+  "runs_degraded": 156,
+  "degraded_rate_pct": 97.5,
+  "signoff_status": {
+    "APPROVED_WITH_WARNINGS": 1,
+    "APPROVED": 9,
+    "GEMINI_DIRECT": 56
+  },
+  "cloud_credit_levels": {
+    "RED": 33,
+    "YELLOW": 68,
+    "GREEN": 53
+  },
+  "cloud_credit_holiday_cache_runs": 31,
+  "catalyst_pilot_hits": {
+    "ANTUSDT": 55,
+    "SPCXUSDT": 33,
+    "ZHONGJIUSDT": 47,
+    "NVDAUSDT": 9,
+    "UNITREEUSDT": 12,
+    "GOOGLUSDT": 10,
+    "CXMTUSDT": 16,
+    "TEMUSDT": 4
+  },
+  "catalyst_pilot_total": 186,
+  "xau_raw_gld_strike_runs": 153,
+  "top_source_failures": [
+    [
+      "NVIDIA:STALE",
+      157
+    ],
+    [
+      "SEC:STALE",
+      135
+    ],
+    [
+      "Fed:STALE",
+      103
+    ],
+    [
+      "AWS:STALE",
+      87
+    ],
+    [
+      "Asia_HardTech:ERROR:HTTPStatusError",
+      16
+    ],
+    [
+      "TheVerge_AI:STALE",
+      16
+    ],
+    [
+      "AI_Frontier:ERROR:HTTPStatusError",
+      12
+    ],
+    [
+      "Geopolitics:ERROR:HTTPStatusError",
+      11
+    ],
+    [
+      "Peers_Semi_AI:ERROR:HTTPStatusError",
+      9
+    ],
+    [
+      "FT:STALE",
+      8
+    ],
+    [
+      "Cloud_Credit:ERROR:HTTPStatusError",
+      7
+    ],
+    [
+      "CN_Flash:ERROR:HTTPStatusError",
+      7
+    ]
+  ],
+  "top_market_errors": [
+    [
+      "['TEMUSDT', 'HTTPStatusError']",
+      18
+    ],
+    [
+      "['SPCXUSDT', 'HTTPStatusError']",
+      17
+    ],
+    [
+      "['XAUUSDT', 'HTTPStatusError']",
+      16
+    ],
+    [
+      "['CXMTUSDT', 'HTTPStatusError']",
+      14
+    ],
+    [
+      "['ANTUSDT', 'HTTPStatusError']",
+      14
+    ],
+    [
+      "['ZHONGJIUSDT', 'HTTPStatusError']",
+      14
+    ],
+    [
+      "['NVDAUSDT', 'HTTPStatusError']",
+      14
+    ],
+    [
+      "['UNITREEUSDT', 'HTTPStatusError']",
+      14
+    ],
+    [
+      "['SNDKUSDT', 'HTTPStatusError']",
+      13
+    ],
+    [
+      "['GOOGLUSDT', 'HTTPStatusError']",
+      12
+    ]
+  ],
+  "stopouts": [
+    {
+      "id": "so-20261230-TEMUSDT-62ce89",
+      "symbol": "TEMUSDT",
+      "side": "SHORT",
+      "leverage": 1.0,
+      "loss_pct": -1.967,
+      "entry": 64.8,
+      "stop": 65.9,
+      "trigger": 66.1
+    },
+    {
+      "id": "so-20261229-UNITREEUSDT-a6885c",
+      "symbol": "UNITREEUSDT",
+      "side": "LONG",
+      "leverage": 7.0,
+      "loss_pct": -14.55,
+      "entry": 104.4,
+      "stop": 103.3,
+      "trigger": 102.23
+    },
+    {
+      "id": "so-20261228-UNITREEUSDT-1c5d3b",
+      "symbol": "UNITREEUSDT",
+      "side": "SHORT",
+      "leverage": 7.0,
+      "loss_pct": -4.082,
+      "entry": 104.0,
+      "stop": 104.5,
+      "trigger": 104.61
+    },
+    {
+      "id": "so-20261225-UNITREEUSDT-11bc8a",
+      "symbol": "UNITREEUSDT",
+      "side": "SHORT",
+      "leverage": 7.0,
+      "loss_pct": -1.405,
+      "entry": 104.41,
+      "stop": 102.0,
+      "trigger": 104.62
+    },
+    {
+      "id": "so-20261225-ZHONGJIUSDT-46506d",
+      "symbol": "ZHONGJIUSDT",
+      "side": "SHORT",
+      "leverage": 7.0,
+      "loss_pct": -0.738,
+      "entry": 56.82,
+      "stop": 54.5,
+      "trigger": 56.88
+    }
+  ],
+  "gemini_verdict_commits": 61,
+  "gemini_commit_themes": {
+    "defensive_zero_new_entries": 25,
+    "feed_outage_or_missing": 6,
+    "stopout_mentioned": 5,
+    "data_degraded": 5
+  },
+  "review_summary": {
+    "截至": "2027-01-02",
+    "已知样本": {
+      "总体 D1": {
+        "次数": 3,
+        "分母": 13,
+        "比例": 0.23076923076923078
+      },
+      "XAU空 D1": {
+        "次数": 1,
+        "分母": 4,
+        "比例": 0.25
+      },
+      "其他空 D1": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "总体 D3": {
+        "次数": 4,
+        "分母": 12,
+        "比例": 0.3333333333333333
+      },
+      "XAU空 D3": {
+        "次数": 1,
+        "分母": 3,
+        "比例": 0.3333333333333333
+      },
+      "其他空 D3": {
+        "次数": 2,
+        "分母": 2,
+        "比例": 1.0
+      },
+      "总体 D5": {
+        "次数": 4,
+        "分母": 10,
+        "比例": 0.4
+      },
+      "XAU空 D5": {
+        "次数": 3,
+        "分母": 3,
+        "比例": 1.0
+      },
+      "其他空 D5": {
+        "次数": 2,
+        "分母": 2,
+        "比例": 1.0
+      },
+      "GOOGL多 D1": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "共振多 D1": {
+        "次数": 1,
+        "分母": 3,
+        "比例": 0.3333333333333333
+      },
+      "GOOGL多 D3": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "共振多 D3": {
+        "次数": 1,
+        "分母": 3,
+        "比例": 0.3333333333333333
+      },
+      "GOOGL多 D5": {
+        "次数": 0,
+        "分母": 2,
+        "比例": 0.0
+      },
+      "共振多 D5": {
+        "次数": 0,
+        "分母": 3,
+        "比例": 0.0
+      },
+      "UNITREE空 D1": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "UNITREE空 D3": {
+        "次数": 1,
+        "分母": 1,
+        "比例": 1.0
+      },
+      "UNITREE空 D5": {
+        "次数": 1,
+        "分母": 1,
+        "比例": 1.0
+      },
+      "布林刺穿空 D1": {
+        "次数": 0,
+        "分母": 3,
+        "比例": 0.0
+      },
+      "布林刺穿空 D3": {
+        "次数": 0,
+        "分母": 2,
+        "比例": 0.0
+      },
+      "布林刺穿空 D5": {
+        "次数": 2,
+        "分母": 2,
+        "比例": 1.0
+      },
+      "ANT多 D1": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "其他多 D1": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "ANT多 D3": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "其他多 D3": {
+        "次数": 1,
+        "分母": 2,
+        "比例": 0.5
+      },
+      "ANT多 D5": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "其他多 D5": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "SPCX多 D1": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "SPCX多 D3": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "SPCX多 D5": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "UNITREE多 D1": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "布林刺穿多 D1": {
+        "次数": 0,
+        "分母": 3,
+        "比例": 0.0
+      },
+      "UNITREE多 D3": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "布林刺穿多 D3": {
+        "次数": 0,
+        "分母": 3,
+        "比例": 0.0
+      },
+      "UNITREE多 D5": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "布林刺穿多 D5": {
+        "次数": 0,
+        "分母": 2,
+        "比例": 0.0
+      },
+      "ZHONGJI多 D1": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "ZHONGJI多 D3": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "ZHONGJI多 D5": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "CXMT多 D1": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      },
+      "CXMT多 D3": {
+        "次数": 0,
+        "分母": 1,
+        "比例": 0.0
+      }
+    },
+    "实盘": [],
+    "平均盈利除以平均亏损": null,
+    "待核收盘": [
+      "2026-12-29 ANT D5",
+      "2026-12-29 CXMT D5",
+      "2026-12-30 XAU D3",
+      "2026-12-30 XAU D5",
+      "2027-01-01 SPCX D1",
+      "2027-01-01 SPCX D3",
+      "2027-01-01 SPCX D5"
+    ],
+    "异常": [],
+    "说明": "仅完整证据，方向平盘未命中。缺项不入分母，信号方向命中不等同盈利。"
+  }
+}
