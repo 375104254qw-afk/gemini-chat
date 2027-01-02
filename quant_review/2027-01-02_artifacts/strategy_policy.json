@@ -1,0 +1,70 @@
+{
+  "version": "v3.6_empirical_1y_laws",
+  "swing_horizon_days": "1-3",
+  "require_4h_close_confirmation": true,
+  "no_intraday_1h_flip": true,
+  "platform_blocked_symbols": [
+    "CXMTUSDT"
+  ],
+  "max_concurrent_positions": 3,
+  "enforce_below_1d_ma20_ma60_no_long": true,
+  "ma60_doorstep_pct": 1.5,
+  "min_sl_atr_mult": 1.5,
+  "slippage_buffer_pct": 0.2,
+  "short_covering_oi_drop_pct": -0.5,
+  "options_wall_pin_min_ratio_pct": 55.0,
+  "volume_thresholds": {
+    "low_vol_distorted_max": 0.40,
+    "breakout_min_vol_ratio": 1.30,
+    "inv_hammer_min_vol_ratio": 1.30,
+    "inv_hammer_min_upper_wick": 0.50
+  },
+  "bollinger_thresholds": {
+    "squeeze_bw_percentile_max": 0.20,
+    "double_lower_out_block_long_hours": 24
+  },
+  "macro_regime_compass": {
+    "us10y_tight_threshold": 4.50,
+    "vix_panic_long_threshold": 20.0,
+    "rsi_oversold_spot_threshold": 30.0
+  },
+  "news_synergy": {
+    "max_news_age_hours": 72,
+    "true_news_breakout_min_ret_pct": 2.0,
+    "true_news_breakout_max_upper_wick": 0.30,
+    "climax_single_day_chase_block_pct": 12.0
+  },
+  "bucket_risk_profiles": {
+    "GOLD": {
+      "max_leverage": 2.0,
+      "sl_atr_1d_mult": 0.8,
+      "budget_mult": 1.0,
+      "naked_below_both_short_allowed": true
+    },
+    "CLOUD_GIANTS": {
+      "max_leverage": 1.5,
+      "sl_atr_1d_mult": 1.0,
+      "budget_mult": 0.85,
+      "naked_below_both_short_allowed": false
+    },
+    "AI_HARDWARE": {
+      "max_leverage": 1.5,
+      "sl_atr_1d_mult": 1.1,
+      "budget_mult": 0.85,
+      "naked_below_both_short_allowed": true
+    },
+    "HIGH_BETA_GROWTH": {
+      "max_leverage": 1.0,
+      "sl_atr_1d_mult": 1.2,
+      "budget_mult": 0.5,
+      "naked_below_both_short_allowed": false
+    }
+  },
+  "blacklisted_patterns": [
+    "long_lower_ABOVE_BOTH_LONG",
+    "boll_lo_reclaim_vol_ge_1.3x_LONG",
+    "bull_engulf_all_LONG",
+    "PEER_SPILLOVER_UP_LONG",
+    "4h_ma20_up_counter_d1_BELOW_BOTH_LONG"
+  ]
+}
